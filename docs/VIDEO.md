@@ -83,9 +83,12 @@
 
 Реализован Вариант Б: MP4 (H.264 + AAC 192 кбит/с, `+faststart`) в `assets/video/` + `<video controls preload="metadata">` с WebP-постерами.
 
-- `assets/video/takt-demo.mp4` — 1920×1080, 30 fps, 2:07, 19.8 МБ (`takt-demo-poster.webp`)
-- `assets/video/promo.mp4` — 1920×1080, 30 fps, 0:45, 9.6 МБ (`promo-poster.webp`)
-- Встроены в секцию `#video` на главной (`index.html`, `en/index.html`) и на странице кейса Takt (`cases/takt.html`, `en/cases/takt.html`).
+- `assets/video/promo.mp4` — промо портфолио (1920×1080, 30 fps, 0:45)
+- `assets/video/takt-demo.mp4` — демо Takt (1920×1080, 30 fps, 2:07)
+- `assets/video/zayavki-demo.mp4` — демо «Заявки в производство» (1920×1080, 30 fps, ~1:00)
+- `assets/video/uchet-demo.mp4` — демо ST Учёт (1920×1080, 30 fps, ~1:00)
+- `assets/video/evm-demo.mp4` — демо ЭВМ (1920×1080, 30 fps, ~1:00)
+- Встроены в секцию `#video` на главной (`index.html`, `en/index.html`) и на странице каждого из четырёх кейсов (RU и EN).
 
 ## 8. Критерии готовности
 

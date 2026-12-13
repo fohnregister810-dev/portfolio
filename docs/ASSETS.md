@@ -41,15 +41,27 @@
 | `buh/timesheet.webp` | Табель | часы по дням |
 | `buh/kpi.webp` | KPI | выработка по цехам |
 
+### ЭВМ (5)
+
+| Файл | Экран | Что показывает |
+|---|---|---|
+| `evm/summary.webp` | Сводка | KPI, 2025 vs 2026, горящие отгрузки, автовыводы |
+| `evm/frames.webp` | Каркасы | тренд г/г, статусы запаса, советник и график |
+| `evm/garlands.webp` | Гирлянды | литейный цех, ABC-ядро, сезонность и брак |
+| `evm/stock.webp` | Склад | остатки 1С, резерв в заявках, свободный остаток |
+| `evm/clients.webp` | Клиенты | открытые заявки, просрочки и детализация |
+
 ### Видео, PDF и Open Graph
 
 | Файл | Назначение | Параметры |
 |---|---|---|
-| `assets/video/takt-demo.mp4` | 2-минутное демо Takt | 1920×1080, 30 fps, H.264 + AAC 192k, 2:07, 19.8 МБ |
-| `assets/video/takt-demo-poster.webp` | Постер демо Takt | 1280×720, WebP |
-| `assets/video/promo.mp4` | Промо-ролик портфолио | 1920×1080, 30 fps, H.264 + AAC 192k, 0:45, 9.6 МБ |
-| `assets/video/promo-poster.webp` | Постер промо | 1280×720, WebP |
-| `assets/portfolio-dmitry.pdf` | PDF-версия портфолио | A4, 5 страниц, векторный текст, скриншоты с водяными знаками |
+| `assets/video/promo.mp4` | Промо-ролик портфолио | 1920×1080, 30 fps, H.264 + AAC 192k, 0:45 |
+| `assets/video/takt-demo.mp4` | 2-минутное демо Takt | 1920×1080, 30 fps, H.264 + AAC 192k, 2:07 |
+| `assets/video/zayavki-demo.mp4` | 1-минутное демо Заявок | 1920×1080, 30 fps, H.264 + AAC 192k, ~1:00 |
+| `assets/video/uchet-demo.mp4` | 1-минутное демо ST Учёт | 1920×1080, 30 fps, H.264 + AAC 192k, ~1:00 |
+| `assets/video/evm-demo.mp4` | 1-минутное демо ЭВМ | 1920×1080, 30 fps, H.264 + AAC 192k, ~1:00 |
+| `assets/video/*-poster.webp` | Постеры видео (5 шт.) | 1280×720, WebP |
+| `assets/portfolio-dmitry.pdf` | PDF-версия портфолио | A4, 6 страниц, 4 кейса, водяные знаки |
 | `assets/og-cover.png` | Обложка для соцсетей (Open Graph) | 1200×630, PNG |
 
 ## 3. Как были сделаны
