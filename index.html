@@ -4,7 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Дмитрий — производство и автоматизация учёта</title>
-  <meta name="description" content="Руководитель производства с 17-летним опытом. Сам проектирую и внедряю системы учёта: Python, SQLite, API. Портфолио кейсов.">
+  <meta name="description" content="Руководитель производства с 17-летним опытом. Проектирую и довожу до работы системы производственного учёта: Python, SQLite, PostgreSQL, FastAPI. Четыре кейса на демо-данных.">
+  <meta name="theme-color" content="#f3f4f1">
   <link rel="canonical" href="https://fohnregister810-dev.github.io/portfolio/">
   <link rel="alternate" hreflang="ru" href="https://fohnregister810-dev.github.io/portfolio/">
   <link rel="alternate" hreflang="en" href="https://fohnregister810-dev.github.io/portfolio/en/">
@@ -12,7 +13,7 @@
   <meta property="og:locale" content="ru_RU">
   <meta property="og:site_name" content="Портфолио Дмитрия">
   <meta property="og:title" content="Дмитрий — производство и автоматизация учёта">
-  <meta property="og:description" content="Руководитель производства с 17-летним опытом. Три рабочие системы учёта на Python, SQLite и API. Только тестовые данные.">
+  <meta property="og:description" content="Руководитель производства с 17-летним опытом. Четыре системы производственного учёта на Python, SQLite и FastAPI. Только тестовые данные.">
   <meta property="og:url" content="https://fohnregister810-dev.github.io/portfolio/">
   <meta property="og:image" content="https://fohnregister810-dev.github.io/portfolio/assets/og-cover.png">
   <meta property="og:image:width" content="1200">
@@ -22,297 +23,228 @@
   <meta name="twitter:description" content="Руководитель производства с 17-летним опытом. Портфолио систем производственного учёта (демо-данные).">
   <meta name="twitter:image" content="https://fohnregister810-dev.github.io/portfolio/assets/og-cover.png">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/spectral-cyrillic-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/golos-text-cyrillic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
+  <a class="skip" href="#main">Перейти к содержанию</a>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="index.html">
-        <span class="brand-mark">Д</span>
-        <span>Дмитрий<small>производство + автоматизация</small></span>
+      <a class="brand" href="index.html" aria-label="Дмитрий&nbsp;— на главную">
+        <span class="brand-mark" aria-hidden="true">Д</span>
+        <span class="brand-text">Дмитрий<small>производство и автоматизация учёта</small></span>
       </a>
-      <button class="nav-toggle" type="button" aria-label="Меню">Меню</button>
-      <nav class="nav">
+      <button class="nav-toggle" type="button" aria-label="Открыть меню" aria-controls="site-nav" aria-expanded="false">Меню</button>
+      <nav class="nav" id="site-nav" aria-label="Основная навигация">
         <a href="#cases">Кейсы</a>
         <a href="#video">Видео</a>
         <a href="#approach">Подход</a>
         <a href="#privacy">Приватность</a>
         <a href="#contacts">Контакты</a>
         <div class="lang-switch" aria-label="Выбор языка">
-          <span class="active">RU</span>
-          <a href="en/index.html" hreflang="en">EN</a>
+          <span class="active" aria-current="true">RU</span>
+          <a href="en/index.html" hreflang="en" lang="en">EN</a>
         </div>
       </nav>
     </div>
   </header>
 
-  <main>
+  <main id="main">
     <section class="hero">
       <div class="container hero-grid">
-        <div>
-          <div class="eyebrow">Производство + автоматизация · 17 лет опыта</div>
-          <h1>Руководитель производства, <span class="h1-accent">который сам автоматизирует учёт</span></h1>
+        <div class="hero-copy">
+          <p class="status"><span class="status-dot" aria-hidden="true"></span>Открыт к удалённым ролям</p>
+          <h1>Руководитель производства, который сам автоматизирует учёт</h1>
           <p class="lead">
-            17 лет в цехах и на складах. Знаю изнутри, где теряются заявки, остатки и сроки, —
-            и сам проектирую и внедряю системы, которые это закрывают: Python, SQLite, PostgreSQL, FastAPI, десктоп и сервер.
+            17 лет в цехах и на складах. Знаю изнутри, где теряются заявки, остатки и сроки,
+            и проектирую системы, которые это закрывают: от логики учёта и ролей до рабочего
+            приложения на Python.
           </p>
           <div class="cta-row">
-            <a class="btn btn-primary" href="#cases">Смотреть кейсы →</a>
-            <a class="btn btn-ghost" href="assets/portfolio-dmitry.pdf" target="_blank" rel="noopener">Скачать PDF (6 стр.)</a>
-            <a class="btn btn-ghost" href="https://nizhny-tagil.hh.ru/resume/8ba3e28bff0ae1a2eb0039ed1f7937696b4939" target="_blank" rel="noopener">Резюме на hh.ru</a>
-          </div>
-          <div class="badges">
-            <span class="badge"><span class="dot"></span>Код приватный</span>
-            <span class="badge">Только тестовые данные</span>
-            <span class="badge">Удалённо · Нижний Тагил</span>
+            <a class="btn btn-primary" href="#cases">Смотреть кейсы</a>
+            <a class="btn btn-ghost" href="assets/portfolio-dmitry.pdf" target="_blank" rel="noopener">PDF-портфолио, 6 стр.</a>
+            <a class="btn btn-link" href="https://nizhny-tagil.hh.ru/resume/8ba3e28bff0ae1a2eb0039ed1f7937696b4939" target="_blank" rel="noopener">Резюме на hh.ru</a>
           </div>
         </div>
-        <aside class="hero-card">
-          <div class="hero-card-head">
-            <h3>Масштаб и опыт</h3>
-            <span class="hero-card-status">Открыт к ролям</span>
-          </div>
-          <div class="metric"><b>17</b><span>лет в производстве и на складе</span></div>
-          <div class="metric"><b>5</b><span>цехов в управлении</span></div>
-          <div class="metric"><b>30</b><span>человек в подчинении</span></div>
-          <div class="metric"><b>4</b><span>рабочие системы учёта</span></div>
+
+        <aside class="datasheet" aria-label="Кратко об опыте">
+          <p class="datasheet-title">Паспорт специалиста</p>
+          <dl>
+            <div><dt>Опыт</dt><dd><b>17 лет</b> в производстве и на складе</dd></div>
+            <div><dt>Масштаб</dt><dd><b>5 цехов</b> и склад в управлении</dd></div>
+            <div><dt>Команда</dt><dd><b>до 30</b> человек в подчинении</dd></div>
+            <div><dt>Системы</dt><dd><b>4</b> рабочие системы учёта</dd></div>
+            <div><dt>Формат</dt><dd>Удалённо, Нижний Тагил</dd></div>
+          </dl>
         </aside>
       </div>
-    </section>
 
-    <div class="stack-strip">
       <div class="container">
-        <div class="stack-strip-inner">
-          <span class="stack-strip-label">Инженерный стек</span>
-          <span class="stack-chip">Python 3.12</span>
-          <span class="stack-chip">PyQt6</span>
-          <span class="stack-chip">FastAPI</span>
-          <span class="stack-chip">SQLAlchemy 2.0</span>
-          <span class="stack-chip">PostgreSQL / SQLite</span>
-          <span class="stack-chip">Alembic</span>
-          <span class="stack-chip">Ed25519 / TLS</span>
-          <span class="stack-chip">1С / Excel импорт</span>
-          <span class="stack-chip">pytest</span>
-        </div>
+        <p class="stack-line"><span>Стек</span>Python 3.12, PyQt6, CustomTkinter, FastAPI, SQLAlchemy 2.0, Alembic, PostgreSQL, SQLite, pytest, импорт из 1С и Excel, подпись обновлений Ed25519</p>
       </div>
-    </div>
+    </section>
 
     <section class="section" id="cases">
       <div class="container">
         <div class="section-head">
           <h2>Кейсы</h2>
-          <p>Четыре системы, которые я спроектировал и внедрил. Скриншоты — с тестовыми данными.</p>
+          <p>Четыре системы, которые я спроектировал и довёл до рабочего состояния. На скриншотах только тестовые данные.</p>
         </div>
 
         <div class="cases">
           <article class="case-card">
             <div class="case-body">
-              <div class="case-top-row">
-                <div class="kicker">Флагман · платформа</div>
-                <span class="case-num">01 / 04</span>
-              </div>
-              <h3>Takt — управление производством</h3>
+              <p class="kicker">Платформа управления производством</p>
+              <h3><a href="cases/takt.html">Takt</a></h3>
               <p>
-                Заказы и отгрузки, склад и импорт 1С, задания цехам, смена и выработка,
-                зарплата, аналитика собственника и роли — в одном окне.
+                Заказы и отгрузки, склад и импорт из 1С, задания цехам, смена и выработка,
+                зарплата, аналитика собственника и роли доступа&nbsp;— в одном окне.
               </p>
-              <div class="case-stats">
-                <span><b>40</b>заказов (демо)</span>
-                <span><b>6</b>ролей RBAC</span>
-                <span><b>12 мес.</b>аналитики</span>
-              </div>
-              <div class="tags">
-                <span class="tag">Python 3.12</span><span class="tag">PyQt6</span>
-                <span class="tag">FastAPI</span><span class="tag">SQLAlchemy</span>
-                <span class="tag">PostgreSQL / SQLite</span>
-              </div>
-              <a class="case-link" href="cases/takt.html">Открыть кейс и видео <span class="arrow">→</span></a>
+              <dl class="case-stats">
+                <div><dt>40</dt><dd>заказов в демо-наборе</dd></div>
+                <div><dt>6</dt><dd>ролей доступа</dd></div>
+                <div><dt>12 мес.</dt><dd>истории продаж</dd></div>
+              </dl>
+              <p class="tags">Python 3.12, PyQt6, FastAPI, SQLAlchemy, PostgreSQL / SQLite</p>
+              <a class="case-link" href="cases/takt.html">Открыть кейс и видео</a>
             </div>
-            <div class="case-media">
-              <span class="media-label">ДЕМО-ДАННЫЕ</span>
-              <img src="assets/screens/takt/dashboard-thumb.webp" alt="Takt — обзор производства" loading="lazy">
-            </div>
+            <a class="case-media" href="cases/takt.html" tabindex="-1" aria-hidden="true">
+              <img src="assets/screens/takt/dashboard-thumb.webp" alt="" loading="lazy" width="760" height="475">
+            </a>
           </article>
 
           <article class="case-card">
             <div class="case-body">
-              <div class="case-top-row">
-                <div class="kicker">Производственный контур</div>
-                <span class="case-num">02 / 04</span>
-              </div>
-              <h3>Заявки в производство</h3>
+              <p class="kicker">Производственный контур</p>
+              <h3><a href="cases/zayavki.html">Заявки в производство</a></h3>
               <p>
                 Журнал заявок, отгрузки по дням, контроль просрочек, расчёт «К производству»
-                и рекомендуемый остаток. Замена ручным журналам и Excel.
+                и рекомендуемый остаток. Заменяет ручные журналы и Excel.
               </p>
-              <div class="case-stats">
-                <span><b>36</b>заявок (демо)</span>
-                <span><b>HTTPS</b>сервер склада</span>
-                <span><b>Ed25519</b>обновления</span>
-              </div>
-              <div class="tags">
-                <span class="tag">Python 3.12</span><span class="tag">CustomTkinter</span>
-                <span class="tag">SQLite</span><span class="tag">HTTPS-сервер</span>
-              </div>
-              <a class="case-link" href="cases/zayavki.html">Открыть кейс и видео <span class="arrow">→</span></a>
+              <dl class="case-stats">
+                <div><dt>36</dt><dd>заявок в демо-наборе</dd></div>
+                <div><dt>HTTPS</dt><dd>сервер склада</dd></div>
+                <div><dt>Ed25519</dt><dd>подписанные обновления</dd></div>
+              </dl>
+              <p class="tags">Python 3.12, CustomTkinter, SQLite, HTTPS-сервер</p>
+              <a class="case-link" href="cases/zayavki.html">Открыть кейс и видео</a>
             </div>
-            <div class="case-media">
-              <span class="media-label">ДЕМО-ДАННЫЕ</span>
-              <img src="assets/screens/zayavki/journal-thumb.webp" alt="Заявки в производство — журнал" loading="lazy">
-            </div>
+            <a class="case-media" href="cases/zayavki.html" tabindex="-1" aria-hidden="true">
+              <img src="assets/screens/zayavki/journal-thumb.webp" alt="" loading="lazy">
+            </a>
           </article>
 
           <article class="case-card">
             <div class="case-body">
-              <div class="case-top-row">
-                <div class="kicker">Выработка и зарплата</div>
-                <span class="case-num">03 / 04</span>
-              </div>
-              <h3>ST Учёт — сделка, табель, ведомость</h3>
+              <p class="kicker">Выработка и зарплата</p>
+              <h3><a href="cases/uchet.html">ST Учёт</a></h3>
               <p>
                 Сотрудники, сдельные и почасовые начисления, доплаты, авансы, удержания,
                 расчётная ведомость и KPI по цехам. Без ручных пересчётов в Excel.
               </p>
-              <div class="case-stats">
-                <span><b>62</b>сделки (демо)</span>
-                <span><b>201 ч.</b>табеля</span>
-                <span><b>KPI</b>по цехам</span>
-              </div>
-              <div class="tags">
-                <span class="tag">Python 3.12</span><span class="tag">PyQt6</span>
-                <span class="tag">SQLite</span><span class="tag">FastAPI</span>
-                <span class="tag">Excel</span>
-              </div>
-              <a class="case-link" href="cases/uchet.html">Открыть кейс и видео <span class="arrow">→</span></a>
+              <dl class="case-stats">
+                <div><dt>62</dt><dd>сделки в демо-наборе</dd></div>
+                <div><dt>201 ч</dt><dd>по табелю</dd></div>
+                <div><dt>KPI</dt><dd>по цехам</dd></div>
+              </dl>
+              <p class="tags">Python 3.12, PyQt6, SQLite, FastAPI, Excel</p>
+              <a class="case-link" href="cases/uchet.html">Открыть кейс и видео</a>
             </div>
-            <div class="case-media">
-              <span class="media-label">ДЕМО-ДАННЫЕ</span>
-              <img src="assets/screens/buh/payroll-thumb.webp" alt="ST Учёт — расчётная ведомость" loading="lazy">
-            </div>
+            <a class="case-media" href="cases/uchet.html" tabindex="-1" aria-hidden="true">
+              <img src="assets/screens/buh/payroll-thumb.webp" alt="" loading="lazy">
+            </a>
           </article>
 
           <article class="case-card">
             <div class="case-body">
-              <div class="case-top-row">
-                <div class="kicker">Цеховая аналитика</div>
-                <span class="case-num">04 / 04</span>
-              </div>
-              <h3>ЭВМ — аналитика цеха №4</h3>
+              <p class="kicker">Цеховая аналитика</p>
+              <h3><a href="cases/evm.html">ЭВМ&nbsp;— аналитика цеха №4</a></h3>
               <p>
-                Управленческая сводка 2025 vs 2026, продажи каркасов и гирлянд, сезонность,
+                Управленческая сводка 2025 к 2026, продажи каркасов и гирлянд, сезонность,
                 баланс склада с резервом под заявки, контроль брака и автоматические выводы.
               </p>
-              <div class="case-stats">
-                <span><b>9 447</b>продаж (демо)</span>
-                <span><b>ABC</b>сезонность</span>
-                <span><b>2,07%</b>контроль брака</span>
-              </div>
-              <div class="tags">
-                <span class="tag">Python 3.12</span><span class="tag">PyQt6</span>
-                <span class="tag">SQLite</span><span class="tag">1С / Excel</span>
-                <span class="tag">ABC-анализ</span>
-              </div>
-              <a class="case-link" href="cases/evm.html">Открыть кейс и видео <span class="arrow">→</span></a>
+              <dl class="case-stats">
+                <div><dt>9 447</dt><dd>продаж за 12 мес. (демо)</dd></div>
+                <div><dt>ABC</dt><dd>анализ и сезонность</dd></div>
+                <div><dt>2,07%</dt><dd>брака в демо-наборе</dd></div>
+              </dl>
+              <p class="tags">Python 3.12, PyQt6, SQLite, импорт 1С / Excel</p>
+              <a class="case-link" href="cases/evm.html">Открыть кейс и видео</a>
             </div>
-            <div class="case-media">
-              <span class="media-label">ДЕМО-ДАННЫЕ</span>
-              <img src="assets/screens/evm/summary-thumb.webp" alt="ЭВМ — управленческая сводка" loading="lazy">
-            </div>
+            <a class="case-media" href="cases/evm.html" tabindex="-1" aria-hidden="true">
+              <img src="assets/screens/evm/summary-thumb.webp" alt="" loading="lazy">
+            </a>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="section" id="video">
+    <section class="section section-alt" id="video">
       <div class="container">
         <div class="section-head">
-          <h2>Видео-обзоры и промо</h2>
-          <p>Промо портфолио и видео-разбор каждой из четырёх систем. Все данные на экране — тестовые.</p>
+          <h2>Видео</h2>
+          <p>Промо портфолио и короткий обзор каждой системы. 1080p, озвучка на русском, данные на экране тестовые.</p>
         </div>
         <div class="video-grid">
           <article class="video-card featured">
             <div class="video-wrap">
-              <span class="video-badge">ПРОМО · 0:45</span>
-              <video controls preload="metadata" poster="assets/video/promo-poster.webp">
+              <video controls preload="none" poster="assets/video/promo-poster.webp">
                 <source src="assets/video/promo.mp4" type="video/mp4">
               </video>
             </div>
             <div class="video-body">
-              <h3>Промо портфолио — производство, где всё связано</h3>
-              <p>Краткая визитка систем учёта: промышленные сцены и реальные скриншоты Takt с водяным знаком.</p>
-              <div class="video-meta">
-                <span>1920×1080 · H.264</span>
-                <span>Озвучка RU</span>
-                <span>Демо-данные</span>
-              </div>
+              <h3>Промо портфолио</h3>
+              <p>Короткая визитка: производственные сцены и интерфейс Takt на демо-данных.</p>
+              <p class="video-meta">0:45</p>
             </div>
           </article>
           <article class="video-card">
             <div class="video-wrap">
-              <span class="video-badge">ДЕМО · 2 МИН</span>
-              <video controls preload="metadata" poster="assets/video/takt-demo-poster.webp">
+              <video controls preload="none" poster="assets/video/takt-demo-poster.webp">
                 <source src="assets/video/takt-demo.mp4" type="video/mp4">
               </video>
             </div>
             <div class="video-body">
-              <h3>Takt — обзор платформы за 2 минуты</h3>
-              <p>Обзор дня, журнал заказов, отгрузки по дням, склад, расчёт «К производству», ведомость, аналитика и советник.</p>
-              <div class="video-meta">
-                <span>1920×1080 · H.264</span>
-                <span>Озвучка RU</span>
-                <span>Демо-данные</span>
-              </div>
+              <h3>Takt</h3>
+              <p>Обзор дня, заказы, отгрузки, склад, расчёт «К производству», ведомость, аналитика и советник.</p>
+              <p class="video-meta">2 мин</p>
             </div>
           </article>
           <article class="video-card">
             <div class="video-wrap">
-              <span class="video-badge">ДЕМО · 1 МИН</span>
-              <video controls preload="metadata" poster="assets/video/zayavki-demo-poster.webp">
+              <video controls preload="none" poster="assets/video/zayavki-demo-poster.webp">
                 <source src="assets/video/zayavki-demo.mp4" type="video/mp4">
               </video>
             </div>
             <div class="video-body">
-              <h3>Заявки в производство — обзор за 1 минуту</h3>
-              <p>Журнал заявок, группировка отгрузок по датам, просрочки, расчёт «К производству» и HTTPS-сервер склада.</p>
-              <div class="video-meta">
-                <span>1920×1080 · H.264</span>
-                <span>Озвучка RU</span>
-                <span>Демо-данные</span>
-              </div>
+              <h3>Заявки в производство</h3>
+              <p>Журнал заявок, отгрузки по датам, просрочки, расчёт «К производству» и сервер склада.</p>
+              <p class="video-meta">1 мин</p>
             </div>
           </article>
           <article class="video-card">
             <div class="video-wrap">
-              <span class="video-badge">ДЕМО · 1 МИН</span>
-              <video controls preload="metadata" poster="assets/video/uchet-demo-poster.webp">
+              <video controls preload="none" poster="assets/video/uchet-demo-poster.webp">
                 <source src="assets/video/uchet-demo.mp4" type="video/mp4">
               </video>
             </div>
             <div class="video-body">
-              <h3>ST Учёт — ведомость и KPI за 1 минуту</h3>
-              <p>Сделки за день, табель по дням, доплаты, авансы, расчётная ведомость, KPI по цехам и экспорт в Excel.</p>
-              <div class="video-meta">
-                <span>1920×1080 · H.264</span>
-                <span>Озвучка RU</span>
-                <span>Демо-данные</span>
-              </div>
+              <h3>ST Учёт</h3>
+              <p>Сделки за день, табель, доплаты и авансы, расчётная ведомость, KPI по цехам и выгрузка в Excel.</p>
+              <p class="video-meta">1 мин</p>
             </div>
           </article>
           <article class="video-card">
             <div class="video-wrap">
-              <span class="video-badge">ДЕМО · 1 МИН</span>
-              <video controls preload="metadata" poster="assets/video/evm-demo-poster.webp">
+              <video controls preload="none" poster="assets/video/evm-demo-poster.webp">
                 <source src="assets/video/evm-demo.mp4" type="video/mp4">
               </video>
             </div>
             <div class="video-body">
-              <h3>ЭВМ — аналитика цеха №4 за 1 минуту</h3>
-              <p>Сводка 2025 vs 2026, каркасы и советник, гирлянды и контроль брака, склад с резервами и клиенты.</p>
-              <div class="video-meta">
-                <span>1920×1080 · H.264</span>
-                <span>Озвучка RU</span>
-                <span>Демо-данные</span>
-              </div>
+              <h3>ЭВМ</h3>
+              <p>Сводка 2025 к 2026, каркасы и советник, гирлянды и брак, склад с резервами, клиенты.</p>
+              <p class="video-meta">1 мин</p>
             </div>
           </article>
         </div>
@@ -323,44 +255,46 @@
       <div class="container">
         <div class="section-head">
           <h2>Как я работаю</h2>
-          <p>Не «внедряю софт», а разбираю процесс и довожу до рабочего результата.</p>
+          <p>Сначала разбираю процесс, потом строю инструмент&nbsp;— и довожу его до ежедневной работы.</p>
         </div>
-        <div class="approach">
-          <div class="step">
-            <div class="num">01</div>
+        <ol class="approach">
+          <li class="step">
             <h4>Понять процесс</h4>
-            <p>Смотрю, как реально идут заявки, остатки, выработка и деньги. Нахожу, где рвётся и где дублируется.</p>
-          </div>
-          <div class="step">
-            <div class="num">02</div>
+            <p>Смотрю, как на самом деле идут заявки, остатки, выработка и деньги. Нахожу, где рвётся и где дублируется.</p>
+          </li>
+          <li class="step">
             <h4>Спроектировать</h4>
-            <p>Один справочник, один контур, понятные роли. Сначала схема данных и инварианты, потом экраны.</p>
-          </div>
-          <div class="step">
-            <div class="num">03</div>
-            <h4>Внедрить и обучить</h4>
-            <p>Запуск, перенос данных, инструкции, обучение. Система должна работать каждый день, а не лежать на GitHub.</p>
-          </div>
-        </div>
-        <div class="positioning-quote">
-          <div class="pq-label">Честно о моей роли</div>
-          <p>
-            Я не классический программист — код собираю с помощью ИИ-агентов. Моя сильная сторона —
-            17 лет в реальном производстве: я сам проектирую контуры учёта, логику, роли, проверяю
-            расчёты на данных и довожу инструмент до работы. Если у вас есть команда разработчиков —
-            я для них бизнес-аналитик и руководитель проекта, который приносит не размытое ТЗ, а
-            проверенную логику и готовый прототип. Если разработчиков нет — могу сам закрывать
-            внутренние задачи учёта с помощью ИИ.
-          </p>
-        </div>
+            <p>Один справочник, один контур, понятные роли. Сначала схема данных и правила, потом экраны.</p>
+          </li>
+          <li class="step">
+            <h4>Запустить и обучить</h4>
+            <p>Перенос данных, инструкции, обучение людей. Система должна работать каждый день, а не лежать в папке.</p>
+          </li>
+        </ol>
+
+        <figure class="positioning-quote">
+          <figcaption>Честно о моей роли</figcaption>
+          <blockquote>
+            <p>
+              Я не классический программист: код пишу с помощью ИИ-агентов. Моя сильная сторона —
+              17 лет в реальном производстве. Я сам проектирую контуры учёта, логику и роли,
+              проверяю расчёты на данных и довожу инструмент до работы.
+            </p>
+            <p>
+              Если у вас есть команда разработчиков, я для неё бизнес-аналитик и руководитель
+              проекта, который приносит не размытое ТЗ, а проверенную логику и готовый прототип.
+              Если разработчиков нет&nbsp;— закрываю внутренние задачи учёта сам.
+            </p>
+          </blockquote>
+        </figure>
       </div>
     </section>
 
-    <section class="section" id="privacy">
+    <section class="section section-alt" id="privacy">
       <div class="container">
         <div class="section-head">
-          <h2>Что показываю и что скрываю</h2>
-          <p>Код — коммерческая ценность. Показываю результат и интерфейс, исходники — на созвоне.</p>
+          <h2>Открыто и закрыто</h2>
+          <p>Код&nbsp;— коммерческая ценность. Здесь результат и интерфейс, системы вживую&nbsp;— на созвоне.</p>
         </div>
         <div class="split">
           <div class="panel ok">
@@ -373,38 +307,36 @@
             </ul>
           </div>
           <div class="panel hide">
-            <h4>Не показываю</h4>
+            <h4>Не публикую</h4>
             <ul>
               <li>Исходный код</li>
               <li>Схему базы данных и алгоритмы</li>
-              <li>Внутренние документы и токены</li>
+              <li>Внутренние документы и ключи доступа</li>
               <li>Реальные данные предприятий</li>
             </ul>
           </div>
         </div>
-        <div class="note">
-          <span>ⓘ</span>
-          <div>
-            <b>Все данные на скриншотах — тестовые.</b> Имена, заказы, суммы и остатки вымышлены.
-            Ни одна система не содержит и не передаёт реальные данные предприятий.
-          </div>
-        </div>
+        <p class="note">
+          <b>Все данные на скриншотах и в видео тестовые.</b> Имена, заказы, суммы и остатки вымышлены.
+        </p>
       </div>
     </section>
 
-    <section class="section" id="contacts">
-      <div class="container">
-        <div class="contacts-box">
-          <div class="section-head">
-            <h2>Контакты и живое демо</h2>
-            <p>Открыт к удалённым ролям: аналитик производственного учёта, руководитель проектов автоматизации, операционный руководитель. Готов показать все 4 системы вживую на созвоне.</p>
-          </div>
-          <div class="cta-row">
-            <a class="btn btn-primary" href="https://nizhny-tagil.hh.ru/resume/8ba3e28bff0ae1a2eb0039ed1f7937696b4939" target="_blank" rel="noopener">Резюме на hh.ru →</a>
-            <a class="btn btn-ghost" href="https://career.habr.com/shubinsdv" target="_blank" rel="noopener">Хабр Карьера</a>
-            <a class="btn btn-ghost" href="assets/portfolio-dmitry.pdf" target="_blank" rel="noopener">Скачать PDF (6 стр.)</a>
-            <a class="btn btn-ghost" href="https://github.com/fohnregister810-dev" target="_blank" rel="noopener">GitHub</a>
-          </div>
+    <section class="contacts" id="contacts">
+      <div class="container contacts-inner">
+        <div>
+          <h2>Покажу все четыре системы вживую</h2>
+          <p>
+            Ищу удалённую роль: аналитик производственного учёта, руководитель проектов
+            автоматизации, операционный руководитель. Связаться удобнее всего через hh.ru
+            или Хабр Карьеру.
+          </p>
+        </div>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://nizhny-tagil.hh.ru/resume/8ba3e28bff0ae1a2eb0039ed1f7937696b4939" target="_blank" rel="noopener">Резюме на hh.ru</a>
+          <a class="btn btn-ghost" href="https://career.habr.com/shubinsdv" target="_blank" rel="noopener">Хабр Карьера</a>
+          <a class="btn btn-ghost" href="assets/portfolio-dmitry.pdf" target="_blank" rel="noopener">PDF-портфолио</a>
+          <a class="btn btn-ghost" href="https://github.com/fohnregister810-dev" target="_blank" rel="noopener">GitHub</a>
         </div>
       </div>
     </section>
@@ -412,19 +344,17 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div>© 2026 Дмитрий. Портфолио производственных систем учёта.</div>
+      <div>© 2026 Дмитрий. Портфолио систем производственного учёта.</div>
       <div class="footer-links">
         <a href="#cases">Кейсы</a>
         <a href="#video">Видео</a>
         <a href="#privacy">Приватность</a>
-        <a href="en/index.html">English</a>
-        <a href="https://career.habr.com/shubinsdv" target="_blank" rel="noopener">Хабр Карьера</a>
-        <a href="https://github.com/fohnregister810-dev" target="_blank" rel="noopener">GitHub</a>
+        <a href="en/index.html" lang="en">English</a>
       </div>
     </div>
   </footer>
 
-  <div class="lightbox" aria-hidden="true">
+  <div class="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Просмотр скриншота">
     <button class="close" type="button" aria-label="Закрыть">×</button>
     <img src="" alt="">
   </div>

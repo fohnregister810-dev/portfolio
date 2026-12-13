@@ -4,7 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Dmitry — Manufacturing Operations &amp; Accounting Automation</title>
-  <meta name="description" content="Production manager with 17 years of shop-floor experience who designs and deploys custom accounting &amp; ERP systems: Python, SQLite, PostgreSQL, FastAPI.">
+  <meta name="description" content="Production manager with 17 years on the shop floor who designs and delivers production accounting systems: Python, SQLite, PostgreSQL, FastAPI. Four case studies on demo data.">
+  <meta name="theme-color" content="#f3f4f1">
   <link rel="canonical" href="https://fohnregister810-dev.github.io/portfolio/en/">
   <link rel="alternate" hreflang="ru" href="https://fohnregister810-dev.github.io/portfolio/">
   <link rel="alternate" hreflang="en" href="https://fohnregister810-dev.github.io/portfolio/en/">
@@ -12,7 +13,7 @@
   <meta property="og:locale" content="en_US">
   <meta property="og:site_name" content="Dmitry's Portfolio">
   <meta property="og:title" content="Dmitry — Manufacturing Operations &amp; Accounting Automation">
-  <meta property="og:description" content="17 years in manufacturing and warehousing. Three working production systems built with Python, SQLite and FastAPI. Demo data only.">
+  <meta property="og:description" content="17 years in manufacturing and warehousing. Four working production systems built with Python, SQLite and FastAPI. Demo data only.">
   <meta property="og:url" content="https://fohnregister810-dev.github.io/portfolio/en/">
   <meta property="og:image" content="https://fohnregister810-dev.github.io/portfolio/assets/og-cover.png">
   <meta property="og:image:width" content="1200">
@@ -22,297 +23,228 @@
   <meta name="twitter:description" content="Production manager who automates shop-floor accounting, inventory and payroll. Demo portfolio.">
   <meta name="twitter:image" content="https://fohnregister810-dev.github.io/portfolio/assets/og-cover.png">
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="../assets/fonts/spectral-cyrillic-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/golos-text-cyrillic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../assets/styles.css">
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="index.html">
-        <span class="brand-mark">D</span>
-        <span>Dmitry<small>manufacturing + automation</small></span>
+      <a class="brand" href="index.html" aria-label="Dmitry — home">
+        <span class="brand-mark" aria-hidden="true">D</span>
+        <span class="brand-text">Dmitry<small>manufacturing &amp; accounting automation</small></span>
       </a>
-      <button class="nav-toggle" type="button" aria-label="Menu">Menu</button>
-      <nav class="nav">
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-controls="site-nav" aria-expanded="false">Menu</button>
+      <nav class="nav" id="site-nav" aria-label="Main navigation">
         <a href="#cases">Cases</a>
         <a href="#video">Video</a>
         <a href="#approach">Approach</a>
         <a href="#privacy">Privacy</a>
         <a href="#contacts">Contacts</a>
-        <div class="lang-switch" aria-label="Language switcher">
-          <a href="../index.html" hreflang="ru">RU</a>
-          <span class="active">EN</span>
+        <div class="lang-switch" aria-label="Language">
+          <a href="../index.html" hreflang="ru" lang="ru">RU</a>
+          <span class="active" aria-current="true">EN</span>
         </div>
       </nav>
     </div>
   </header>
 
-  <main>
+  <main id="main">
     <section class="hero">
       <div class="container hero-grid">
-        <div>
-          <div class="eyebrow">Manufacturing + Automation · 17 Years Experience</div>
-          <h1>Production manager <span class="h1-accent">who automates shop-floor accounting</span></h1>
+        <div class="hero-copy">
+          <p class="status"><span class="status-dot" aria-hidden="true"></span>Open to remote roles</p>
+          <h1>A production manager who builds his own accounting systems</h1>
           <p class="lead">
-            17 years across workshops and warehouses. I know firsthand where orders, inventory, and deadlines slip —
-            and I design and deploy software that closes those gaps: Python, SQLite, PostgreSQL, FastAPI, desktop and server.
+            17 years in workshops and warehouses. I know firsthand where orders, stock and deadlines
+            slip — and I design the systems that close those gaps, from accounting logic and user
+            roles to a working Python application.
           </p>
           <div class="cta-row">
-            <a class="btn btn-primary" href="#cases">Explore cases →</a>
-            <a class="btn btn-ghost" href="../assets/portfolio-dmitry.pdf" target="_blank" rel="noopener">Download PDF (RU, 6p)</a>
-            <a class="btn btn-ghost" href="https://nizhny-tagil.hh.ru/resume/8ba3e28bff0ae1a2eb0039ed1f7937696b4939" target="_blank" rel="noopener">Resume on hh.ru</a>
-          </div>
-          <div class="badges">
-            <span class="badge"><span class="dot"></span>Private source code</span>
-            <span class="badge">Synthetic demo data only</span>
-            <span class="badge">Remote</span>
+            <a class="btn btn-primary" href="#cases">View case studies</a>
+            <a class="btn btn-ghost" href="../assets/portfolio-dmitry.pdf" target="_blank" rel="noopener">PDF portfolio (RU, 6 pages)</a>
+            <a class="btn btn-link" href="https://nizhny-tagil.hh.ru/resume/8ba3e28bff0ae1a2eb0039ed1f7937696b4939" target="_blank" rel="noopener">Resume on hh.ru</a>
           </div>
         </div>
-        <aside class="hero-card">
-          <div class="hero-card-head">
-            <h3>Executive Track</h3>
-            <span class="hero-card-status">Open to roles</span>
-          </div>
-          <div class="metric"><b>17</b><span>years in manufacturing &amp; warehousing</span></div>
-          <div class="metric"><b>5</b><span>workshops managed</span></div>
-          <div class="metric"><b>30</b><span>people in direct management</span></div>
-          <div class="metric"><b>4</b><span>working production systems</span></div>
+
+        <aside class="datasheet" aria-label="Experience at a glance">
+          <p class="datasheet-title">Specialist datasheet</p>
+          <dl>
+            <div><dt>Experience</dt><dd><b>17 years</b> in manufacturing and warehousing</dd></div>
+            <div><dt>Scale</dt><dd><b>5 workshops</b> and a warehouse managed</dd></div>
+            <div><dt>Team</dt><dd><b>up to 30</b> direct reports</dd></div>
+            <div><dt>Systems</dt><dd><b>4</b> working accounting systems</dd></div>
+            <div><dt>Format</dt><dd>Remote, Nizhny Tagil, Russia</dd></div>
+          </dl>
         </aside>
       </div>
-    </section>
 
-    <div class="stack-strip">
       <div class="container">
-        <div class="stack-strip-inner">
-          <span class="stack-strip-label">Engineering Stack</span>
-          <span class="stack-chip">Python 3.12</span>
-          <span class="stack-chip">PyQt6</span>
-          <span class="stack-chip">FastAPI</span>
-          <span class="stack-chip">SQLAlchemy 2.0</span>
-          <span class="stack-chip">PostgreSQL / SQLite</span>
-          <span class="stack-chip">Alembic</span>
-          <span class="stack-chip">Ed25519 / TLS</span>
-          <span class="stack-chip">1C / Excel Import</span>
-          <span class="stack-chip">pytest</span>
-        </div>
+        <p class="stack-line"><span>Stack</span>Python 3.12, PyQt6, CustomTkinter, FastAPI, SQLAlchemy 2.0, Alembic, PostgreSQL, SQLite, pytest, 1C and Excel import, Ed25519-signed updates</p>
       </div>
-    </div>
+    </section>
 
     <section class="section" id="cases">
       <div class="container">
         <div class="section-head">
-          <h2>Case Studies</h2>
-          <p>Four production systems I architected and deployed. All screenshots use synthetic demo data.</p>
+          <h2>Case studies</h2>
+          <p>Four systems I designed and brought to a working state. Screenshots show synthetic demo data only.</p>
         </div>
 
         <div class="cases">
           <article class="case-card">
             <div class="case-body">
-              <div class="case-top-row">
-                <div class="kicker">Flagship · Platform</div>
-                <span class="case-num">01 / 04</span>
-              </div>
-              <h3>Takt — Manufacturing Management Platform</h3>
+              <p class="kicker">Manufacturing management platform</p>
+              <h3><a href="cases/takt.html">Takt</a></h3>
               <p>
-                Orders &amp; shipments, warehouse &amp; 1C import, workshop tasks, shift output, payroll,
-                owner analytics, and role-based access — unified in one window.
+                Orders and shipments, warehouse and 1C import, workshop tasks, shift output, payroll,
+                owner analytics and role-based access — in one window.
               </p>
-              <div class="case-stats">
-                <span><b>40</b>orders (demo)</span>
-                <span><b>6</b>RBAC roles</span>
-                <span><b>12 mo</b>analytics</span>
-              </div>
-              <div class="tags">
-                <span class="tag">Python 3.12</span><span class="tag">PyQt6</span>
-                <span class="tag">FastAPI</span><span class="tag">SQLAlchemy</span>
-                <span class="tag">PostgreSQL / SQLite</span>
-              </div>
-              <a class="case-link" href="cases/takt.html">Open case &amp; video <span class="arrow">→</span></a>
+              <dl class="case-stats">
+                <div><dt>40</dt><dd>orders in the demo set</dd></div>
+                <div><dt>6</dt><dd>access roles</dd></div>
+                <div><dt>12 mo</dt><dd>of sales history</dd></div>
+              </dl>
+              <p class="tags">Python 3.12, PyQt6, FastAPI, SQLAlchemy, PostgreSQL / SQLite</p>
+              <a class="case-link" href="cases/takt.html">Open case and video</a>
             </div>
-            <div class="case-media">
-              <span class="media-label">DEMO DATA</span>
-              <img src="../assets/screens/takt/dashboard-thumb.webp" alt="Takt — production dashboard" loading="lazy">
-            </div>
+            <a class="case-media" href="cases/takt.html" tabindex="-1" aria-hidden="true">
+              <img src="../assets/screens/takt/dashboard-thumb.webp" alt="" loading="lazy" width="760" height="475">
+            </a>
           </article>
 
           <article class="case-card">
             <div class="case-body">
-              <div class="case-top-row">
-                <div class="kicker">Production Loop</div>
-                <span class="case-num">02 / 04</span>
-              </div>
-              <h3>Production Orders &amp; Shipments</h3>
+              <p class="kicker">Production loop</p>
+              <h3><a href="cases/zayavki.html">Production orders</a></h3>
               <p>
-                Order journal, day-by-day shipment schedule, overdue tracking, net-requirement calculation
-                ("To Produce"), and target stock recommendations. Replaces paper logs and Excel.
+                Order journal, day-by-day shipments, overdue tracking, a “To produce” calculation
+                and target stock levels. Replaces paper logs and Excel.
               </p>
-              <div class="case-stats">
-                <span><b>36</b>orders (demo)</span>
-                <span><b>HTTPS</b>warehouse server</span>
-                <span><b>Ed25519</b>updates</span>
-              </div>
-              <div class="tags">
-                <span class="tag">Python 3.12</span><span class="tag">CustomTkinter</span>
-                <span class="tag">SQLite</span><span class="tag">HTTPS Server</span>
-              </div>
-              <a class="case-link" href="cases/zayavki.html">Open case &amp; video <span class="arrow">→</span></a>
+              <dl class="case-stats">
+                <div><dt>36</dt><dd>orders in the demo set</dd></div>
+                <div><dt>HTTPS</dt><dd>warehouse server</dd></div>
+                <div><dt>Ed25519</dt><dd>signed updates</dd></div>
+              </dl>
+              <p class="tags">Python 3.12, CustomTkinter, SQLite, HTTPS server</p>
+              <a class="case-link" href="cases/zayavki.html">Open case and video</a>
             </div>
-            <div class="case-media">
-              <span class="media-label">DEMO DATA</span>
-              <img src="../assets/screens/zayavki/journal-thumb.webp" alt="Production Orders — journal view" loading="lazy">
-            </div>
+            <a class="case-media" href="cases/zayavki.html" tabindex="-1" aria-hidden="true">
+              <img src="../assets/screens/zayavki/journal-thumb.webp" alt="" loading="lazy">
+            </a>
           </article>
 
           <article class="case-card">
             <div class="case-body">
-              <div class="case-top-row">
-                <div class="kicker">Output &amp; Payroll</div>
-                <span class="case-num">03 / 04</span>
-              </div>
-              <h3>ST Uchet — Piecework, Timesheets &amp; Payroll</h3>
+              <p class="kicker">Output and payroll</p>
+              <h3><a href="cases/uchet.html">ST Uchet</a></h3>
               <p>
-                Employees, piece-rate and hourly pay, bonuses, advances, deductions, payroll sheets,
+                Employees, piece-rate and hourly pay, bonuses, advances, deductions, payroll sheet
                 and workshop KPIs — without manual spreadsheet reconciliation.
               </p>
-              <div class="case-stats">
-                <span><b>62</b>entries (demo)</span>
-                <span><b>201 h</b>timesheet</span>
-                <span><b>KPI</b>by workshop</span>
-              </div>
-              <div class="tags">
-                <span class="tag">Python 3.12</span><span class="tag">PyQt6</span>
-                <span class="tag">SQLite</span><span class="tag">FastAPI</span>
-                <span class="tag">Excel</span>
-              </div>
-              <a class="case-link" href="cases/uchet.html">Open case &amp; video <span class="arrow">→</span></a>
+              <dl class="case-stats">
+                <div><dt>62</dt><dd>piecework entries (demo)</dd></div>
+                <div><dt>201 h</dt><dd>on the timesheet</dd></div>
+                <div><dt>KPI</dt><dd>by workshop</dd></div>
+              </dl>
+              <p class="tags">Python 3.12, PyQt6, SQLite, FastAPI, Excel</p>
+              <a class="case-link" href="cases/uchet.html">Open case and video</a>
             </div>
-            <div class="case-media">
-              <span class="media-label">DEMO DATA</span>
-              <img src="../assets/screens/buh/payroll-thumb.webp" alt="ST Uchet — payroll sheet" loading="lazy">
-            </div>
+            <a class="case-media" href="cases/uchet.html" tabindex="-1" aria-hidden="true">
+              <img src="../assets/screens/buh/payroll-thumb.webp" alt="" loading="lazy">
+            </a>
           </article>
 
           <article class="case-card">
             <div class="case-body">
-              <div class="case-top-row">
-                <div class="kicker">Workshop Analytics</div>
-                <span class="case-num">04 / 04</span>
-              </div>
-              <h3>EVM — Shop-Floor Executive Analytics</h3>
+              <p class="kicker">Workshop analytics</p>
+              <h3><a href="cases/evm.html">EVM — workshop no. 4 analytics</a></h3>
               <p>
-                2025 vs 2026 executive summary, frame &amp; garland sales, seasonality, warehouse balance
-                with open-order reserves, scrap control, and automated risk insights.
+                2025 vs 2026 management summary, frame and garland sales, seasonality, warehouse
+                balance with open-order reserves, scrap control and automatic insights.
               </p>
-              <div class="case-stats">
-                <span><b>9,447</b>sales (demo)</span>
-                <span><b>ABC</b>seasonality</span>
-                <span><b>2.07%</b>scrap tracking</span>
-              </div>
-              <div class="tags">
-                <span class="tag">Python 3.12</span><span class="tag">PyQt6</span>
-                <span class="tag">SQLite</span><span class="tag">1C / Excel</span>
-                <span class="tag">ABC Analytics</span>
-              </div>
-              <a class="case-link" href="cases/evm.html">Open case &amp; video <span class="arrow">→</span></a>
+              <dl class="case-stats">
+                <div><dt>9,447</dt><dd>sales over 12 mo (demo)</dd></div>
+                <div><dt>ABC</dt><dd>analysis and seasonality</dd></div>
+                <div><dt>2.07%</dt><dd>scrap in the demo set</dd></div>
+              </dl>
+              <p class="tags">Python 3.12, PyQt6, SQLite, 1C / Excel import</p>
+              <a class="case-link" href="cases/evm.html">Open case and video</a>
             </div>
-            <div class="case-media">
-              <span class="media-label">DEMO DATA</span>
-              <img src="../assets/screens/evm/summary-thumb.webp" alt="EVM — executive summary" loading="lazy">
-            </div>
+            <a class="case-media" href="cases/evm.html" tabindex="-1" aria-hidden="true">
+              <img src="../assets/screens/evm/summary-thumb.webp" alt="" loading="lazy">
+            </a>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="section" id="video">
+    <section class="section section-alt" id="video">
       <div class="container">
         <div class="section-head">
-          <h2>Video Walkthroughs &amp; Promo</h2>
-          <p>Portfolio promo plus dedicated walkthroughs for all four systems. Russian voiceover, 100% synthetic demo data.</p>
+          <h2>Video</h2>
+          <p>A portfolio promo and a short walkthrough of each system. 1080p, Russian voiceover, synthetic data on screen.</p>
         </div>
         <div class="video-grid">
           <article class="video-card featured">
             <div class="video-wrap">
-              <span class="video-badge">PROMO · 0:45</span>
-              <video controls preload="metadata" poster="../assets/video/promo-poster.webp">
+              <video controls preload="none" poster="../assets/video/promo-poster.webp">
                 <source src="../assets/video/promo.mp4" type="video/mp4">
               </video>
             </div>
             <div class="video-body">
-              <h3>Portfolio Promo — Connected Manufacturing</h3>
-              <p>Quick visual intro combining cinematic industrial scenes with real watermarked Takt screens.</p>
-              <div class="video-meta">
-                <span>1920×1080 · H.264</span>
-                <span>RU voiceover</span>
-                <span>Demo dataset</span>
-              </div>
+              <h3>Portfolio promo</h3>
+              <p>A short intro: industrial scenes and the Takt interface on demo data.</p>
+              <p class="video-meta">0:45</p>
             </div>
           </article>
           <article class="video-card">
             <div class="video-wrap">
-              <span class="video-badge">DEMO · 2 MIN</span>
-              <video controls preload="metadata" poster="../assets/video/takt-demo-poster.webp">
+              <video controls preload="none" poster="../assets/video/takt-demo-poster.webp">
                 <source src="../assets/video/takt-demo.mp4" type="video/mp4">
               </video>
             </div>
             <div class="video-body">
-              <h3>Takt — 2-Minute Platform Walkthrough</h3>
-              <p>Dashboard, orders, daily shipments, inventory, net requirements, payroll sheet, owner analytics, and stock advisor.</p>
-              <div class="video-meta">
-                <span>1920×1080 · H.264</span>
-                <span>RU voiceover</span>
-                <span>Demo dataset</span>
-              </div>
+              <h3>Takt</h3>
+              <p>Dashboard, orders, shipments, inventory, “To produce”, payroll, owner analytics and stock advisor.</p>
+              <p class="video-meta">2 min</p>
             </div>
           </article>
           <article class="video-card">
             <div class="video-wrap">
-              <span class="video-badge">DEMO · 1 MIN</span>
-              <video controls preload="metadata" poster="../assets/video/zayavki-demo-poster.webp">
+              <video controls preload="none" poster="../assets/video/zayavki-demo-poster.webp">
                 <source src="../assets/video/zayavki-demo.mp4" type="video/mp4">
               </video>
             </div>
             <div class="video-body">
-              <h3>Production Orders — 1-Minute Walkthrough</h3>
-              <p>Order journal, date-grouped shipments, overdue alerts, "To Produce" calculation, and HTTPS warehouse server.</p>
-              <div class="video-meta">
-                <span>1920×1080 · H.264</span>
-                <span>RU voiceover</span>
-                <span>Demo dataset</span>
-              </div>
+              <h3>Production orders</h3>
+              <p>Order journal, shipments by date, overdue alerts, “To produce” and the warehouse server.</p>
+              <p class="video-meta">1 min</p>
             </div>
           </article>
           <article class="video-card">
             <div class="video-wrap">
-              <span class="video-badge">DEMO · 1 MIN</span>
-              <video controls preload="metadata" poster="../assets/video/uchet-demo-poster.webp">
+              <video controls preload="none" poster="../assets/video/uchet-demo-poster.webp">
                 <source src="../assets/video/uchet-demo.mp4" type="video/mp4">
               </video>
             </div>
             <div class="video-body">
-              <h3>ST Uchet — Payroll &amp; KPIs in 1 Minute</h3>
-              <p>Daily piecework, timesheets, bonuses, advances, payroll settlement sheet, workshop KPIs, and Excel export.</p>
-              <div class="video-meta">
-                <span>1920×1080 · H.264</span>
-                <span>RU voiceover</span>
-                <span>Demo dataset</span>
-              </div>
+              <h3>ST Uchet</h3>
+              <p>Daily piecework, timesheets, bonuses and advances, payroll sheet, workshop KPIs and Excel export.</p>
+              <p class="video-meta">1 min</p>
             </div>
           </article>
           <article class="video-card">
             <div class="video-wrap">
-              <span class="video-badge">DEMO · 1 MIN</span>
-              <video controls preload="metadata" poster="../assets/video/evm-demo-poster.webp">
+              <video controls preload="none" poster="../assets/video/evm-demo-poster.webp">
                 <source src="../assets/video/evm-demo.mp4" type="video/mp4">
               </video>
             </div>
             <div class="video-body">
-              <h3>EVM — Workshop Analytics in 1 Minute</h3>
-              <p>2025 vs 2026 summary, frames advisor, garlands &amp; scrap control, warehouse reservations, and client view.</p>
-              <div class="video-meta">
-                <span>1920×1080 · H.264</span>
-                <span>RU voiceover</span>
-                <span>Demo dataset</span>
-              </div>
+              <h3>EVM</h3>
+              <p>2025 vs 2026 summary, frames advisor, garlands and scrap, warehouse reserves, clients.</p>
+              <p class="video-meta">1 min</p>
             </div>
           </article>
         </div>
@@ -322,109 +254,107 @@
     <section class="section" id="approach">
       <div class="container">
         <div class="section-head">
-          <h2>How I Work</h2>
-          <p>I don't just "ship software" — I untangle shop-floor processes and drive daily adoption.</p>
+          <h2>How I work</h2>
+          <p>Understand the process first, then build the tool — and see it through to daily use.</p>
         </div>
-        <div class="approach">
-          <div class="step">
-            <div class="num">01</div>
+        <ol class="approach">
+          <li class="step">
             <h4>Map the real process</h4>
-            <p>Trace how orders, stock, output, and money actually flow. Spot where data breaks or gets duplicated.</p>
-          </div>
-          <div class="step">
-            <div class="num">02</div>
-            <h4>Architect cleanly</h4>
-            <p>One catalog, one operational loop, clear user roles. Data schema and invariants first, UI second.</p>
-          </div>
-          <div class="step">
-            <div class="num">03</div>
-            <h4>Deploy &amp; train</h4>
-            <p>Rollout, data migration, guides, and staff onboarding. A system must run on the floor every day, not sit on GitHub.</p>
-          </div>
-        </div>
-        <div class="positioning-quote">
-          <div class="pq-label">Transparent about my role</div>
-          <p>
-            I am not a traditional software engineer — I build code with AI agents. My core strength is
-            17 years in real manufacturing: I design accounting workflows, business logic, and user roles,
-            validate calculations against operational data, and drive daily adoption on the floor.
-            If you have a development team, I act as a business analyst and project lead who brings
-            validated logic and a working prototype instead of a vague spec. If you don't have developers,
-            I can deliver and evolve internal accounting tools directly using AI.
-          </p>
-        </div>
+            <p>Trace how orders, stock, output and money actually flow. Find where data breaks or gets duplicated.</p>
+          </li>
+          <li class="step">
+            <h4>Design it</h4>
+            <p>One catalog, one operational loop, clear roles. Data model and rules first, screens second.</p>
+          </li>
+          <li class="step">
+            <h4>Launch and train</h4>
+            <p>Data migration, guides, training. A system has to work every day, not sit in a folder.</p>
+          </li>
+        </ol>
+
+        <figure class="positioning-quote">
+          <figcaption>My role, honestly</figcaption>
+          <blockquote>
+            <p>
+              I'm not a classic programmer: I write code with AI agents. My strength is 17 years
+              in real manufacturing. I design the accounting loops, logic and roles myself, verify
+              the calculations on data and bring the tool into daily use.
+            </p>
+            <p>
+              If you have a development team, I'm the business analyst and project lead who brings
+              them verified logic and a working prototype instead of a vague spec. If you don't,
+              I handle internal accounting tasks myself.
+            </p>
+          </blockquote>
+        </figure>
       </div>
     </section>
 
-    <section class="section" id="privacy">
+    <section class="section section-alt" id="privacy">
       <div class="container">
         <div class="section-head">
-          <h2>What Is Public vs. Private</h2>
-          <p>Source code is proprietary value. Interfaces and demo metrics are public; live walkthroughs happen on a call.</p>
+          <h2>Open and closed</h2>
+          <p>Source code is commercial value. Here you see results and interfaces; live demos happen on a call.</p>
         </div>
         <div class="split">
           <div class="panel ok">
-            <h4>Publicly shown</h4>
+            <h4>What I show</h4>
             <ul>
-              <li>UI screenshots and end-to-end workflows</li>
-              <li>Features, user roles, and accounting loops</li>
-              <li>High-level architecture and tech stack</li>
-              <li>Results on synthetic demo datasets</li>
+              <li>Interface screenshots and workflows</li>
+              <li>Features, roles and accounting loops</li>
+              <li>High-level architecture and stack</li>
+              <li>Results on demo data</li>
             </ul>
           </div>
           <div class="panel hide">
-            <h4>Kept private</h4>
+            <h4>What I don't publish</h4>
             <ul>
-              <li>Source code repositories</li>
-              <li>Database schemas and calculation internals</li>
-              <li>Internal documents, keys, and tokens</li>
-              <li>Real company orders, names, or financial data</li>
+              <li>Source code</li>
+              <li>Database schema and algorithms</li>
+              <li>Internal documents and access keys</li>
+              <li>Real company data</li>
             </ul>
           </div>
         </div>
-        <div class="note">
-          <span>ⓘ</span>
-          <div>
-            <b>All screenshot data is synthetic.</b> Company names, employees, orders, amounts, and stock balances are fictional.
-            No real enterprise data is stored or published.
-          </div>
+        <p class="note">
+          <b>All data in screenshots and videos is synthetic.</b> Names, orders, amounts and stock levels are fictional.
+        </p>
+      </div>
+    </section>
+
+    <section class="contacts" id="contacts">
+      <div class="container contacts-inner">
+        <div>
+          <h2>I'll demo all four systems live</h2>
+          <p>
+            Looking for a remote role: production accounting analyst, automation project manager
+            or operations manager. The easiest way to reach me is hh.ru or Habr Career.
+          </p>
+        </div>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://nizhny-tagil.hh.ru/resume/8ba3e28bff0ae1a2eb0039ed1f7937696b4939" target="_blank" rel="noopener">Resume on hh.ru</a>
+          <a class="btn btn-ghost" href="https://career.habr.com/shubinsdv" target="_blank" rel="noopener">Habr Career</a>
+          <a class="btn btn-ghost" href="../assets/portfolio-dmitry.pdf" target="_blank" rel="noopener">PDF portfolio</a>
+          <a class="btn btn-ghost" href="https://github.com/fohnregister810-dev" target="_blank" rel="noopener">GitHub</a>
         </div>
       </div>
     </section>
 
-    <section class="section" id="contacts">
-      <div class="container">
-        <div class="contacts-box">
-          <div class="section-head">
-            <h2>Contacts &amp; Live Demo</h2>
-            <p>Open to remote roles: Production Accounting Analyst, Automation Project Lead, Operations Manager. Happy to demo all 4 systems live on a video call.</p>
-          </div>
-          <div class="cta-row">
-            <a class="btn btn-primary" href="https://nizhny-tagil.hh.ru/resume/8ba3e28bff0ae1a2eb0039ed1f7937696b4939" target="_blank" rel="noopener">Resume on hh.ru →</a>
-            <a class="btn btn-ghost" href="https://career.habr.com/shubinsdv" target="_blank" rel="noopener">Habr Career</a>
-            <a class="btn btn-ghost" href="../assets/portfolio-dmitry.pdf" target="_blank" rel="noopener">Download PDF (RU, 6p)</a>
-            <a class="btn btn-ghost" href="https://github.com/fohnregister810-dev" target="_blank" rel="noopener">GitHub</a>
-          </div>
-        </div>
-      </div>
-    </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div>© 2026 Dmitry. All screenshot data is synthetic demo data.</div>
+      <div>© 2026 Dmitry. Portfolio of production accounting systems.</div>
       <div class="footer-links">
         <a href="#cases">Cases</a>
         <a href="#video">Video</a>
         <a href="#privacy">Privacy</a>
-        <a href="../index.html">Русский</a>
-        <a href="https://career.habr.com/shubinsdv" target="_blank" rel="noopener">Habr Career</a>
-        <a href="https://github.com/fohnregister810-dev" target="_blank" rel="noopener">GitHub</a>
+        <a href="../index.html" lang="ru">Русская версия</a>
       </div>
     </div>
   </footer>
 
-  <div class="lightbox" aria-hidden="true">
+  <div class="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Screenshot viewer">
     <button class="close" type="button" aria-label="Close">×</button>
     <img src="" alt="">
   </div>

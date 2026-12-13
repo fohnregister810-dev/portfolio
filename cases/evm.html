@@ -15,41 +15,43 @@
   <meta property="og:url" content="https://fohnregister810-dev.github.io/portfolio/cases/evm.html">
   <meta property="og:image" content="https://fohnregister810-dev.github.io/portfolio/assets/og-cover.png">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#f3f4f1">
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../assets/styles.css">
 </head>
 <body>
+  <a class="skip" href="#main">Перейти к содержанию</a>
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="../index.html">
-        <span class="brand-mark">Д</span>
-        <span>Дмитрий<small>производство + автоматизация</small></span>
+        <span class="brand-mark" aria-hidden="true">Д</span>
+        <span class="brand-text">Дмитрий<small>производство и автоматизация учёта</small></span>
       </a>
-      <button class="nav-toggle" type="button" aria-label="Меню">Меню</button>
-      <nav class="nav">
+      <button class="nav-toggle" type="button" aria-label="Открыть меню" aria-controls="site-nav" aria-expanded="false">Меню</button>
+      <nav class="nav" id="site-nav" aria-label="Основная навигация">
         <a href="../index.html#cases">Кейсы</a>
         <a href="../index.html#video">Видео</a>
         <a href="../index.html#approach">Подход</a>
         <a href="../index.html#privacy">Приватность</a>
         <a href="../index.html#contacts">Контакты</a>
         <div class="lang-switch" aria-label="Выбор языка">
-          <span class="active">RU</span>
+          <span class="active" aria-current="true">RU</span>
           <a href="../en/cases/evm.html" hreflang="en">EN</a>
         </div>
       </nav>
     </div>
   </header>
 
-  <main>
+  <main id="main">
     <section class="case-hero">
       <div class="container">
         <a class="back" href="../index.html#cases">← Все кейсы</a>
-        <div class="eyebrow">Цеховая аналитика</div>
-        <h1>ЭВМ — управленческая аналитика цеха №4</h1>
+        <p class="eyebrow">Цеховая аналитика</p>
+        <h1>ЭВМ&nbsp;— управленческая аналитика цеха №4</h1>
         <p class="lead">
           Настольная программа для ежедневной работы с цифрами цеха: продажи год к году,
           сезонность, баланс склада, резервы в открытых заявках, контроль брака и автоматические
-          выводы — вместо ручного разбора пяти выгрузок Excel и 1С.
+          выводы&nbsp;— вместо ручного разбора пяти выгрузок Excel и 1С.
         </p>
         <div class="meta">
           <div class="item"><b>Роль</b>Архитектура, разработка, внедрение</div>
@@ -66,7 +68,7 @@
         <ul>
           <li>Цифры по продажам, остаткам 1С, литейному и производственному цехам лежали в пяти разных файлах Excel.</li>
           <li>Чтобы понять, какая позиция «горит» под ближайшие отгрузки, приходилось вручную сводить остатки и открытые заявки.</li>
-          <li>Затоваренные и дефицитные позиции не были видны в одном окне — деньги замораживались в лишних запасах.</li>
+          <li>Затоваренные и дефицитные позиции не были видны в одном окне&nbsp;— деньги замораживались в лишних запасах.</li>
           <li>Сезонность спроса и процент брака оценивались с задержкой, а не в ежедневном режиме.</li>
         </ul>
       </section>
@@ -118,13 +120,13 @@
         <p>Минутный обзор экранов ЭВМ на тестовом демо-наборе (1080p, русская озвучка).</p>
         <div class="video-card video-single">
           <div class="video-wrap">
-            <span class="video-badge">ДЕМО · 1 МИН</span>
+            <span class="video-badge">Демо, 1 мин</span>
             <video controls preload="metadata" poster="../assets/video/evm-demo-poster.webp">
               <source src="../assets/video/evm-demo.mp4" type="video/mp4">
             </video>
           </div>
           <div class="video-body">
-            <h3>ЭВМ — аналитика цеха №4 за 1 минуту</h3>
+            <h3>ЭВМ&nbsp;— аналитика цеха №4 за 1 минуту</h3>
             <p>Сводка 2025 vs 2026 → Каркасы и советник → Гирлянды и брак → Склад и резервы → Клиенты.</p>
           </div>
         </div>
@@ -135,23 +137,23 @@
         <p>Скриншоты сняты на 100% вымышленном демо-наборе. Реальные выгрузки 1С и клиенты не публикуются.</p>
         <div class="gallery">
           <figure class="figure wide" data-lightbox="../assets/screens/evm/summary.webp">
-            <img src="../assets/screens/evm/summary.webp" alt="ЭВМ — управленческая сводка" loading="lazy">
+            <img src="../assets/screens/evm/summary.webp" alt="ЭВМ&nbsp;— управленческая сводка" loading="lazy">
             <figcaption>Сводка: главные показатели, сравнение 2025 vs 2026, сигналы риска и автоматические выводы</figcaption>
           </figure>
           <figure class="figure" data-lightbox="../assets/screens/evm/frames.webp">
-            <img src="../assets/screens/evm/frames.webp" alt="ЭВМ — каркасы и советник" loading="lazy">
+            <img src="../assets/screens/evm/frames.webp" alt="ЭВМ&nbsp;— каркасы и советник" loading="lazy">
             <figcaption>Каркасы: тренд г/г, статусы запаса, карточка-советник и график 24 месяцев</figcaption>
           </figure>
           <figure class="figure" data-lightbox="../assets/screens/evm/garlands.webp">
-            <img src="../assets/screens/evm/garlands.webp" alt="ЭВМ — гирлянды и сезонность" loading="lazy">
+            <img src="../assets/screens/evm/garlands.webp" alt="ЭВМ&nbsp;— гирлянды и сезонность" loading="lazy">
             <figcaption>Гирлянды: концентрация ядра, сезонность литейного цеха и контроль брака</figcaption>
           </figure>
           <figure class="figure" data-lightbox="../assets/screens/evm/stock.webp">
-            <img src="../assets/screens/evm/stock.webp" alt="ЭВМ — баланс склада" loading="lazy">
+            <img src="../assets/screens/evm/stock.webp" alt="ЭВМ&nbsp;— баланс склада" loading="lazy">
             <figcaption>Склад: остатки 1С, резерв в заявках, свободный остаток, норма и доля склада</figcaption>
           </figure>
           <figure class="figure" data-lightbox="../assets/screens/evm/clients.webp">
-            <img src="../assets/screens/evm/clients.webp" alt="ЭВМ — клиенты цеха" loading="lazy">
+            <img src="../assets/screens/evm/clients.webp" alt="ЭВМ&nbsp;— клиенты цеха" loading="lazy">
             <figcaption>Клиенты: открытые заявки, просроченные отгрузки и детализация позиций</figcaption>
           </figure>
         </div>
@@ -187,7 +189,7 @@
 
       <section class="block">
         <h2>Результат на демо-данных</h2>
-        <p>Цифры тестового набора — показывают работу аналитического слоя и расчёт рисков вживую.</p>
+        <p>Цифры тестового набора&nbsp;— показывают работу аналитического слоя и расчёт рисков вживую.</p>
         <div class="results">
           <div class="result"><b>9 447</b><span>продаж каркасов за 12 мес</span></div>
           <div class="result"><b>2 159</b><span>шт. на складе (2,7 мес)</span></div>
@@ -211,7 +213,7 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div>© 2026 Дмитрий. Все данные на скриншотах — тестовые.</div>
+      <div>© 2026 Дмитрий. Все данные на скриншотах&nbsp;— тестовые.</div>
       <div class="footer-links">
         <a href="../index.html#cases">Кейсы</a>
         <a href="../index.html#privacy">Приватность</a>
@@ -221,7 +223,7 @@
     </div>
   </footer>
 
-  <div class="lightbox" aria-hidden="true">
+  <div class="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Просмотр скриншота">
     <button class="close" type="button" aria-label="Закрыть">×</button>
     <img src="" alt="">
   </div>

@@ -145,11 +145,11 @@ curl.exe -s -o NUL -w "%{http_code} %{content_type}\n" https://fohnregister810-d
 
 ## 9. Стиль
 
-- Палитра: `#0d1b2a`, `#1f5eff`, `#f5f7fb`, `#e2e8f2`, `#5a6b82`.
-- Шрифт: Segoe UI / system-ui.
-- Радиусы: 18–24 px, тени мягкие.
-- Компоненты: `.container`, `.btn`, `.case-card`, `.figure`, `.privacy`, `.note`.
-- Брейкпоинты: 900 px, 560 px.
+- Дизайн-система «Малахит»: бумага `#f3f4f1`, текст `#14181a`, акцент `#1d5245`, тёмная полоса `#0f2620`.
+- Шрифты: Spectral (заголовки) + Golos Text (текст), локально в `assets/fonts/`.
+- Без декоративных анимаций, свечений, градиентного текста и КАПСА в метках.
+- Компоненты: `.container`, `.btn`, `.datasheet`, `.case-card`, `.block`, `.figure`, `.privacy`, `.note`.
+- Брейкпоинты: 1000 px, 900 px, 560 px.
 
 Детали — `docs/STYLE.md`.
 
@@ -161,6 +161,7 @@ curl.exe -s -o NUL -w "%{http_code} %{content_type}\n" https://fohnregister810-d
 | `cases/*.html`, `en/cases/*.html` | четыре кейса (Takt, Заявки, ST Учёт, ЭВМ) |
 | `assets/styles.css` | все стили |
 | `assets/app.js` | меню и лайтбокс |
+| `assets/fonts/` | шрифты Spectral и Golos Text (woff2, SIL OFL) |
 | `assets/screens/**` | 20 скриншотов WebP + thumb с водяными знаками |
 | `assets/video/**` | промо + 4 видео-демо 1080p H.264 и постеры WebP |
 | `assets/portfolio-dmitry.pdf` | 6-страничная PDF-версия портфолио |
