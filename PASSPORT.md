@@ -33,9 +33,9 @@
 | Резюме hh.ru (Нижний Тагил) | https://nizhny-tagil.hh.ru/resume/8ba3e28bff0ae1a2eb0039ed1f7937696b4939 | основное резюме (трек B, 100%) |
 | hh.ru — Должность и условия | https://nizhny-tagil.hh.ru/resume/edit/8ba3e28bff0ae1a2eb0039ed1f7937696b4939/position | заголовок, удалёнка, зарплата |
 | hh.ru — О себе | https://nizhny-tagil.hh.ru/resume/edit/8ba3e28bff0ae1a2eb0039ed1f7937696b4939/about | позиционирование и ссылка на портфолио |
-| Профиль Хабр Карьера | https://career.habr.com/shubinsdv | профиль специалиста (Бизнес-аналитик / Системный аналитик, Senior, 180 000 ₽, удалённо) |
+| Профиль Хабр Карьера | https://career.habr.com/shubinsdv | профиль специалиста (Менеджер проекта / Бизнес-аналитик, Middle, от 160 000 ₽, удалённо) |
 | Хабр Карьера — Личные и фото | https://career.habr.com/profile/personal/edit | имя, город, загрузка аватара (`600×600` JPG) |
-| Хабр Карьера — Карьера/навыки | https://career.habr.com/profile/career/edit | специализация, грейд, навыки, зарплата, удалёнка |
+| Хабр Карьера — Специализация | https://career.habr.com/profile/specialization | специализация, грейд, зарплата, удалёнка |
 | Хабр Карьера — Опыт | https://career.habr.com/profile/experiences | синхронизируется с опытом на hh.ru |
 | Приватные репозитории систем | `takt`, `zayavki`, `buhgalteriya`, `evm` (private) | исходный код не публикуется |
 
