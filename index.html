@@ -72,7 +72,7 @@
           <div class="metric"><b>17</b><span>лет в производстве и на складе</span></div>
           <div class="metric"><b>5</b><span>цехов в управлении</span></div>
           <div class="metric"><b>30</b><span>человек в подчинении</span></div>
-          <div class="metric"><b>3</b><span>рабочие системы учёта</span></div>
+          <div class="metric"><b>4</b><span>рабочие системы учёта</span></div>
         </aside>
       </div>
     </section>
@@ -81,7 +81,7 @@
       <div class="container">
         <div class="section-head">
           <h2>Кейсы</h2>
-          <p>Три системы, которые я спроектировал и внедрил. Скриншоты — с тестовыми данными.</p>
+          <p>Четыре системы, которые я спроектировал и внедрил. Скриншоты — с тестовыми данными.</p>
         </div>
 
         <div class="cases">
@@ -146,6 +146,27 @@
               <img src="assets/screens/buh/payroll-thumb.webp" alt="ST Учёт — расчётная ведомость" loading="lazy">
             </div>
           </article>
+
+          <article class="case-card">
+            <div class="case-body">
+              <div class="kicker">Цеховая аналитика</div>
+              <h3>ЭВМ — аналитика цеха №4</h3>
+              <p>
+                Управленческая сводка 2025 vs 2026, продажи каркасов и гирлянд, сезонность,
+                баланс склада с резервом под заявки, контроль брака и автоматические выводы.
+              </p>
+              <div class="tags">
+                <span class="tag">Python 3.12</span><span class="tag">PyQt6</span>
+                <span class="tag">SQLite</span><span class="tag">1С / Excel</span>
+                <span class="tag">ABC-анализ</span>
+              </div>
+              <a class="case-link" href="cases/evm.html">Открыть кейс →</a>
+            </div>
+            <div class="case-media">
+              <span class="media-label">ДЕМО-ДАННЫЕ</span>
+              <img src="assets/screens/evm/summary-thumb.webp" alt="ЭВМ — управленческая сводка" loading="lazy">
+            </div>
+          </article>
         </div>
       </div>
     </section>
@@ -153,10 +174,27 @@
     <section class="section" id="video">
       <div class="container">
         <div class="section-head">
-          <h2>Видео-обзор и промо</h2>
-          <p>Короткий промо-ролик и подробный 2-минутный разбор Takt. Все данные на экране — тестовые.</p>
+          <h2>Видео-обзоры и промо</h2>
+          <p>Промо портфолио и видео-разбор каждой из четырёх систем. Все данные на экране — тестовые.</p>
         </div>
         <div class="video-grid">
+          <article class="video-card featured">
+            <div class="video-wrap">
+              <span class="video-badge">ПРОМО · 0:45</span>
+              <video controls preload="metadata" poster="assets/video/promo-poster.webp">
+                <source src="assets/video/promo.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="video-body">
+              <h3>Промо портфолио — производство, где всё связано</h3>
+              <p>Краткая визитка систем учёта: промышленные сцены и реальные скриншоты Takt с водяным знаком.</p>
+              <div class="video-meta">
+                <span>1920×1080 · H.264</span>
+                <span>Озвучка RU</span>
+                <span>Демо-данные</span>
+              </div>
+            </div>
+          </article>
           <article class="video-card">
             <div class="video-wrap">
               <span class="video-badge">ДЕМО · 2 МИН</span>
@@ -176,14 +214,48 @@
           </article>
           <article class="video-card">
             <div class="video-wrap">
-              <span class="video-badge">ПРОМО · 0:45</span>
-              <video controls preload="metadata" poster="assets/video/promo-poster.webp">
-                <source src="assets/video/promo.mp4" type="video/mp4">
+              <span class="video-badge">ДЕМО · 1 МИН</span>
+              <video controls preload="metadata" poster="assets/video/zayavki-demo-poster.webp">
+                <source src="assets/video/zayavki-demo.mp4" type="video/mp4">
               </video>
             </div>
             <div class="video-body">
-              <h3>Промо портфолио — производство, где всё связано</h3>
-              <p>Краткая визитка систем учёта: промышленные сцены и реальные скриншоты Takt с водяным знаком.</p>
+              <h3>Заявки в производство — обзор за 1 минуту</h3>
+              <p>Журнал заявок, группировка отгрузок по датам, просрочки, расчёт «К производству» и HTTPS-сервер склада.</p>
+              <div class="video-meta">
+                <span>1920×1080 · H.264</span>
+                <span>Озвучка RU</span>
+                <span>Демо-данные</span>
+              </div>
+            </div>
+          </article>
+          <article class="video-card">
+            <div class="video-wrap">
+              <span class="video-badge">ДЕМО · 1 МИН</span>
+              <video controls preload="metadata" poster="assets/video/uchet-demo-poster.webp">
+                <source src="assets/video/uchet-demo.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="video-body">
+              <h3>ST Учёт — ведомость и KPI за 1 минуту</h3>
+              <p>Сделки за день, табель по дням, доплаты, авансы, расчётная ведомость, KPI по цехам и экспорт в Excel.</p>
+              <div class="video-meta">
+                <span>1920×1080 · H.264</span>
+                <span>Озвучка RU</span>
+                <span>Демо-данные</span>
+              </div>
+            </div>
+          </article>
+          <article class="video-card">
+            <div class="video-wrap">
+              <span class="video-badge">ДЕМО · 1 МИН</span>
+              <video controls preload="metadata" poster="assets/video/evm-demo-poster.webp">
+                <source src="assets/video/evm-demo.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="video-body">
+              <h3>ЭВМ — аналитика цеха №4 за 1 минуту</h3>
+              <p>Сводка 2025 vs 2026, каркасы и советник, гирлянды и контроль брака, склад с резервами и клиенты.</p>
               <div class="video-meta">
                 <span>1920×1080 · H.264</span>
                 <span>Озвучка RU</span>
