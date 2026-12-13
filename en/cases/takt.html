@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Takt — Manufacturing Management Platform · Dmitry's Portfolio</title>
+  <meta name="description" content="Takt case study: orders, warehouse, workshop tasks, shift output, payroll, and analytics in one platform. Python, PyQt6, FastAPI, SQLAlchemy.">
+  <link rel="canonical" href="https://fohnregister810-dev.github.io/portfolio/en/cases/takt.html">
+  <link rel="alternate" hreflang="ru" href="https://fohnregister810-dev.github.io/portfolio/cases/takt.html">
+  <link rel="alternate" hreflang="en" href="https://fohnregister810-dev.github.io/portfolio/en/cases/takt.html">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Takt — Manufacturing Management Platform">
+  <meta property="og:description" content="Orders, inventory, workshop tasks, payroll, and analytics in one window. Python, PyQt6, FastAPI, SQLAlchemy.">
+  <meta property="og:url" content="https://fohnregister810-dev.github.io/portfolio/en/cases/takt.html">
+  <meta property="og:image" content="https://fohnregister810-dev.github.io/portfolio/assets/og-cover.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark">D</span>
+        <span>Dmitry<small>manufacturing + automation</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Menu">Menu</button>
+      <nav class="nav">
+        <a href="../index.html#cases">Cases</a>
+        <a href="../index.html#video">Video</a>
+        <a href="../index.html#approach">Approach</a>
+        <a href="../index.html#privacy">Privacy</a>
+        <a href="../index.html#contacts">Contacts</a>
+        <div class="lang-switch" aria-label="Language switcher">
+          <a href="../../cases/takt.html" hreflang="ru">RU</a>
+          <span class="active">EN</span>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="case-hero">
+      <div class="container">
+        <a class="back" href="../index.html#cases">← All cases</a>
+        <div class="eyebrow">Flagship · Platform</div>
+        <h1>Takt — Unified Manufacturing Management Platform</h1>
+        <p class="lead">
+          Orders and shipments, warehouse and 1C import, workshop tasks, shift output, payroll,
+          owner analytics, and role permissions in one application. Replaces scattered Excel sheets and paper logs.
+        </p>
+        <div class="meta">
+          <div class="item"><b>Role</b>Architecture, development, rollout</div>
+          <div class="item"><b>Year</b>2026</div>
+          <div class="item"><b>Deployment</b>Desktop + Server</div>
+          <div class="item"><b>Status</b>Working product</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <section class="block">
+        <h2>The Problem</h2>
+        <p>A 5-workshop facility and warehouse operated in disconnected silos:</p>
+        <ul>
+          <li>orders lived in spreadsheets and chats — shipment deadlines were missed;</li>
+          <li>stock levels drifted apart between manual logs and 1C exports;</li>
+          <li>workshop tasks stayed on paper or in the foreman's head;</li>
+          <li>piecework and payroll lived in separate files with error-prone manual math;</li>
+          <li>management only saw the real picture after reconciling multiple spreadsheets.</li>
+        </ul>
+      </section>
+
+      <section class="block">
+        <h2>What Was Built</h2>
+        <div class="arch">
+          <div class="arch-card">
+            <h4>Orders &amp; Shipments</h4>
+            <ul>
+              <li>order and line-item journal</li>
+              <li>overdue and readiness tracking</li>
+              <li>daily and weekly shipment schedule</li>
+              <li>shipment reversal with stock return</li>
+            </ul>
+          </div>
+          <div class="arch-card">
+            <h4>Warehouse &amp; Production</h4>
+            <ul>
+              <li>real-time stock and movement ledger</li>
+              <li>Excel / 1C inventory import</li>
+              <li>net requirement ("To Produce") &amp; deficit math</li>
+              <li>workshop task sheets and Excel export</li>
+            </ul>
+          </div>
+          <div class="arch-card">
+            <h4>Output &amp; Payroll</h4>
+            <ul>
+              <li>shift logs and piece-rate output</li>
+              <li>timesheets and hourly wages</li>
+              <li>bonuses, advances, and deductions</li>
+              <li>unified payroll settlement sheet</li>
+            </ul>
+          </div>
+          <div class="arch-card">
+            <h4>Analytics &amp; Access</h4>
+            <ul>
+              <li>warehouse health and ABC classification</li>
+              <li>seasonality-aware stock norm advisor</li>
+              <li>unit economics: payroll, scrap, margin</li>
+              <li>6 RBAC roles, audit log, Ed25519 licensing</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="block">
+        <h2>Video Demo</h2>
+        <p>2-minute guided walkthrough on the synthetic demo dataset (Russian voiceover, 1080p).</p>
+        <div class="video-card video-single">
+          <div class="video-wrap">
+            <span class="video-badge">DEMO · 2 MIN</span>
+            <video controls preload="metadata" poster="../../assets/video/takt-demo-poster.webp">
+              <source src="../../assets/video/takt-demo.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="video-body">
+            <h3>Takt — End-to-End Walkthrough</h3>
+            <p>Dashboard → Orders → Shipments → Warehouse → To Produce → Payroll → Analytics → Stock Advisor.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="block">
+        <h2>Screens</h2>
+        <p>All data shown in screenshots is synthetic demo data. No real enterprise data is published.</p>
+        <div class="gallery">
+          <figure class="figure wide" data-lightbox="../../assets/screens/takt/dashboard.webp">
+            <img src="../../assets/screens/takt/dashboard.webp" alt="Takt — dashboard" loading="lazy">
+            <figcaption>Dashboard: daily KPIs, overdue shipments, stock deficits, workflow checklist</figcaption>
+          </figure>
+          <figure class="figure" data-lightbox="../../assets/screens/takt/orders.webp">
+            <img src="../../assets/screens/takt/orders.webp" alt="Takt — order journal" loading="lazy">
+            <figcaption>Order journal: statuses, deadlines, priorities</figcaption>
+          </figure>
+          <figure class="figure" data-lightbox="../../assets/screens/takt/shipments.webp">
+            <img src="../../assets/screens/takt/shipments.webp" alt="Takt — daily shipments" loading="lazy">
+            <figcaption>Daily shipments: overdue, today, this week</figcaption>
+          </figure>
+          <figure class="figure" data-lightbox="../../assets/screens/takt/stock.webp">
+            <img src="../../assets/screens/takt/stock.webp" alt="Takt — warehouse stock" loading="lazy">
+            <figcaption>Warehouse: stock on hand, target norms, movements</figcaption>
+          </figure>
+          <figure class="figure" data-lightbox="../../assets/screens/takt/planning.webp">
+            <img src="../../assets/screens/takt/planning.webp" alt="Takt — production planning" loading="lazy">
+            <figcaption>"To Produce": gross demand minus available stock</figcaption>
+          </figure>
+          <figure class="figure" data-lightbox="../../assets/screens/takt/payroll.webp">
+            <img src="../../assets/screens/takt/payroll.webp" alt="Takt — payroll sheet" loading="lazy">
+            <figcaption>Payroll: piecework, hourly pay, bonuses, advances, net payout</figcaption>
+          </figure>
+          <figure class="figure" data-lightbox="../../assets/screens/takt/analytics.webp">
+            <img src="../../assets/screens/takt/analytics.webp" alt="Takt — analytics" loading="lazy">
+            <figcaption>Analytics: sales, stock deficits, payroll share, scrap</figcaption>
+          </figure>
+          <figure class="figure" data-lightbox="../../assets/screens/takt/advisor.webp">
+            <img src="../../assets/screens/takt/advisor.webp" alt="Takt — stock advisor" loading="lazy">
+            <figcaption>Advisor: seasonality and recommended target stock</figcaption>
+          </figure>
+          <figure class="figure" data-lightbox="../../assets/screens/takt/catalog.webp">
+            <img src="../../assets/screens/takt/catalog.webp" alt="Takt — catalog" loading="lazy">
+            <figcaption>Catalog: finished goods, raw materials, piece rates, norms</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="block">
+        <h2>Architecture</h2>
+        <div class="arch">
+          <div class="arch-card">
+            <h4>Desktop Client</h4>
+            <ul>
+              <li>Python 3.12 + PyQt6</li>
+              <li>local standalone SQLite mode</li>
+              <li>networked client via FastAPI</li>
+              <li>identical UI across Local and Remote modes</li>
+            </ul>
+          </div>
+          <div class="arch-card">
+            <h4>Server &amp; Data</h4>
+            <ul>
+              <li>FastAPI + Uvicorn with modular routers</li>
+              <li>SQLAlchemy 2.0 + Alembic migrations</li>
+              <li>PostgreSQL 16+ or SQLite</li>
+              <li>multi-tenant isolation via company_id</li>
+            </ul>
+          </div>
+          <div class="arch-card">
+            <h4>Security</h4>
+            <ul>
+              <li>6 RBAC roles and full audit trail</li>
+              <li>Ed25519 signed licenses</li>
+              <li>cold SQLite backup snapshots</li>
+              <li>session security and login rate limiting</li>
+            </ul>
+          </div>
+          <div class="arch-card">
+            <h4>Quality</h4>
+            <ul>
+              <li>pytest test suite covering API and UI</li>
+              <li>versioned schema migrations</li>
+              <li>project passport and release checks</li>
+              <li>reproducible demo seed pipelines</li>
+            </ul>
+          </div>
+        </div>
+        <div class="stack">
+          <span>Python 3.12</span><span>PyQt6</span><span>FastAPI</span><span>Uvicorn</span>
+          <span>SQLAlchemy 2.0</span><span>Alembic</span><span>PostgreSQL</span><span>SQLite</span>
+          <span>Pydantic</span><span>bcrypt</span><span>cryptography</span><span>openpyxl</span><span>pytest</span>
+        </div>
+      </section>
+
+      <section class="block">
+        <h2>Demo Dataset Metrics</h2>
+        <p>Figures below come from the synthetic demo dataset — not any real plant — demonstrating realistic operational volume.</p>
+        <div class="results">
+          <div class="result"><b>40</b><span>open orders in journal</span></div>
+          <div class="result"><b>13</b><span>stock deficit items</span></div>
+          <div class="result"><b>12</b><span>months of sales history</span></div>
+          <div class="result"><b>6</b><span>RBAC access roles</span></div>
+        </div>
+      </section>
+
+      <section class="block">
+        <h2>What Is Kept Private</h2>
+        <div class="privacy">
+          <h3>Source code and database schema are private</h3>
+          <p>
+            Source code, schema definitions, and internal algorithms are proprietary. I am happy to demonstrate
+            the live application on a video call and discuss architectural decisions without sharing source files.
+          </p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2026 Dmitry. All screenshot data is synthetic demo data.</div>
+      <div class="footer-links">
+        <a href="../index.html#cases">Cases</a>
+        <a href="../index.html#privacy">Privacy</a>
+        <a href="../../cases/takt.html">Русский</a>
+        <a href="https://github.com/fohnregister810-dev" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" aria-hidden="true">
+    <button class="close" type="button" aria-label="Close">×</button>
+    <img src="" alt="">
+  </div>
+  <script src="../../assets/app.js"></script>
+</body>
+</html>
