@@ -15,40 +15,42 @@
   <meta property="og:url" content="https://fohnregister810-dev.github.io/portfolio/cases/takt.html">
   <meta property="og:image" content="https://fohnregister810-dev.github.io/portfolio/assets/og-cover.png">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#f3f4f1">
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../assets/styles.css">
 </head>
 <body>
+  <a class="skip" href="#main">Перейти к содержанию</a>
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="../index.html">
-        <span class="brand-mark">Д</span>
-        <span>Дмитрий<small>производство + автоматизация</small></span>
+        <span class="brand-mark" aria-hidden="true">Д</span>
+        <span class="brand-text">Дмитрий<small>производство и автоматизация учёта</small></span>
       </a>
-      <button class="nav-toggle" type="button" aria-label="Меню">Меню</button>
-      <nav class="nav">
+      <button class="nav-toggle" type="button" aria-label="Открыть меню" aria-controls="site-nav" aria-expanded="false">Меню</button>
+      <nav class="nav" id="site-nav" aria-label="Основная навигация">
         <a href="../index.html#cases">Кейсы</a>
         <a href="../index.html#video">Видео</a>
         <a href="../index.html#approach">Подход</a>
         <a href="../index.html#privacy">Приватность</a>
         <a href="../index.html#contacts">Контакты</a>
         <div class="lang-switch" aria-label="Выбор языка">
-          <span class="active">RU</span>
+          <span class="active" aria-current="true">RU</span>
           <a href="../en/cases/takt.html" hreflang="en">EN</a>
         </div>
       </nav>
     </div>
   </header>
 
-  <main>
+  <main id="main">
     <section class="case-hero">
       <div class="container">
         <a class="back" href="../index.html#cases">← Все кейсы</a>
-        <div class="eyebrow">Флагман · платформа</div>
-        <h1>Takt — единая платформа управления производством</h1>
+        <p class="eyebrow">Платформа управления производством</p>
+        <h1>Takt&nbsp;— единая платформа управления производством</h1>
         <p class="lead">
           Заказы и отгрузки, склад и импорт 1С, задания цехам, смена и выработка, зарплата,
-          аналитика собственника и роли — в одном окне. Заменяет набор из Excel, бумажных журналов
+          аналитика собственника и роли&nbsp;— в одном окне. Заменяет набор из Excel, бумажных журналов
           и разрозненных файлов.
         </p>
         <div class="meta">
@@ -67,10 +69,10 @@
           Производство из пяти цехов и склада жило в нескольких параллельных реальностях:
         </p>
         <ul>
-          <li>заказы — в Excel и переписке, сроки отгрузки теряются;</li>
-          <li>остатки — в журналах и выгрузках 1С, которые расходятся между собой;</li>
-          <li>задания цехам — на бумаге и в голове мастера;</li>
-          <li>выработка и зарплата — в отдельных таблицах, с ручным пересчётом и ошибками;</li>
+          <li>заказы&nbsp;— в Excel и переписке, сроки отгрузки теряются;</li>
+          <li>остатки&nbsp;— в журналах и выгрузках 1С, которые расходятся между собой;</li>
+          <li>задания цехам&nbsp;— на бумаге и в голове мастера;</li>
+          <li>выработка и зарплата&nbsp;— в отдельных таблицах, с ручным пересчётом и ошибками;</li>
           <li>собственник видит картину только после сведения всех файлов.</li>
         </ul>
         <p>
@@ -126,13 +128,13 @@
         <p>Двухминутный разбор экранов Takt на тестовом демо-наборе (1080p, русская озвучка).</p>
         <div class="video-card video-single">
           <div class="video-wrap">
-            <span class="video-badge">ДЕМО · 2 МИН</span>
+            <span class="video-badge">Демо, 2 мин</span>
             <video controls preload="metadata" poster="../assets/video/takt-demo-poster.webp">
               <source src="../assets/video/takt-demo.mp4" type="video/mp4">
             </video>
           </div>
           <div class="video-body">
-            <h3>Takt — сквозной проход по контурам</h3>
+            <h3>Takt&nbsp;— сквозной проход по контурам</h3>
             <p>Обзор → Заказы → Отгрузки → Склад → К производству → Ведомость → Аналитика → Советник.</p>
           </div>
         </div>
@@ -143,39 +145,39 @@
         <p>Скриншоты с тестовыми данными. Реальные данные предприятий не публикуются.</p>
         <div class="gallery">
           <figure class="figure wide" data-lightbox="../assets/screens/takt/dashboard.webp">
-            <img src="../assets/screens/takt/dashboard.webp" alt="Takt — обзор производства" loading="lazy">
+            <img src="../assets/screens/takt/dashboard.webp" alt="Takt&nbsp;— обзор производства" loading="lazy">
             <figcaption>Обзор: KPI дня, просрочки, дефицит, подсказки рабочего цикла</figcaption>
           </figure>
           <figure class="figure" data-lightbox="../assets/screens/takt/orders.webp">
-            <img src="../assets/screens/takt/orders.webp" alt="Takt — журнал заказов" loading="lazy">
+            <img src="../assets/screens/takt/orders.webp" alt="Takt&nbsp;— журнал заказов" loading="lazy">
             <figcaption>Журнал заказов: статусы, сроки, приоритеты</figcaption>
           </figure>
           <figure class="figure" data-lightbox="../assets/screens/takt/shipments.webp">
-            <img src="../assets/screens/takt/shipments.webp" alt="Takt — отгрузки по дням" loading="lazy">
+            <img src="../assets/screens/takt/shipments.webp" alt="Takt&nbsp;— отгрузки по дням" loading="lazy">
             <figcaption>Отгрузки по дням: просрочено, сегодня, неделя</figcaption>
           </figure>
           <figure class="figure" data-lightbox="../assets/screens/takt/stock.webp">
-            <img src="../assets/screens/takt/stock.webp" alt="Takt — остатки склада" loading="lazy">
+            <img src="../assets/screens/takt/stock.webp" alt="Takt&nbsp;— остатки склада" loading="lazy">
             <figcaption>Склад: остатки, нормы, движения</figcaption>
           </figure>
           <figure class="figure" data-lightbox="../assets/screens/takt/planning.webp">
-            <img src="../assets/screens/takt/planning.webp" alt="Takt — к производству" loading="lazy">
+            <img src="../assets/screens/takt/planning.webp" alt="Takt&nbsp;— к производству" loading="lazy">
             <figcaption>«К производству»: потребность минус остаток</figcaption>
           </figure>
           <figure class="figure" data-lightbox="../assets/screens/takt/payroll.webp">
-            <img src="../assets/screens/takt/payroll.webp" alt="Takt — расчётная ведомость" loading="lazy">
+            <img src="../assets/screens/takt/payroll.webp" alt="Takt&nbsp;— расчётная ведомость" loading="lazy">
             <figcaption>Ведомость: сделка, часы, доплаты, авансы, к выплате</figcaption>
           </figure>
           <figure class="figure" data-lightbox="../assets/screens/takt/analytics.webp">
-            <img src="../assets/screens/takt/analytics.webp" alt="Takt — аналитика склада" loading="lazy">
+            <img src="../assets/screens/takt/analytics.webp" alt="Takt&nbsp;— аналитика склада" loading="lazy">
             <figcaption>Аналитика: продажи, дефицит, ФОТ, брак</figcaption>
           </figure>
           <figure class="figure" data-lightbox="../assets/screens/takt/advisor.webp">
-            <img src="../assets/screens/takt/advisor.webp" alt="Takt — советник по нормам" loading="lazy">
+            <img src="../assets/screens/takt/advisor.webp" alt="Takt&nbsp;— советник по нормам" loading="lazy">
             <figcaption>Советник: сезонность и рекомендуемая норма запаса</figcaption>
           </figure>
           <figure class="figure" data-lightbox="../assets/screens/takt/catalog.webp">
-            <img src="../assets/screens/takt/catalog.webp" alt="Takt — номенклатура" loading="lazy">
+            <img src="../assets/screens/takt/catalog.webp" alt="Takt&nbsp;— номенклатура" loading="lazy">
             <figcaption>Номенклатура: изделия, сырьё, расценки, нормы</figcaption>
           </figure>
         </div>
@@ -231,7 +233,7 @@
       <section class="block">
         <h2>Результат на демо-данных</h2>
         <p>
-          Ниже — цифры тестового набора, а не показатели конкретного предприятия. Они показывают,
+          Ниже&nbsp;— цифры тестового набора, а не показатели конкретного предприятия. Они показывают,
           что система работает на живом объёме данных, а не на трёх записях.
         </p>
         <div class="results">
@@ -258,7 +260,7 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div>© 2026 Дмитрий. Все данные на скриншотах — тестовые.</div>
+      <div>© 2026 Дмитрий. Все данные на скриншотах&nbsp;— тестовые.</div>
       <div class="footer-links">
         <a href="../index.html#cases">Кейсы</a>
         <a href="../index.html#privacy">Приватность</a>
@@ -268,7 +270,7 @@
     </div>
   </footer>
 
-  <div class="lightbox" aria-hidden="true">
+  <div class="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Просмотр скриншота">
     <button class="close" type="button" aria-label="Закрыть">×</button>
     <img src="" alt="">
   </div>

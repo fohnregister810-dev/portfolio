@@ -15,18 +15,20 @@
   <meta property="og:url" content="https://fohnregister810-dev.github.io/portfolio/en/cases/uchet.html">
   <meta property="og:image" content="https://fohnregister810-dev.github.io/portfolio/assets/og-cover.png">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#f3f4f1">
   <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../../assets/styles.css">
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="../index.html">
-        <span class="brand-mark">D</span>
-        <span>Dmitry<small>manufacturing + automation</small></span>
+        <span class="brand-mark" aria-hidden="true">D</span>
+        <span class="brand-text">Dmitry<small>manufacturing &amp; accounting automation</small></span>
       </a>
-      <button class="nav-toggle" type="button" aria-label="Menu">Menu</button>
-      <nav class="nav">
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-controls="site-nav" aria-expanded="false">Menu</button>
+      <nav class="nav" id="site-nav" aria-label="Main navigation">
         <a href="../index.html#cases">Cases</a>
         <a href="../index.html#video">Video</a>
         <a href="../index.html#approach">Approach</a>
@@ -34,17 +36,17 @@
         <a href="../index.html#contacts">Contacts</a>
         <div class="lang-switch" aria-label="Language switcher">
           <a href="../../cases/uchet.html" hreflang="ru">RU</a>
-          <span class="active">EN</span>
+          <span class="active" aria-current="true">EN</span>
         </div>
       </nav>
     </div>
   </header>
 
-  <main>
+  <main id="main">
     <section class="case-hero">
       <div class="container">
         <a class="back" href="../index.html#cases">← All cases</a>
-        <div class="eyebrow">Output &amp; Payroll</div>
+        <p class="eyebrow">Output &amp; payroll</p>
         <h1>ST Uchet — Piecework, Timesheets &amp; Payroll</h1>
         <p class="lead">
           Unified tracking of employees, piecework and hourly wages, bonuses, advances, and deductions.
@@ -117,7 +119,7 @@
         <p>1-minute walkthrough of ST Uchet on the synthetic demo dataset (1080p, Russian voiceover).</p>
         <div class="video-card video-single">
           <div class="video-wrap">
-            <span class="video-badge">DEMO · 1 MIN</span>
+            <span class="video-badge">Demo, 1 min</span>
             <video controls preload="metadata" poster="../../assets/video/uchet-demo-poster.webp">
               <source src="../../assets/video/uchet-demo.mp4" type="video/mp4">
             </video>
@@ -216,7 +218,7 @@
     </div>
   </footer>
 
-  <div class="lightbox" aria-hidden="true">
+  <div class="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Screenshot viewer">
     <button class="close" type="button" aria-label="Close">×</button>
     <img src="" alt="">
   </div>

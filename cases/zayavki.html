@@ -15,36 +15,38 @@
   <meta property="og:url" content="https://fohnregister810-dev.github.io/portfolio/cases/zayavki.html">
   <meta property="og:image" content="https://fohnregister810-dev.github.io/portfolio/assets/og-cover.png">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#f3f4f1">
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../assets/styles.css">
 </head>
 <body>
+  <a class="skip" href="#main">Перейти к содержанию</a>
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="../index.html">
-        <span class="brand-mark">Д</span>
-        <span>Дмитрий<small>производство + автоматизация</small></span>
+        <span class="brand-mark" aria-hidden="true">Д</span>
+        <span class="brand-text">Дмитрий<small>производство и автоматизация учёта</small></span>
       </a>
-      <button class="nav-toggle" type="button" aria-label="Меню">Меню</button>
-      <nav class="nav">
+      <button class="nav-toggle" type="button" aria-label="Открыть меню" aria-controls="site-nav" aria-expanded="false">Меню</button>
+      <nav class="nav" id="site-nav" aria-label="Основная навигация">
         <a href="../index.html#cases">Кейсы</a>
         <a href="../index.html#video">Видео</a>
         <a href="../index.html#approach">Подход</a>
         <a href="../index.html#privacy">Приватность</a>
         <a href="../index.html#contacts">Контакты</a>
         <div class="lang-switch" aria-label="Выбор языка">
-          <span class="active">RU</span>
+          <span class="active" aria-current="true">RU</span>
           <a href="../en/cases/zayavki.html" hreflang="en">EN</a>
         </div>
       </nav>
     </div>
   </header>
 
-  <main>
+  <main id="main">
     <section class="case-hero">
       <div class="container">
         <a class="back" href="../index.html#cases">← Все кейсы</a>
-        <div class="eyebrow">Производственный контур</div>
+        <p class="eyebrow">Производственный контур</p>
         <h1>Заявки в производство</h1>
         <p class="lead">
           Настольная система для цеха и склада: журнал заявок, контроль сроков отгрузки,
@@ -64,7 +66,7 @@
       <section class="block">
         <h2>Проблема</h2>
         <ul>
-          <li>Заявки ведутся в журнале и Excel — часть теряется, часть дублируется.</li>
+          <li>Заявки ведутся в журнале и Excel&nbsp;— часть теряется, часть дублируется.</li>
           <li>Сроки отгрузки не контролируются: просрочка выясняется постфактум.</li>
           <li>Склад и производство видят разные остатки.</li>
           <li>Расчёт потребности «что производить» делается вручную и с ошибками.</li>
@@ -118,13 +120,13 @@
         <p>Минутный обзор системы «Заявки в производство» на тестовом демо-наборе (1080p, русская озвучка).</p>
         <div class="video-card video-single">
           <div class="video-wrap">
-            <span class="video-badge">ДЕМО · 1 МИН</span>
+            <span class="video-badge">Демо, 1 мин</span>
             <video controls preload="metadata" poster="../assets/video/zayavki-demo-poster.webp">
               <source src="../assets/video/zayavki-demo.mp4" type="video/mp4">
             </video>
           </div>
           <div class="video-body">
-            <h3>Заявки в производство — обзор за 1 минуту</h3>
+            <h3>Заявки в производство&nbsp;— обзор за 1 минуту</h3>
             <p>Журнал заявок → Отгрузки по датам и просрочки → Расчёт «К производству» → HTTPS-сервер склада.</p>
           </div>
         </div>
@@ -135,11 +137,11 @@
         <p>Скриншоты с тестовыми данными. Реальные заявки предприятий не публикуются.</p>
         <div class="gallery">
           <figure class="figure wide" data-lightbox="../assets/screens/zayavki/journal.webp">
-            <img src="../assets/screens/zayavki/journal.webp" alt="Заявки — журнал" loading="lazy">
+            <img src="../assets/screens/zayavki/journal.webp" alt="Заявки&nbsp;— журнал" loading="lazy">
             <figcaption>Журнал заявок: статусы, сроки, цеха, количество</figcaption>
           </figure>
           <figure class="figure wide" data-lightbox="../assets/screens/zayavki/summary.webp">
-            <img src="../assets/screens/zayavki/summary.webp" alt="Заявки — отгрузки по датам" loading="lazy">
+            <img src="../assets/screens/zayavki/summary.webp" alt="Заявки&nbsp;— отгрузки по датам" loading="lazy">
             <figcaption>Отгрузки: просрочено, сегодня, завтра; сводка и отметки</figcaption>
           </figure>
         </div>
@@ -175,11 +177,11 @@
 
       <section class="block">
         <h2>Результат на демо-данных</h2>
-        <p>Цифры тестового набора — показывают, что система держит живой объём заявок.</p>
+        <p>Цифры тестового набора&nbsp;— показывают, что система держит живой объём заявок.</p>
         <div class="results">
           <div class="result"><b>36</b><span>заявок в журнале</span></div>
           <div class="result"><b>26</b><span>не отгружено, видны сроки</span></div>
-          <div class="result"><b>12</b><span>просроченных — под контролем</span></div>
+          <div class="result"><b>12</b><span>просроченных&nbsp;— под контролем</span></div>
           <div class="result"><b>10</b><span>отгружено</span></div>
         </div>
       </section>
@@ -199,7 +201,7 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div>© 2026 Дмитрий. Все данные на скриншотах — тестовые.</div>
+      <div>© 2026 Дмитрий. Все данные на скриншотах&nbsp;— тестовые.</div>
       <div class="footer-links">
         <a href="../index.html#cases">Кейсы</a>
         <a href="../index.html#privacy">Приватность</a>
@@ -209,7 +211,7 @@
     </div>
   </footer>
 
-  <div class="lightbox" aria-hidden="true">
+  <div class="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Просмотр скриншота">
     <button class="close" type="button" aria-label="Закрыть">×</button>
     <img src="" alt="">
   </div>
