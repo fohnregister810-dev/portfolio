@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Заявки в производство — кейс · Портфолио Дмитрия</title>
+  <meta name="description" content="Кейс «Заявки в производство»: журнал заявок, отгрузки по дням, расчёт к производству и рекомендуемый остаток. Python, CustomTkinter, SQLite.">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark">Д</span>
+        <span>Дмитрий<small>производство + автоматизация</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Меню">Меню</button>
+      <nav class="nav">
+        <a href="../index.html#cases">Кейсы</a>
+        <a href="../index.html#approach">Подход</a>
+        <a href="../index.html#privacy">Приватность</a>
+        <a href="../index.html#contacts">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="case-hero">
+      <div class="container">
+        <a class="back" href="../index.html#cases">← Все кейсы</a>
+        <div class="eyebrow">Производственный контур</div>
+        <h1>Заявки в производство</h1>
+        <p class="lead">
+          Настольная система для цеха и склада: журнал заявок, контроль сроков отгрузки,
+          сводка по дням и неделям, расчёт «К производству» и рекомендуемый остаток.
+          Заменяет ручные журналы и разрозненные Excel-файлы.
+        </p>
+        <div class="meta">
+          <div class="item"><b>Роль</b>Архитектура, разработка, внедрение</div>
+          <div class="item"><b>Период</b>2026</div>
+          <div class="item"><b>Формат</b>Windows desktop + сервер склада</div>
+          <div class="item"><b>Статус</b>Работающий продукт</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <section class="block">
+        <h2>Проблема</h2>
+        <ul>
+          <li>Заявки ведутся в журнале и Excel — часть теряется, часть дублируется.</li>
+          <li>Сроки отгрузки не контролируются: просрочка выясняется постфактум.</li>
+          <li>Склад и производство видят разные остатки.</li>
+          <li>Расчёт потребности «что производить» делается вручную и с ошибками.</li>
+        </ul>
+      </section>
+
+      <section class="block">
+        <h2>Что сделано</h2>
+        <div class="arch">
+          <div class="arch-card">
+            <h4>Журнал заявок</h4>
+            <ul>
+              <li>заявки, клиенты, изделия, цеха</li>
+              <li>статусы: в работе, готово, отгружено</li>
+              <li>контроль просрочек и «цикл, дн.»</li>
+              <li>поиск и фильтры</li>
+            </ul>
+          </div>
+          <div class="arch-card">
+            <h4>Отгрузки</h4>
+            <ul>
+              <li>группировка: просрочено, сегодня, завтра, неделя</li>
+              <li>быстрая отметка отгрузки</li>
+              <li>сводка по датам и цехам</li>
+              <li>печать заданий</li>
+            </ul>
+          </div>
+          <div class="arch-card">
+            <h4>К производству</h4>
+            <ul>
+              <li>потребность минус фактический остаток</li>
+              <li>режимы «под заказы» и «заказы + запас»</li>
+              <li>рекомендуемый остаток</li>
+              <li>экспорт в Excel</li>
+            </ul>
+          </div>
+          <div class="arch-card">
+            <h4>Надёжность</h4>
+            <ul>
+              <li>HTTPS-сервер склада</li>
+              <li>снимки базы и проверка целостности</li>
+              <li>подписанные обновления Ed25519</li>
+              <li>резервные копии</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="block">
+        <h2>Экраны</h2>
+        <p>Скриншоты с тестовыми данными. Реальные заявки предприятий не публикуются.</p>
+        <div class="gallery">
+          <figure class="figure wide" data-lightbox="../assets/screens/zayavki/journal.webp">
+            <img src="../assets/screens/zayavki/journal.webp" alt="Заявки — журнал" loading="lazy">
+            <figcaption>Журнал заявок: статусы, сроки, цеха, количество</figcaption>
+          </figure>
+          <figure class="figure wide" data-lightbox="../assets/screens/zayavki/summary.webp">
+            <img src="../assets/screens/zayavki/summary.webp" alt="Заявки — отгрузки по датам" loading="lazy">
+            <figcaption>Отгрузки: просрочено, сегодня, завтра; сводка и отметки</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="block">
+        <h2>Архитектура</h2>
+        <div class="arch">
+          <div class="arch-card">
+            <h4>Клиент</h4>
+            <ul>
+              <li>Python 3.12 + CustomTkinter</li>
+              <li>локальная SQLite-база</li>
+              <li>рабочая станция и режим просмотра</li>
+              <li>обновление через подписанный манифест</li>
+            </ul>
+          </div>
+          <div class="arch-card">
+            <h4>Сервер склада</h4>
+            <ul>
+              <li>HTTPS 8775, TLS 1.2+</li>
+              <li>снимки SQLite по Backup API</li>
+              <li>POST /claims/ship с аудитом</li>
+              <li>подпись Ed25519 и проверка SHA-256</li>
+            </ul>
+          </div>
+        </div>
+        <div class="stack">
+          <span>Python 3.12</span><span>CustomTkinter</span><span>SQLite</span><span>SQLAlchemy</span>
+          <span>openpyxl</span><span>cryptography</span><span>HTTPS</span><span>pytest</span>
+        </div>
+      </section>
+
+      <section class="block">
+        <h2>Результат на демо-данных</h2>
+        <p>Цифры тестового набора — показывают, что система держит живой объём заявок.</p>
+        <div class="results">
+          <div class="result"><b>36</b><span>заявок в журнале</span></div>
+          <div class="result"><b>26</b><span>не отгружено, видны сроки</span></div>
+          <div class="result"><b>12</b><span>просроченных — под контролем</span></div>
+          <div class="result"><b>10</b><span>отгружено</span></div>
+        </div>
+      </section>
+
+      <section class="block">
+        <h2>Что скрыто</h2>
+        <div class="privacy">
+          <h3>Код и архитектура приватны</h3>
+          <p>
+            Исходники, схема базы и логика расчётов не публикуются. Покажу систему вживую:
+            журнал, отгрузки, расчёт к производству, сервер склада и обновления.
+          </p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2026 Дмитрий. Все данные на скриншотах — тестовые.</div>
+      <div class="footer-links">
+        <a href="../index.html#cases">Кейсы</a>
+        <a href="../index.html#privacy">Приватность</a>
+        <a href="https://github.com/fohnregister810-dev" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" aria-hidden="true">
+    <button class="close" type="button" aria-label="Закрыть">×</button>
+    <img src="" alt="">
+  </div>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

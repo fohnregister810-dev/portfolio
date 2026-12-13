@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Дмитрий — производство и автоматизация учёта</title>
+  <meta name="description" content="Руководитель производства с 17-летним опытом. Сам проектирую и внедряю системы учёта: Python, SQLite, API. Портфолио кейсов.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">Д</span>
+        <span>Дмитрий<small>производство + автоматизация</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Меню">Меню</button>
+      <nav class="nav">
+        <a href="#cases">Кейсы</a>
+        <a href="#approach">Подход</a>
+        <a href="#privacy">Приватность</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">Производство + автоматизация</div>
+          <h1>Руководитель производства, который сам автоматизирует учёт</h1>
+          <p class="lead">
+            17 лет в цехах и на складах. Знаю изнутри, где теряются заявки, остатки и сроки, —
+            и делаю системы, которые это закрывают: Python, SQLite, API, десктоп и сервер.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#cases">Смотреть кейсы</a>
+            <a class="btn btn-ghost" href="https://hh.ru/resume/8ba3e28bff0ae1a2eb0039ed1f7937696b4939" target="_blank" rel="noopener">Резюме на hh.ru</a>
+          </div>
+          <div class="badges">
+            <span class="badge"><span class="dot"></span>Код приватный</span>
+            <span class="badge">Только тестовые данные</span>
+            <span class="badge">Удалённо</span>
+          </div>
+        </div>
+        <aside class="hero-card">
+          <h3>Коротко</h3>
+          <div class="metric"><b>17</b><span>лет в производстве и на складе</span></div>
+          <div class="metric"><b>5</b><span>цехов в управлении</span></div>
+          <div class="metric"><b>30</b><span>человек в подчинении</span></div>
+          <div class="metric"><b>3</b><span>рабочие системы учёта</span></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="cases">
+      <div class="container">
+        <div class="section-head">
+          <h2>Кейсы</h2>
+          <p>Три системы, которые я спроектировал и внедрил. Скриншоты — с тестовыми данными.</p>
+        </div>
+
+        <div class="cases">
+          <article class="case-card">
+            <div class="case-body">
+              <div class="kicker">Флагман · платформа</div>
+              <h3>Takt — управление производством</h3>
+              <p>
+                Заказы и отгрузки, склад и импорт 1С, задания цехам, смена и выработка,
+                зарплата, аналитика собственника и роли — в одном окне.
+              </p>
+              <div class="tags">
+                <span class="tag">Python 3.12</span><span class="tag">PyQt6</span>
+                <span class="tag">FastAPI</span><span class="tag">SQLAlchemy</span>
+                <span class="tag">PostgreSQL / SQLite</span>
+              </div>
+              <a class="case-link" href="cases/takt.html">Открыть кейс →</a>
+            </div>
+            <div class="case-media">
+              <span class="media-label">ДЕМО-ДАННЫЕ</span>
+              <img src="assets/screens/takt/dashboard-thumb.webp" alt="Takt — обзор производства" loading="lazy">
+            </div>
+          </article>
+
+          <article class="case-card">
+            <div class="case-body">
+              <div class="kicker">Производственный контур</div>
+              <h3>Заявки в производство</h3>
+              <p>
+                Журнал заявок, отгрузки по дням, контроль просрочек, расчёт «К производству»
+                и рекомендуемый остаток. Замена ручным журналам и Excel.
+              </p>
+              <div class="tags">
+                <span class="tag">Python 3.12</span><span class="tag">CustomTkinter</span>
+                <span class="tag">SQLite</span><span class="tag">HTTPS-сервер</span>
+              </div>
+              <a class="case-link" href="cases/zayavki.html">Открыть кейс →</a>
+            </div>
+            <div class="case-media">
+              <span class="media-label">ДЕМО-ДАННЫЕ</span>
+              <img src="assets/screens/zayavki/journal-thumb.webp" alt="Заявки в производство — журнал" loading="lazy">
+            </div>
+          </article>
+
+          <article class="case-card">
+            <div class="case-body">
+              <div class="kicker">Выработка и зарплата</div>
+              <h3>ST Учёт — сделка, табель, ведомость</h3>
+              <p>
+                Сотрудники, сдельные и почасовые начисления, доплаты, авансы, удержания,
+                расчётная ведомость и KPI по цехам. Без ручных пересчётов в Excel.
+              </p>
+              <div class="tags">
+                <span class="tag">Python 3.12</span><span class="tag">PyQt6</span>
+                <span class="tag">SQLite</span><span class="tag">FastAPI</span>
+                <span class="tag">Excel</span>
+              </div>
+              <a class="case-link" href="cases/uchet.html">Открыть кейс →</a>
+            </div>
+            <div class="case-media">
+              <span class="media-label">ДЕМО-ДАННЫЕ</span>
+              <img src="assets/screens/buh/payroll-thumb.webp" alt="ST Учёт — расчётная ведомость" loading="lazy">
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="approach">
+      <div class="container">
+        <div class="section-head">
+          <h2>Как я работаю</h2>
+          <p>Не «внедряю софт», а разбираю процесс и довожу до рабочего результата.</p>
+        </div>
+        <div class="approach">
+          <div class="step">
+            <div class="num">01</div>
+            <h4>Понять процесс</h4>
+            <p>Смотрю, как реально идут заявки, остатки, выработка и деньги. Нахожу, где рвётся и где дублируется.</p>
+          </div>
+          <div class="step">
+            <div class="num">02</div>
+            <h4>Спроектировать</h4>
+            <p>Один справочник, один контур, понятные роли. Сначала схема данных и инварианты, потом экраны.</p>
+          </div>
+          <div class="step">
+            <div class="num">03</div>
+            <h4>Внедрить и обучить</h4>
+            <p>Запуск, перенос данных, инструкции, обучение. Система должна работать каждый день, а не лежать на GitHub.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="privacy">
+      <div class="container">
+        <div class="section-head">
+          <h2>Что показываю и что скрываю</h2>
+          <p>Код — коммерческая ценность. Показываю результат и интерфейс, исходники — на созвоне.</p>
+        </div>
+        <div class="split">
+          <div class="panel ok">
+            <h4>Показываю</h4>
+            <ul>
+              <li>Скриншоты интерфейса и сценарии работы</li>
+              <li>Функции, роли и контуры учёта</li>
+              <li>Архитектуру верхнего уровня и стек</li>
+              <li>Результат на демо-данных</li>
+            </ul>
+          </div>
+          <div class="panel hide">
+            <h4>Не показываю</h4>
+            <ul>
+              <li>Исходный код</li>
+              <li>Схему базы данных и алгоритмы</li>
+              <li>Внутренние документы и токены</li>
+              <li>Реальные данные предприятий</li>
+            </ul>
+          </div>
+        </div>
+        <div class="note">
+          <span>ⓘ</span>
+          <div>
+            <b>Все данные на скриншотах — тестовые.</b> Имена, заказы, суммы и остатки вымышлены.
+            Ни одна система не содержит и не передаёт реальные данные предприятий.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contacts">
+      <div class="container">
+        <div class="section-head">
+          <h2>Контакты</h2>
+          <p>Открыт к удалённым ролям: руководитель производства, операционный директор, аналитик/консультант по производственному учёту.</p>
+        </div>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://hh.ru/resume/8ba3e28bff0ae1a2eb0039ed1f7937696b4939" target="_blank" rel="noopener">Резюме на hh.ru</a>
+          <a class="btn btn-ghost" href="https://github.com/fohnregister810-dev" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2026 Дмитрий. Портфолио производственных систем учёта.</div>
+      <div class="footer-links">
+        <a href="#cases">Кейсы</a>
+        <a href="#privacy">Приватность</a>
+        <a href="https://github.com/fohnregister810-dev" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" aria-hidden="true">
+    <button class="close" type="button" aria-label="Закрыть">×</button>
+    <img src="" alt="">
+  </div>
+  <script src="assets/app.js"></script>
+</body>
+</html>

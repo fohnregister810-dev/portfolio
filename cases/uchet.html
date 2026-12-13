@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ST Учёт — выработка и зарплата · Портфолио Дмитрия</title>
+  <meta name="description" content="Кейс ST Учёт: сделка, табель, доплаты, авансы, удержания, расчётная ведомость и KPI. Python, PyQt6, SQLite, FastAPI.">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark">Д</span>
+        <span>Дмитрий<small>производство + автоматизация</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Меню">Меню</button>
+      <nav class="nav">
+        <a href="../index.html#cases">Кейсы</a>
+        <a href="../index.html#approach">Подход</a>
+        <a href="../index.html#privacy">Приватность</a>
+        <a href="../index.html#contacts">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="case-hero">
+      <div class="container">
+        <a class="back" href="../index.html#cases">← Все кейсы</a>
+        <div class="eyebrow">Выработка и зарплата</div>
+        <h1>ST Учёт — сделка, табель и расчётная ведомость</h1>
+        <p class="lead">
+          Учёт сотрудников, сдельной и почасовой работы, доплат, авансов и удержаний.
+          Расчётная ведомость, табель и KPI по цехам — без ручных пересчётов в Excel.
+        </p>
+        <div class="meta">
+          <div class="item"><b>Роль</b>Архитектура, разработка, внедрение</div>
+          <div class="item"><b>Период</b>2026</div>
+          <div class="item"><b>Формат</b>Windows desktop + data-host</div>
+          <div class="item"><b>Статус</b>Работающий продукт</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <section class="block">
+        <h2>Проблема</h2>
+        <ul>
+          <li>Сделка и почасовая оплата считались в разных таблицах.</li>
+          <li>Доплаты, авансы и удержания терялись или дублировались.</li>
+          <li>Табель и ведомость сходились только после ручной сверки.</li>
+          <li>Не было прозрачного KPI по цехам и сотрудникам.</li>
+        </ul>
+      </section>
+
+      <section class="block">
+        <h2>Что сделано</h2>
+        <div class="arch">
+          <div class="arch-card">
+            <h4>Выработка</h4>
+            <ul>
+              <li>сделки по сотруднику и изделию</li>
+              <li>расценки и суммы</li>
+              <li>редактирование с пересчётом</li>
+              <li>журнал по периодам</li>
+            </ul>
+          </div>
+          <div class="arch-card">
+            <h4>Табель и начисления</h4>
+            <ul>
+              <li>часы и ставки</li>
+              <li>доплаты и премии</li>
+              <li>авансы и удержания</li>
+              <li>расчётная ведомость</li>
+            </ul>
+          </div>
+          <div class="arch-card">
+            <h4>Справочники</h4>
+            <ul>
+              <li>сотрудники и табельные номера</li>
+              <li>продукция и расценки</li>
+              <li>цеха и должности</li>
+              <li>банки и типы удержаний</li>
+            </ul>
+          </div>
+          <div class="arch-card">
+            <h4>Аналитика и экспорт</h4>
+            <ul>
+              <li>KPI по цехам и сотрудникам</li>
+              <li>экспорт ведомости в Excel</li>
+              <li>история и аудит</li>
+              <li>резервное копирование</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="block">
+        <h2>Экраны</h2>
+        <p>Скриншоты с тестовыми данными. Реальные сотрудники и суммы не публикуются.</p>
+        <div class="gallery">
+          <figure class="figure wide" data-lightbox="../assets/screens/buh/payroll.webp">
+            <img src="../assets/screens/buh/payroll.webp" alt="ST Учёт — расчётная ведомость" loading="lazy">
+            <figcaption>Ведомость: сделка, часы, доплаты, авансы, удержания, к выплате</figcaption>
+          </figure>
+          <figure class="figure" data-lightbox="../assets/screens/buh/deals.webp">
+            <img src="../assets/screens/buh/deals.webp" alt="ST Учёт — сделки за сегодня" loading="lazy">
+            <figcaption>Сделки за день: сотрудник, изделие, количество, сумма</figcaption>
+          </figure>
+          <figure class="figure" data-lightbox="../assets/screens/buh/timesheet.webp">
+            <img src="../assets/screens/buh/timesheet.webp" alt="ST Учёт — табель" loading="lazy">
+            <figcaption>Табель: часы по дням, выходные и итоги</figcaption>
+          </figure>
+          <figure class="figure wide" data-lightbox="../assets/screens/buh/kpi.webp">
+            <img src="../assets/screens/buh/kpi.webp" alt="ST Учёт — KPI" loading="lazy">
+            <figcaption>KPI: выработка по цехам, дни с работой, суммы сделок</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="block">
+        <h2>Архитектура</h2>
+        <div class="arch">
+          <div class="arch-card">
+            <h4>Клиент</h4>
+            <ul>
+              <li>Python 3.11–3.12 + PyQt6</li>
+              <li>локальная SQLite</li>
+              <li>роли: администратор, директор, просмотр</li>
+              <li>экспорт в Excel</li>
+            </ul>
+          </div>
+          <div class="arch-card">
+            <h4>Data-host</h4>
+            <ul>
+              <li>FastAPI + Uvicorn</li>
+              <li>общая база для нескольких рабочих мест</li>
+              <li>сессии и права</li>
+              <li>аудит финансовых операций</li>
+            </ul>
+          </div>
+        </div>
+        <div class="stack">
+          <span>Python 3.12</span><span>PyQt6</span><span>SQLAlchemy</span><span>SQLite</span>
+          <span>FastAPI</span><span>Uvicorn</span><span>openpyxl</span><span>bcrypt</span><span>pytest</span>
+        </div>
+      </section>
+
+      <section class="block">
+        <h2>Результат на демо-данных</h2>
+        <p>Цифры тестового набора — показывают, что ведомость сходится на живом объёме.</p>
+        <div class="results">
+          <div class="result"><b>10</b><span>сотрудников в ведомости</span></div>
+          <div class="result"><b>62</b><span>сделки за период</span></div>
+          <div class="result"><b>201</b><span>час по табелю</span></div>
+          <div class="result"><b>396 тыс.</b><span>начислено за период</span></div>
+        </div>
+      </section>
+
+      <section class="block">
+        <h2>Что скрыто</h2>
+        <div class="privacy">
+          <h3>Код и архитектура приватны</h3>
+          <p>
+            Исходники, схема базы и формулы расчётов не публикуются. Покажу систему вживую:
+            ведомость, табель, сделки, KPI и экспорт.
+          </p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2026 Дмитрий. Все данные на скриншотах — тестовые.</div>
+      <div class="footer-links">
+        <a href="../index.html#cases">Кейсы</a>
+        <a href="../index.html#privacy">Приватность</a>
+        <a href="https://github.com/fohnregister810-dev" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" aria-hidden="true">
+    <button class="close" type="button" aria-label="Закрыть">×</button>
+    <img src="" alt="">
+  </div>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

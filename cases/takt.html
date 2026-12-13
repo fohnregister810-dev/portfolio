@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Takt — платформа управления производством · Портфолио Дмитрия</title>
+  <meta name="description" content="Кейс Takt: заказы, склад, задания цехам, выработка, зарплата и аналитика в одной платформе. Python, PyQt6, FastAPI, SQLAlchemy.">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark">Д</span>
+        <span>Дмитрий<small>производство + автоматизация</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Меню">Меню</button>
+      <nav class="nav">
+        <a href="../index.html#cases">Кейсы</a>
+        <a href="../index.html#approach">Подход</a>
+        <a href="../index.html#privacy">Приватность</a>
+        <a href="../index.html#contacts">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="case-hero">
+      <div class="container">
+        <a class="back" href="../index.html#cases">← Все кейсы</a>
+        <div class="eyebrow">Флагман · платформа</div>
+        <h1>Takt — единая платформа управления производством</h1>
+        <p class="lead">
+          Заказы и отгрузки, склад и импорт 1С, задания цехам, смена и выработка, зарплата,
+          аналитика собственника и роли — в одном окне. Заменяет набор из Excel, бумажных журналов
+          и разрозненных файлов.
+        </p>
+        <div class="meta">
+          <div class="item"><b>Роль</b>Архитектура, разработка, внедрение</div>
+          <div class="item"><b>Период</b>2026</div>
+          <div class="item"><b>Формат</b>Desktop + сервер</div>
+          <div class="item"><b>Статус</b>Работающий продукт</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <section class="block">
+        <h2>Проблема</h2>
+        <p>
+          Производство из пяти цехов и склада жило в нескольких параллельных реальностях:
+        </p>
+        <ul>
+          <li>заказы — в Excel и переписке, сроки отгрузки теряются;</li>
+          <li>остатки — в журналах и выгрузках 1С, которые расходятся между собой;</li>
+          <li>задания цехам — на бумаге и в голове мастера;</li>
+          <li>выработка и зарплата — в отдельных таблицах, с ручным пересчётом и ошибками;</li>
+          <li>собственник видит картину только после сведения всех файлов.</li>
+        </ul>
+        <p>
+          Нужна была одна система, где заказ, склад, производство, выработка и деньги
+          связаны одной цепочкой, а не пятью файлами.
+        </p>
+      </section>
+
+      <section class="block">
+        <h2>Что сделано</h2>
+        <div class="arch">
+          <div class="arch-card">
+            <h4>Заказы и отгрузки</h4>
+            <ul>
+              <li>журнал заказов и позиций</li>
+              <li>контроль просрочек и готовности</li>
+              <li>отгрузки по дням и неделям</li>
+              <li>отмена отгрузки с возвратом товара</li>
+            </ul>
+          </div>
+          <div class="arch-card">
+            <h4>Склад и производство</h4>
+            <ul>
+              <li>остатки и журнал движений</li>
+              <li>импорт остатков из Excel/1С</li>
+              <li>расчёт «К производству» и дефицита</li>
+              <li>задания цехам и экспорт в Excel</li>
+            </ul>
+          </div>
+          <div class="arch-card">
+            <h4>Выработка и зарплата</h4>
+            <ul>
+              <li>смена и сдельная выработка</li>
+              <li>табель и почасовые начисления</li>
+              <li>доплаты, авансы, удержания</li>
+              <li>расчётная ведомость</li>
+            </ul>
+          </div>
+          <div class="arch-card">
+            <h4>Аналитика и права</h4>
+            <ul>
+              <li>здоровье склада и ABC</li>
+              <li>советник по нормам запаса</li>
+              <li>экономика: ФОТ, брак, маржа</li>
+              <li>6 ролей, аудит, лицензии Ed25519</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="block">
+        <h2>Экраны</h2>
+        <p>Скриншоты с тестовыми данными. Реальные данные предприятий не публикуются.</p>
+        <div class="gallery">
+          <figure class="figure wide" data-lightbox="../assets/screens/takt/dashboard.webp">
+            <img src="../assets/screens/takt/dashboard.webp" alt="Takt — обзор производства" loading="lazy">
+            <figcaption>Обзор: KPI дня, просрочки, дефицит, подсказки рабочего цикла</figcaption>
+          </figure>
+          <figure class="figure" data-lightbox="../assets/screens/takt/orders.webp">
+            <img src="../assets/screens/takt/orders.webp" alt="Takt — журнал заказов" loading="lazy">
+            <figcaption>Журнал заказов: статусы, сроки, приоритеты</figcaption>
+          </figure>
+          <figure class="figure" data-lightbox="../assets/screens/takt/shipments.webp">
+            <img src="../assets/screens/takt/shipments.webp" alt="Takt — отгрузки по дням" loading="lazy">
+            <figcaption>Отгрузки по дням: просрочено, сегодня, неделя</figcaption>
+          </figure>
+          <figure class="figure" data-lightbox="../assets/screens/takt/stock.webp">
+            <img src="../assets/screens/takt/stock.webp" alt="Takt — остатки склада" loading="lazy">
+            <figcaption>Склад: остатки, нормы, движения</figcaption>
+          </figure>
+          <figure class="figure" data-lightbox="../assets/screens/takt/planning.webp">
+            <img src="../assets/screens/takt/planning.webp" alt="Takt — к производству" loading="lazy">
+            <figcaption>«К производству»: потребность минус остаток</figcaption>
+          </figure>
+          <figure class="figure" data-lightbox="../assets/screens/takt/payroll.webp">
+            <img src="../assets/screens/takt/payroll.webp" alt="Takt — расчётная ведомость" loading="lazy">
+            <figcaption>Ведомость: сделка, часы, доплаты, авансы, к выплате</figcaption>
+          </figure>
+          <figure class="figure" data-lightbox="../assets/screens/takt/analytics.webp">
+            <img src="../assets/screens/takt/analytics.webp" alt="Takt — аналитика склада" loading="lazy">
+            <figcaption>Аналитика: продажи, дефицит, ФОТ, брак</figcaption>
+          </figure>
+          <figure class="figure" data-lightbox="../assets/screens/takt/advisor.webp">
+            <img src="../assets/screens/takt/advisor.webp" alt="Takt — советник по нормам" loading="lazy">
+            <figcaption>Советник: сезонность и рекомендуемая норма запаса</figcaption>
+          </figure>
+          <figure class="figure" data-lightbox="../assets/screens/takt/catalog.webp">
+            <img src="../assets/screens/takt/catalog.webp" alt="Takt — номенклатура" loading="lazy">
+            <figcaption>Номенклатура: изделия, сырьё, расценки, нормы</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="block">
+        <h2>Архитектура</h2>
+        <div class="arch">
+          <div class="arch-card">
+            <h4>Клиент</h4>
+            <ul>
+              <li>Python 3.12 + PyQt6</li>
+              <li>локальный режим SQLite</li>
+              <li>сетевой режим через FastAPI</li>
+              <li>единый интерфейс для Local и Remote</li>
+            </ul>
+          </div>
+          <div class="arch-card">
+            <h4>Сервер и данные</h4>
+            <ul>
+              <li>FastAPI + Uvicorn, модульные роутеры</li>
+              <li>SQLAlchemy 2.0 + Alembic</li>
+              <li>PostgreSQL 16+ или SQLite</li>
+              <li>multi-tenant изоляция по company_id</li>
+            </ul>
+          </div>
+          <div class="arch-card">
+            <h4>Безопасность</h4>
+            <ul>
+              <li>6 ролей RBAC и аудит</li>
+              <li>лицензии Ed25519</li>
+              <li>холодные резервные копии SQLite</li>
+              <li>сессии и ограничение попыток входа</li>
+            </ul>
+          </div>
+          <div class="arch-card">
+            <h4>Качество</h4>
+            <ul>
+              <li>pytest, включая API и UI</li>
+              <li>миграции с ревизиями</li>
+              <li>паспорт проекта и статус</li>
+              <li>релизные проверки</li>
+            </ul>
+          </div>
+        </div>
+        <div class="stack">
+          <span>Python 3.12</span><span>PyQt6</span><span>FastAPI</span><span>Uvicorn</span>
+          <span>SQLAlchemy 2.0</span><span>Alembic</span><span>PostgreSQL</span><span>SQLite</span>
+          <span>Pydantic</span><span>bcrypt</span><span>cryptography</span><span>openpyxl</span><span>pytest</span>
+        </div>
+      </section>
+
+      <section class="block">
+        <h2>Результат на демо-данных</h2>
+        <p>
+          Ниже — цифры тестового набора, а не показатели конкретного предприятия. Они показывают,
+          что система работает на живом объёме данных, а не на трёх записях.
+        </p>
+        <div class="results">
+          <div class="result"><b>40</b><span>открытых заказов в журнале</span></div>
+          <div class="result"><b>13</b><span>позиций дефицита склада</span></div>
+          <div class="result"><b>12</b><span>месяцев истории продаж</span></div>
+          <div class="result"><b>6</b><span>ролей и прав доступа</span></div>
+        </div>
+      </section>
+
+      <section class="block">
+        <h2>Что скрыто</h2>
+        <div class="privacy">
+          <h3>Код и архитектура приватны</h3>
+          <p>
+            Исходный код, схема базы и алгоритмы не публикуются: это коммерческая ценность.
+            Готов показать систему вживую на созвоне, провести по сценариям и ответить на вопросы
+            по архитектуре без передачи файлов.
+          </p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2026 Дмитрий. Все данные на скриншотах — тестовые.</div>
+      <div class="footer-links">
+        <a href="../index.html#cases">Кейсы</a>
+        <a href="../index.html#privacy">Приватность</a>
+        <a href="https://github.com/fohnregister810-dev" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" aria-hidden="true">
+    <button class="close" type="button" aria-label="Закрыть">×</button>
+    <img src="" alt="">
+  </div>
+  <script src="../assets/app.js"></script>
+</body>
+</html>
