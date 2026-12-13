@@ -29,7 +29,7 @@
 | Боевой сайт (RU) | https://fohnregister810-dev.github.io/portfolio/ | главная витрина, 4 кейса, 5 видео |
 | Боевой сайт (EN) | https://fohnregister810-dev.github.io/portfolio/en/ | английская версия портфолио |
 | PDF-портфолио (6 стр.) | https://fohnregister810-dev.github.io/portfolio/assets/portfolio-dmitry.pdf | скачиваемая презентация |
-| Локальная рабочая папка | `c:\Users\techs.SHUBIN\OneDrive\Desktop\portfolio` | копия для редактирования и `git push` |
+| Локальная рабочая папка | `<Desktop>/portfolio` (на рабочем ПК владельца) | копия для редактирования и `git push` |
 | Резюме hh.ru (Нижний Тагил) | https://nizhny-tagil.hh.ru/resume/8ba3e28bff0ae1a2eb0039ed1f7937696b4939 | основное резюме (трек B, 100%) |
 | hh.ru — Должность и условия | https://nizhny-tagil.hh.ru/resume/edit/8ba3e28bff0ae1a2eb0039ed1f7937696b4939/position | заголовок, удалёнка, зарплата |
 | hh.ru — О себе | https://nizhny-tagil.hh.ru/resume/edit/8ba3e28bff0ae1a2eb0039ed1f7937696b4939/about | позиционирование и ссылка на портфолио |
