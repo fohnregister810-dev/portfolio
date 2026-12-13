@@ -5,6 +5,22 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Дмитрий — производство и автоматизация учёта</title>
   <meta name="description" content="Руководитель производства с 17-летним опытом. Сам проектирую и внедряю системы учёта: Python, SQLite, API. Портфолио кейсов.">
+  <link rel="canonical" href="https://fohnregister810-dev.github.io/portfolio/">
+  <link rel="alternate" hreflang="ru" href="https://fohnregister810-dev.github.io/portfolio/">
+  <link rel="alternate" hreflang="en" href="https://fohnregister810-dev.github.io/portfolio/en/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="Портфолио Дмитрия">
+  <meta property="og:title" content="Дмитрий — производство и автоматизация учёта">
+  <meta property="og:description" content="Руководитель производства с 17-летним опытом. Три рабочие системы учёта на Python, SQLite и API. Только тестовые данные.">
+  <meta property="og:url" content="https://fohnregister810-dev.github.io/portfolio/">
+  <meta property="og:image" content="https://fohnregister810-dev.github.io/portfolio/assets/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Дмитрий — производство и автоматизация учёта">
+  <meta name="twitter:description" content="Руководитель производства с 17-летним опытом. Портфолио систем производственного учёта (демо-данные).">
+  <meta name="twitter:image" content="https://fohnregister810-dev.github.io/portfolio/assets/og-cover.png">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/styles.css">
 </head>
@@ -18,9 +34,14 @@
       <button class="nav-toggle" type="button" aria-label="Меню">Меню</button>
       <nav class="nav">
         <a href="#cases">Кейсы</a>
+        <a href="#video">Видео</a>
         <a href="#approach">Подход</a>
         <a href="#privacy">Приватность</a>
         <a href="#contacts">Контакты</a>
+        <div class="lang-switch" aria-label="Выбор языка">
+          <span class="active">RU</span>
+          <a href="en/index.html" hreflang="en">EN</a>
+        </div>
       </nav>
     </div>
   </header>
@@ -37,6 +58,7 @@
           </p>
           <div class="cta-row">
             <a class="btn btn-primary" href="#cases">Смотреть кейсы</a>
+            <a class="btn btn-ghost" href="assets/portfolio-dmitry.pdf" target="_blank" rel="noopener">Скачать PDF</a>
             <a class="btn btn-ghost" href="https://hh.ru/resume/8ba3e28bff0ae1a2eb0039ed1f7937696b4939" target="_blank" rel="noopener">Резюме на hh.ru</a>
           </div>
           <div class="badges">
@@ -128,6 +150,51 @@
       </div>
     </section>
 
+    <section class="section" id="video">
+      <div class="container">
+        <div class="section-head">
+          <h2>Видео-обзор и промо</h2>
+          <p>Короткий промо-ролик и подробный 2-минутный разбор Takt. Все данные на экране — тестовые.</p>
+        </div>
+        <div class="video-grid">
+          <article class="video-card">
+            <div class="video-wrap">
+              <span class="video-badge">ДЕМО · 2 МИН</span>
+              <video controls preload="metadata" poster="assets/video/takt-demo-poster.webp">
+                <source src="assets/video/takt-demo.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="video-body">
+              <h3>Takt — обзор платформы за 2 минуты</h3>
+              <p>Обзор дня, журнал заказов, отгрузки по дням, склад, расчёт «К производству», ведомость, аналитика и советник.</p>
+              <div class="video-meta">
+                <span>1920×1080 · H.264</span>
+                <span>Озвучка RU</span>
+                <span>Демо-данные</span>
+              </div>
+            </div>
+          </article>
+          <article class="video-card">
+            <div class="video-wrap">
+              <span class="video-badge">ПРОМО · 0:45</span>
+              <video controls preload="metadata" poster="assets/video/promo-poster.webp">
+                <source src="assets/video/promo.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="video-body">
+              <h3>Промо портфолио — производство, где всё связано</h3>
+              <p>Краткая визитка систем учёта: промышленные сцены и реальные скриншоты Takt с водяным знаком.</p>
+              <div class="video-meta">
+                <span>1920×1080 · H.264</span>
+                <span>Озвучка RU</span>
+                <span>Демо-данные</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <section class="section" id="approach">
       <div class="container">
         <div class="section-head">
@@ -198,6 +265,7 @@
         </div>
         <div class="cta-row">
           <a class="btn btn-primary" href="https://hh.ru/resume/8ba3e28bff0ae1a2eb0039ed1f7937696b4939" target="_blank" rel="noopener">Резюме на hh.ru</a>
+          <a class="btn btn-ghost" href="assets/portfolio-dmitry.pdf" target="_blank" rel="noopener">Скачать PDF</a>
           <a class="btn btn-ghost" href="https://github.com/fohnregister810-dev" target="_blank" rel="noopener">GitHub</a>
         </div>
       </div>
@@ -209,7 +277,9 @@
       <div>© 2026 Дмитрий. Портфолио производственных систем учёта.</div>
       <div class="footer-links">
         <a href="#cases">Кейсы</a>
+        <a href="#video">Видео</a>
         <a href="#privacy">Приватность</a>
+        <a href="en/index.html">English</a>
         <a href="https://github.com/fohnregister810-dev" target="_blank" rel="noopener">GitHub</a>
       </div>
     </div>

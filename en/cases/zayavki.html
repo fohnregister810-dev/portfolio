@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Production Orders — Case Study · Dmitry's Portfolio</title>
+  <meta name="description" content="Production Orders case study: order journal, daily shipments, net requirement calculation, and target stock. Python, CustomTkinter, SQLite.">
+  <link rel="canonical" href="https://fohnregister810-dev.github.io/portfolio/en/cases/zayavki.html">
+  <link rel="alternate" hreflang="ru" href="https://fohnregister810-dev.github.io/portfolio/cases/zayavki.html">
+  <link rel="alternate" hreflang="en" href="https://fohnregister810-dev.github.io/portfolio/en/cases/zayavki.html">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Production Orders — Journal &amp; Shipments">
+  <meta property="og:description" content="Order journal, daily shipments, overdue control, and production requirements. Python, CustomTkinter, SQLite, HTTPS.">
+  <meta property="og:url" content="https://fohnregister810-dev.github.io/portfolio/en/cases/zayavki.html">
+  <meta property="og:image" content="https://fohnregister810-dev.github.io/portfolio/assets/og-cover.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark">D</span>
+        <span>Dmitry<small>manufacturing + automation</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Menu">Menu</button>
+      <nav class="nav">
+        <a href="../index.html#cases">Cases</a>
+        <a href="../index.html#video">Video</a>
+        <a href="../index.html#approach">Approach</a>
+        <a href="../index.html#privacy">Privacy</a>
+        <a href="../index.html#contacts">Contacts</a>
+        <div class="lang-switch" aria-label="Language switcher">
+          <a href="../../cases/zayavki.html" hreflang="ru">RU</a>
+          <span class="active">EN</span>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="case-hero">
+      <div class="container">
+        <a class="back" href="../index.html#cases">← All cases</a>
+        <div class="eyebrow">Production Loop</div>
+        <h1>Production Orders &amp; Shipments</h1>
+        <p class="lead">
+          Desktop system for workshops and warehouse: order journal, shipment deadline control,
+          daily/weekly dispatch summaries, net-requirement calculation ("To Produce"), and target stock levels.
+        </p>
+        <div class="meta">
+          <div class="item"><b>Role</b>Architecture, development, rollout</div>
+          <div class="item"><b>Year</b>2026</div>
+          <div class="item"><b>Deployment</b>Windows desktop + warehouse server</div>
+          <div class="item"><b>Status</b>Working product</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <section class="block">
+        <h2>The Problem</h2>
+        <ul>
+          <li>Orders were tracked in paper logs and Excel — some got lost, others duplicated.</li>
+          <li>Shipment deadlines were discovered only after becoming overdue.</li>
+          <li>Warehouse and production worked off conflicting inventory figures.</li>
+          <li>Deciding what to produce next required error-prone manual calculations.</li>
+        </ul>
+      </section>
+
+      <section class="block">
+        <h2>What Was Built</h2>
+        <div class="arch">
+          <div class="arch-card">
+            <h4>Order Journal</h4>
+            <ul>
+              <li>orders, customers, items, workshops</li>
+              <li>statuses: in progress, ready, shipped</li>
+              <li>overdue tracking and lead-time cycle (days)</li>
+              <li>instant search and multi-field filters</li>
+            </ul>
+          </div>
+          <div class="arch-card">
+            <h4>Shipments</h4>
+            <ul>
+              <li>grouped by overdue, today, tomorrow, week</li>
+              <li>one-click shipment confirmation</li>
+              <li>summary views by date and workshop</li>
+              <li>printable dispatch sheets</li>
+            </ul>
+          </div>
+          <div class="arch-card">
+            <h4>To Produce</h4>
+            <ul>
+              <li>gross demand minus actual stock on hand</li>
+              <li>"make-to-order" and "orders + safety stock" modes</li>
+              <li>recommended target stock levels</li>
+              <li>Excel export for shop-floor supervisors</li>
+            </ul>
+          </div>
+          <div class="arch-card">
+            <h4>Reliability</h4>
+            <ul>
+              <li>warehouse HTTPS server (TLS 1.2+)</li>
+              <li>SQLite Backup API snapshots &amp; integrity checks</li>
+              <li>Ed25519 cryptographically signed updates</li>
+              <li>automated local backups</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="block">
+        <h2>Screens</h2>
+        <p>All data shown in screenshots is synthetic demo data. Real company orders are never published.</p>
+        <div class="gallery">
+          <figure class="figure wide" data-lightbox="../../assets/screens/zayavki/journal.webp">
+            <img src="../../assets/screens/zayavki/journal.webp" alt="Production Orders — journal" loading="lazy">
+            <figcaption>Order journal: statuses, deadlines, workshops, quantities</figcaption>
+          </figure>
+          <figure class="figure wide" data-lightbox="../../assets/screens/zayavki/summary.webp">
+            <img src="../../assets/screens/zayavki/summary.webp" alt="Production Orders — shipments" loading="lazy">
+            <figcaption>Shipments by date: overdue, today, tomorrow; summary and quick dispatch</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="block">
+        <h2>Architecture</h2>
+        <div class="arch">
+          <div class="arch-card">
+            <h4>Client</h4>
+            <ul>
+              <li>Python 3.12 + CustomTkinter</li>
+              <li>local SQLite database</li>
+              <li>operator workstation and read-only view modes</li>
+              <li>signed manifest update mechanism</li>
+            </ul>
+          </div>
+          <div class="arch-card">
+            <h4>Warehouse Server</h4>
+            <ul>
+              <li>HTTPS on port 8775, TLS 1.2+</li>
+              <li>atomic SQLite Backup API snapshots</li>
+              <li>POST /claims/ship with audit trail</li>
+              <li>Ed25519 signature and SHA-256 verification</li>
+            </ul>
+          </div>
+        </div>
+        <div class="stack">
+          <span>Python 3.12</span><span>CustomTkinter</span><span>SQLite</span><span>SQLAlchemy</span>
+          <span>openpyxl</span><span>cryptography</span><span>HTTPS</span><span>pytest</span>
+        </div>
+      </section>
+
+      <section class="block">
+        <h2>Demo Dataset Metrics</h2>
+        <p>Figures come from the synthetic demo dataset, illustrating real-world order load.</p>
+        <div class="results">
+          <div class="result"><b>36</b><span>orders in journal</span></div>
+          <div class="result"><b>26</b><span>pending shipment</span></div>
+          <div class="result"><b>12</b><span>overdue — flagged</span></div>
+          <div class="result"><b>10</b><span>shipped</span></div>
+        </div>
+      </section>
+
+      <section class="block">
+        <h2>What Is Kept Private</h2>
+        <div class="privacy">
+          <h3>Source code and database schema are private</h3>
+          <p>
+            Source code, schema, and internal calculations are not published. Happy to demo the live app
+            on a call: order journal, shipments, net requirements, warehouse server, and signed updates.
+          </p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2026 Dmitry. All screenshot data is synthetic demo data.</div>
+      <div class="footer-links">
+        <a href="../index.html#cases">Cases</a>
+        <a href="../index.html#privacy">Privacy</a>
+        <a href="../../cases/zayavki.html">Русский</a>
+        <a href="https://github.com/fohnregister810-dev" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" aria-hidden="true">
+    <button class="close" type="button" aria-label="Close">×</button>
+    <img src="" alt="">
+  </div>
+  <script src="../../assets/app.js"></script>
+</body>
+</html>
