@@ -50,16 +50,16 @@
     <section class="hero">
       <div class="container hero-grid">
         <div>
-          <div class="eyebrow">Manufacturing + Automation</div>
-          <h1>Production manager who automates shop-floor accounting</h1>
+          <div class="eyebrow">Manufacturing + Automation · 17 Years Experience</div>
+          <h1>Production manager <span class="h1-accent">who automates shop-floor accounting</span></h1>
           <p class="lead">
             17 years across workshops and warehouses. I know firsthand where orders, inventory, and deadlines slip —
             and I design and deploy software that closes those gaps: Python, SQLite, PostgreSQL, FastAPI, desktop and server.
           </p>
           <div class="cta-row">
-            <a class="btn btn-primary" href="#cases">Explore cases</a>
-            <a class="btn btn-ghost" href="../assets/portfolio-dmitry.pdf" target="_blank" rel="noopener">Download PDF (RU)</a>
-            <a class="btn btn-ghost" href="https://hh.ru/resume/8ba3e28bff0ae1a2eb0039ed1f7937696b4939" target="_blank" rel="noopener">Resume on hh.ru</a>
+            <a class="btn btn-primary" href="#cases">Explore cases →</a>
+            <a class="btn btn-ghost" href="../assets/portfolio-dmitry.pdf" target="_blank" rel="noopener">Download PDF (RU, 6p)</a>
+            <a class="btn btn-ghost" href="https://nizhny-tagil.hh.ru/resume/8ba3e28bff0ae1a2eb0039ed1f7937696b4939" target="_blank" rel="noopener">Resume on hh.ru</a>
           </div>
           <div class="badges">
             <span class="badge"><span class="dot"></span>Private source code</span>
@@ -68,7 +68,10 @@
           </div>
         </div>
         <aside class="hero-card">
-          <h3>At a glance</h3>
+          <div class="hero-card-head">
+            <h3>Executive Track</h3>
+            <span class="hero-card-status">Open to roles</span>
+          </div>
           <div class="metric"><b>17</b><span>years in manufacturing &amp; warehousing</span></div>
           <div class="metric"><b>5</b><span>workshops managed</span></div>
           <div class="metric"><b>30</b><span>people in direct management</span></div>
@@ -76,6 +79,23 @@
         </aside>
       </div>
     </section>
+
+    <div class="stack-strip">
+      <div class="container">
+        <div class="stack-strip-inner">
+          <span class="stack-strip-label">Engineering Stack</span>
+          <span class="stack-chip">Python 3.12</span>
+          <span class="stack-chip">PyQt6</span>
+          <span class="stack-chip">FastAPI</span>
+          <span class="stack-chip">SQLAlchemy 2.0</span>
+          <span class="stack-chip">PostgreSQL / SQLite</span>
+          <span class="stack-chip">Alembic</span>
+          <span class="stack-chip">Ed25519 / TLS</span>
+          <span class="stack-chip">1C / Excel Import</span>
+          <span class="stack-chip">pytest</span>
+        </div>
+      </div>
+    </div>
 
     <section class="section" id="cases">
       <div class="container">
@@ -87,18 +107,26 @@
         <div class="cases">
           <article class="case-card">
             <div class="case-body">
-              <div class="kicker">Flagship · Platform</div>
+              <div class="case-top-row">
+                <div class="kicker">Flagship · Platform</div>
+                <span class="case-num">01 / 04</span>
+              </div>
               <h3>Takt — Manufacturing Management Platform</h3>
               <p>
                 Orders &amp; shipments, warehouse &amp; 1C import, workshop tasks, shift output, payroll,
                 owner analytics, and role-based access — unified in one window.
               </p>
+              <div class="case-stats">
+                <span><b>40</b>orders (demo)</span>
+                <span><b>6</b>RBAC roles</span>
+                <span><b>12 mo</b>analytics</span>
+              </div>
               <div class="tags">
                 <span class="tag">Python 3.12</span><span class="tag">PyQt6</span>
                 <span class="tag">FastAPI</span><span class="tag">SQLAlchemy</span>
                 <span class="tag">PostgreSQL / SQLite</span>
               </div>
-              <a class="case-link" href="cases/takt.html">Open case study →</a>
+              <a class="case-link" href="cases/takt.html">Open case &amp; video <span class="arrow">→</span></a>
             </div>
             <div class="case-media">
               <span class="media-label">DEMO DATA</span>
@@ -108,17 +136,25 @@
 
           <article class="case-card">
             <div class="case-body">
-              <div class="kicker">Production Loop</div>
+              <div class="case-top-row">
+                <div class="kicker">Production Loop</div>
+                <span class="case-num">02 / 04</span>
+              </div>
               <h3>Production Orders &amp; Shipments</h3>
               <p>
                 Order journal, day-by-day shipment schedule, overdue tracking, net-requirement calculation
                 ("To Produce"), and target stock recommendations. Replaces paper logs and Excel.
               </p>
+              <div class="case-stats">
+                <span><b>36</b>orders (demo)</span>
+                <span><b>HTTPS</b>warehouse server</span>
+                <span><b>Ed25519</b>updates</span>
+              </div>
               <div class="tags">
                 <span class="tag">Python 3.12</span><span class="tag">CustomTkinter</span>
                 <span class="tag">SQLite</span><span class="tag">HTTPS Server</span>
               </div>
-              <a class="case-link" href="cases/zayavki.html">Open case study →</a>
+              <a class="case-link" href="cases/zayavki.html">Open case &amp; video <span class="arrow">→</span></a>
             </div>
             <div class="case-media">
               <span class="media-label">DEMO DATA</span>
@@ -128,18 +164,26 @@
 
           <article class="case-card">
             <div class="case-body">
-              <div class="kicker">Output &amp; Payroll</div>
+              <div class="case-top-row">
+                <div class="kicker">Output &amp; Payroll</div>
+                <span class="case-num">03 / 04</span>
+              </div>
               <h3>ST Uchet — Piecework, Timesheets &amp; Payroll</h3>
               <p>
                 Employees, piece-rate and hourly pay, bonuses, advances, deductions, payroll sheets,
                 and workshop KPIs — without manual spreadsheet reconciliation.
               </p>
+              <div class="case-stats">
+                <span><b>62</b>entries (demo)</span>
+                <span><b>201 h</b>timesheet</span>
+                <span><b>KPI</b>by workshop</span>
+              </div>
               <div class="tags">
                 <span class="tag">Python 3.12</span><span class="tag">PyQt6</span>
                 <span class="tag">SQLite</span><span class="tag">FastAPI</span>
                 <span class="tag">Excel</span>
               </div>
-              <a class="case-link" href="cases/uchet.html">Open case study →</a>
+              <a class="case-link" href="cases/uchet.html">Open case &amp; video <span class="arrow">→</span></a>
             </div>
             <div class="case-media">
               <span class="media-label">DEMO DATA</span>
@@ -149,18 +193,26 @@
 
           <article class="case-card">
             <div class="case-body">
-              <div class="kicker">Workshop Analytics</div>
+              <div class="case-top-row">
+                <div class="kicker">Workshop Analytics</div>
+                <span class="case-num">04 / 04</span>
+              </div>
               <h3>EVM — Shop-Floor Executive Analytics</h3>
               <p>
                 2025 vs 2026 executive summary, frame &amp; garland sales, seasonality, warehouse balance
                 with open-order reserves, scrap control, and automated risk insights.
               </p>
+              <div class="case-stats">
+                <span><b>9,447</b>sales (demo)</span>
+                <span><b>ABC</b>seasonality</span>
+                <span><b>2.07%</b>scrap tracking</span>
+              </div>
               <div class="tags">
                 <span class="tag">Python 3.12</span><span class="tag">PyQt6</span>
                 <span class="tag">SQLite</span><span class="tag">1C / Excel</span>
                 <span class="tag">ABC Analytics</span>
               </div>
-              <a class="case-link" href="cases/evm.html">Open case study →</a>
+              <a class="case-link" href="cases/evm.html">Open case &amp; video <span class="arrow">→</span></a>
             </div>
             <div class="case-media">
               <span class="media-label">DEMO DATA</span>
@@ -331,14 +383,16 @@
 
     <section class="section" id="contacts">
       <div class="container">
-        <div class="section-head">
-          <h2>Contacts</h2>
-          <p>Open to remote roles: Production Accounting Analyst, Automation Project Lead, Operations / Production Manager.</p>
-        </div>
-        <div class="cta-row">
-          <a class="btn btn-primary" href="https://hh.ru/resume/8ba3e28bff0ae1a2eb0039ed1f7937696b4939" target="_blank" rel="noopener">Resume on hh.ru</a>
-          <a class="btn btn-ghost" href="../assets/portfolio-dmitry.pdf" target="_blank" rel="noopener">Download PDF (RU)</a>
-          <a class="btn btn-ghost" href="https://github.com/fohnregister810-dev" target="_blank" rel="noopener">GitHub</a>
+        <div class="contacts-box">
+          <div class="section-head">
+            <h2>Contacts &amp; Live Demo</h2>
+            <p>Open to remote roles: Production Accounting Analyst, Automation Project Lead, Operations Manager. Happy to demo all 4 systems live on a video call.</p>
+          </div>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="https://nizhny-tagil.hh.ru/resume/8ba3e28bff0ae1a2eb0039ed1f7937696b4939" target="_blank" rel="noopener">Resume on hh.ru →</a>
+            <a class="btn btn-ghost" href="../assets/portfolio-dmitry.pdf" target="_blank" rel="noopener">Download PDF (RU, 6p)</a>
+            <a class="btn btn-ghost" href="https://github.com/fohnregister810-dev" target="_blank" rel="noopener">GitHub</a>
+          </div>
         </div>
       </div>
     </section>

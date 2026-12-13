@@ -50,25 +50,28 @@
     <section class="hero">
       <div class="container hero-grid">
         <div>
-          <div class="eyebrow">Производство + автоматизация</div>
-          <h1>Руководитель производства, который сам автоматизирует учёт</h1>
+          <div class="eyebrow">Производство + автоматизация · 17 лет опыта</div>
+          <h1>Руководитель производства, <span class="h1-accent">который сам автоматизирует учёт</span></h1>
           <p class="lead">
             17 лет в цехах и на складах. Знаю изнутри, где теряются заявки, остатки и сроки, —
-            и делаю системы, которые это закрывают: Python, SQLite, API, десктоп и сервер.
+            и сам проектирую и внедряю системы, которые это закрывают: Python, SQLite, PostgreSQL, FastAPI, десктоп и сервер.
           </p>
           <div class="cta-row">
-            <a class="btn btn-primary" href="#cases">Смотреть кейсы</a>
-            <a class="btn btn-ghost" href="assets/portfolio-dmitry.pdf" target="_blank" rel="noopener">Скачать PDF</a>
-            <a class="btn btn-ghost" href="https://hh.ru/resume/8ba3e28bff0ae1a2eb0039ed1f7937696b4939" target="_blank" rel="noopener">Резюме на hh.ru</a>
+            <a class="btn btn-primary" href="#cases">Смотреть кейсы →</a>
+            <a class="btn btn-ghost" href="assets/portfolio-dmitry.pdf" target="_blank" rel="noopener">Скачать PDF (6 стр.)</a>
+            <a class="btn btn-ghost" href="https://nizhny-tagil.hh.ru/resume/8ba3e28bff0ae1a2eb0039ed1f7937696b4939" target="_blank" rel="noopener">Резюме на hh.ru</a>
           </div>
           <div class="badges">
             <span class="badge"><span class="dot"></span>Код приватный</span>
             <span class="badge">Только тестовые данные</span>
-            <span class="badge">Удалённо</span>
+            <span class="badge">Удалённо · Нижний Тагил</span>
           </div>
         </div>
         <aside class="hero-card">
-          <h3>Коротко</h3>
+          <div class="hero-card-head">
+            <h3>Масштаб и опыт</h3>
+            <span class="hero-card-status">Открыт к ролям</span>
+          </div>
           <div class="metric"><b>17</b><span>лет в производстве и на складе</span></div>
           <div class="metric"><b>5</b><span>цехов в управлении</span></div>
           <div class="metric"><b>30</b><span>человек в подчинении</span></div>
@@ -76,6 +79,23 @@
         </aside>
       </div>
     </section>
+
+    <div class="stack-strip">
+      <div class="container">
+        <div class="stack-strip-inner">
+          <span class="stack-strip-label">Инженерный стек</span>
+          <span class="stack-chip">Python 3.12</span>
+          <span class="stack-chip">PyQt6</span>
+          <span class="stack-chip">FastAPI</span>
+          <span class="stack-chip">SQLAlchemy 2.0</span>
+          <span class="stack-chip">PostgreSQL / SQLite</span>
+          <span class="stack-chip">Alembic</span>
+          <span class="stack-chip">Ed25519 / TLS</span>
+          <span class="stack-chip">1С / Excel импорт</span>
+          <span class="stack-chip">pytest</span>
+        </div>
+      </div>
+    </div>
 
     <section class="section" id="cases">
       <div class="container">
@@ -87,18 +107,26 @@
         <div class="cases">
           <article class="case-card">
             <div class="case-body">
-              <div class="kicker">Флагман · платформа</div>
+              <div class="case-top-row">
+                <div class="kicker">Флагман · платформа</div>
+                <span class="case-num">01 / 04</span>
+              </div>
               <h3>Takt — управление производством</h3>
               <p>
                 Заказы и отгрузки, склад и импорт 1С, задания цехам, смена и выработка,
                 зарплата, аналитика собственника и роли — в одном окне.
               </p>
+              <div class="case-stats">
+                <span><b>40</b>заказов (демо)</span>
+                <span><b>6</b>ролей RBAC</span>
+                <span><b>12 мес.</b>аналитики</span>
+              </div>
               <div class="tags">
                 <span class="tag">Python 3.12</span><span class="tag">PyQt6</span>
                 <span class="tag">FastAPI</span><span class="tag">SQLAlchemy</span>
                 <span class="tag">PostgreSQL / SQLite</span>
               </div>
-              <a class="case-link" href="cases/takt.html">Открыть кейс →</a>
+              <a class="case-link" href="cases/takt.html">Открыть кейс и видео <span class="arrow">→</span></a>
             </div>
             <div class="case-media">
               <span class="media-label">ДЕМО-ДАННЫЕ</span>
@@ -108,17 +136,25 @@
 
           <article class="case-card">
             <div class="case-body">
-              <div class="kicker">Производственный контур</div>
+              <div class="case-top-row">
+                <div class="kicker">Производственный контур</div>
+                <span class="case-num">02 / 04</span>
+              </div>
               <h3>Заявки в производство</h3>
               <p>
                 Журнал заявок, отгрузки по дням, контроль просрочек, расчёт «К производству»
                 и рекомендуемый остаток. Замена ручным журналам и Excel.
               </p>
+              <div class="case-stats">
+                <span><b>36</b>заявок (демо)</span>
+                <span><b>HTTPS</b>сервер склада</span>
+                <span><b>Ed25519</b>обновления</span>
+              </div>
               <div class="tags">
                 <span class="tag">Python 3.12</span><span class="tag">CustomTkinter</span>
                 <span class="tag">SQLite</span><span class="tag">HTTPS-сервер</span>
               </div>
-              <a class="case-link" href="cases/zayavki.html">Открыть кейс →</a>
+              <a class="case-link" href="cases/zayavki.html">Открыть кейс и видео <span class="arrow">→</span></a>
             </div>
             <div class="case-media">
               <span class="media-label">ДЕМО-ДАННЫЕ</span>
@@ -128,18 +164,26 @@
 
           <article class="case-card">
             <div class="case-body">
-              <div class="kicker">Выработка и зарплата</div>
+              <div class="case-top-row">
+                <div class="kicker">Выработка и зарплата</div>
+                <span class="case-num">03 / 04</span>
+              </div>
               <h3>ST Учёт — сделка, табель, ведомость</h3>
               <p>
                 Сотрудники, сдельные и почасовые начисления, доплаты, авансы, удержания,
                 расчётная ведомость и KPI по цехам. Без ручных пересчётов в Excel.
               </p>
+              <div class="case-stats">
+                <span><b>62</b>сделки (демо)</span>
+                <span><b>201 ч.</b>табеля</span>
+                <span><b>KPI</b>по цехам</span>
+              </div>
               <div class="tags">
                 <span class="tag">Python 3.12</span><span class="tag">PyQt6</span>
                 <span class="tag">SQLite</span><span class="tag">FastAPI</span>
                 <span class="tag">Excel</span>
               </div>
-              <a class="case-link" href="cases/uchet.html">Открыть кейс →</a>
+              <a class="case-link" href="cases/uchet.html">Открыть кейс и видео <span class="arrow">→</span></a>
             </div>
             <div class="case-media">
               <span class="media-label">ДЕМО-ДАННЫЕ</span>
@@ -149,18 +193,26 @@
 
           <article class="case-card">
             <div class="case-body">
-              <div class="kicker">Цеховая аналитика</div>
+              <div class="case-top-row">
+                <div class="kicker">Цеховая аналитика</div>
+                <span class="case-num">04 / 04</span>
+              </div>
               <h3>ЭВМ — аналитика цеха №4</h3>
               <p>
                 Управленческая сводка 2025 vs 2026, продажи каркасов и гирлянд, сезонность,
                 баланс склада с резервом под заявки, контроль брака и автоматические выводы.
               </p>
+              <div class="case-stats">
+                <span><b>9 447</b>продаж (демо)</span>
+                <span><b>ABC</b>сезонность</span>
+                <span><b>2,07%</b>контроль брака</span>
+              </div>
               <div class="tags">
                 <span class="tag">Python 3.12</span><span class="tag">PyQt6</span>
                 <span class="tag">SQLite</span><span class="tag">1С / Excel</span>
                 <span class="tag">ABC-анализ</span>
               </div>
-              <a class="case-link" href="cases/evm.html">Открыть кейс →</a>
+              <a class="case-link" href="cases/evm.html">Открыть кейс и видео <span class="arrow">→</span></a>
             </div>
             <div class="case-media">
               <span class="media-label">ДЕМО-ДАННЫЕ</span>
@@ -331,14 +383,16 @@
 
     <section class="section" id="contacts">
       <div class="container">
-        <div class="section-head">
-          <h2>Контакты</h2>
-          <p>Открыт к удалённым ролям: руководитель производства, операционный директор, аналитик/консультант по производственному учёту.</p>
-        </div>
-        <div class="cta-row">
-          <a class="btn btn-primary" href="https://hh.ru/resume/8ba3e28bff0ae1a2eb0039ed1f7937696b4939" target="_blank" rel="noopener">Резюме на hh.ru</a>
-          <a class="btn btn-ghost" href="assets/portfolio-dmitry.pdf" target="_blank" rel="noopener">Скачать PDF</a>
-          <a class="btn btn-ghost" href="https://github.com/fohnregister810-dev" target="_blank" rel="noopener">GitHub</a>
+        <div class="contacts-box">
+          <div class="section-head">
+            <h2>Контакты и живое демо</h2>
+            <p>Открыт к удалённым ролям: аналитик производственного учёта, руководитель проектов автоматизации, операционный руководитель. Готов показать все 4 системы вживую на созвоне.</p>
+          </div>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="https://nizhny-tagil.hh.ru/resume/8ba3e28bff0ae1a2eb0039ed1f7937696b4939" target="_blank" rel="noopener">Резюме на hh.ru →</a>
+            <a class="btn btn-ghost" href="assets/portfolio-dmitry.pdf" target="_blank" rel="noopener">Скачать PDF (6 стр.)</a>
+            <a class="btn btn-ghost" href="https://github.com/fohnregister810-dev" target="_blank" rel="noopener">GitHub</a>
+          </div>
         </div>
       </div>
     </section>
