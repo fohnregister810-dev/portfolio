@@ -34,23 +34,30 @@ curl.exe -s -o NUL -w "%{http_code}\n" https://fohnregister810-dev.github.io/por
 
 Ожидаемо: `200`.
 
-### Страницы кейсов
+### Страницы кейсов и EN
 
 ```bash
 curl.exe -s -o NUL -w "%{http_code}\n" https://fohnregister810-dev.github.io/portfolio/cases/takt.html
 curl.exe -s -o NUL -w "%{http_code}\n" https://fohnregister810-dev.github.io/portfolio/cases/zayavki.html
 curl.exe -s -o NUL -w "%{http_code}\n" https://fohnregister810-dev.github.io/portfolio/cases/uchet.html
+curl.exe -s -o NUL -w "%{http_code}\n" https://fohnregister810-dev.github.io/portfolio/cases/evm.html
+curl.exe -s -o NUL -w "%{http_code}\n" https://fohnregister810-dev.github.io/portfolio/en/
+curl.exe -s -o NUL -w "%{http_code}\n" https://fohnregister810-dev.github.io/portfolio/en/cases/evm.html
 ```
 
-### Картинки
+### Картинки, видео, PDF и SEO
 
 ```bash
-curl.exe -s -o NUL -w "%{http_code} %{content_type}\n" https://fohnregister810-dev.github.io/portfolio/assets/screens/takt/dashboard.webp
-curl.exe -s -o NUL -w "%{http_code} %{content_type}\n" https://fohnregister810-dev.github.io/portfolio/assets/screens/zayavki/journal.webp
-curl.exe -s -o NUL -w "%{http_code} %{content_type}\n" https://fohnregister810-dev.github.io/portfolio/assets/screens/buh/payroll.webp
+curl.exe -s -I -o NUL -w "%{http_code} %{content_type}\n" https://fohnregister810-dev.github.io/portfolio/assets/screens/takt/dashboard.webp
+curl.exe -s -I -o NUL -w "%{http_code} %{content_type}\n" https://fohnregister810-dev.github.io/portfolio/assets/screens/evm/summary.webp
+curl.exe -s -I -o NUL -w "%{http_code} %{content_type}\n" https://fohnregister810-dev.github.io/portfolio/assets/video/promo.mp4
+curl.exe -s -I -o NUL -w "%{http_code} %{content_type}\n" https://fohnregister810-dev.github.io/portfolio/assets/video/takt-demo.mp4
+curl.exe -s -I -o NUL -w "%{http_code} %{content_type}\n" https://fohnregister810-dev.github.io/portfolio/assets/video/evm-demo.mp4
+curl.exe -s -I -o NUL -w "%{http_code} %{content_type}\n" https://fohnregister810-dev.github.io/portfolio/assets/portfolio-dmitry.pdf
+curl.exe -s -I -o NUL -w "%{http_code} %{content_type}\n" https://fohnregister810-dev.github.io/portfolio/sitemap.xml
 ```
 
-Ожидаемо: `200 image/webp`.
+Ожидаемо: `200` с соответствующим `content_type` (`image/webp`, `video/mp4`, `application/pdf`, `application/xml`).
 
 ## 4. Кэш
 

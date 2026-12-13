@@ -1,6 +1,6 @@
 # Паспорт проекта — портфолио «Производство + автоматизация»
 
-Версия документа: 1.0 · 13.12.2026
+Версия документа: 2.0 · 13.12.2026
 
 ## 1. Что это
 
@@ -15,20 +15,37 @@
 Цель: показать работодателю уровень и результат, **не передавая исходный код**.
 На сайте только интерфейс, функции, архитектура верхнего уровня и демо-цифры.
 
-## 2. Владелец и адреса
+## 2. Владелец, точки входа и доступы для агента
 
-| Параметр | Значение |
-|---|---|
-| GitHub-аккаунт | `fohnregister810-dev` (Дмитрий) |
-| Репозиторий | https://github.com/fohnregister810-dev/portfolio |
-| Публичный сайт | https://fohnregister810-dev.github.io/portfolio/ |
-| Ветка | `main` |
-| GitHub Pages | Deploy from a branch → `main` / `/ (root)` |
-| Профиль GitHub | https://github.com/fohnregister810-dev |
-| Резюме hh.ru | https://hh.ru/resume/8ba3e28bff0ae1a2eb0039ed1f7937696b4939 |
+### 2.1. Точки входа (URL и локальные пути)
 
-Доступ к push: аккаунт `fohnregister810-dev`. На рабочей машине `gh` уже авторизован.
-Токены и пароли в репозитории не хранятся.
+| Ресурс | Адрес / путь | Назначение |
+|---|---|---|
+| GitHub-аккаунт | `fohnregister810-dev` (Дмитрий, Нижний Тагил) | владелец репозиториев |
+| Профиль GitHub (Pinned) | https://github.com/fohnregister810-dev | публичный профиль + закреплённый `portfolio` |
+| Профильный README-репо | https://github.com/fohnregister810-dev/fohnregister810-dev | текст на главной профиля GitHub |
+| Репозиторий портфолио | https://github.com/fohnregister810-dev/portfolio | публичный статический сайт (ветка `main`) |
+| Настройки GitHub Pages | https://github.com/fohnregister810-dev/portfolio/settings/pages | Deploy from a branch → `main` / `/ (root)` |
+| Боевой сайт (RU) | https://fohnregister810-dev.github.io/portfolio/ | главная витрина, 4 кейса, 5 видео |
+| Боевой сайт (EN) | https://fohnregister810-dev.github.io/portfolio/en/ | английская версия портфолио |
+| PDF-портфолио (6 стр.) | https://fohnregister810-dev.github.io/portfolio/assets/portfolio-dmitry.pdf | скачиваемая презентация |
+| Локальная рабочая папка | `c:\Users\techs.SHUBIN\OneDrive\Desktop\portfolio` | копия для редактирования и `git push` |
+| Резюме hh.ru (Нижний Тагил) | https://nizhny-tagil.hh.ru/resume/8ba3e28bff0ae1a2eb0039ed1f7937696b4939 | основное резюме (трек B, 100%) |
+| hh.ru — Должность и условия | https://nizhny-tagil.hh.ru/resume/edit/8ba3e28bff0ae1a2eb0039ed1f7937696b4939/position | заголовок, удалёнка, зарплата |
+| hh.ru — О себе | https://nizhny-tagil.hh.ru/resume/edit/8ba3e28bff0ae1a2eb0039ed1f7937696b4939/about | позиционирование и ссылка на портфолио |
+| Приватные репозитории систем | `takt`, `zayavki`, `buhgalteriya`, `evm` (private) | исходный код не публикуется |
+
+### 2.2. Как любой агент получает доступ (без хранения паролей в публичном репо)
+
+> **Критичное правило безопасности:** репозиторий `portfolio` — **публичный**. Пароли, токены (`gho_...`), ключи, телефон и email **никогда** не записываются в `PASSPORT.md` и другие файлы репозитория.
+
+1. **GitHub CLI и `git push`:** авторизация хранится в системном хранилище Windows (`keyring`) под аккаунтом `fohnregister810-dev`.
+   - Проверка: `gh auth status` → ожидается `Logged in to github.com account fohnregister810-dev (keyring)`.
+   - Если авторизация слетела — попросить владельца выполнить `gh auth login`, не запрашивая пароль текстом.
+2. **GitHub Web (`github.com`) и hh.ru (`nizhny-tagil.hh.ru`):** авторизация хранится в cookies профиля встроенного браузера.
+   - Агент открывает нужную точку входа из таблицы 2.1 во встроенном браузере и сразу работает в активной сессии.
+   - Если сессия истекла — открыть `https://github.com/login` и/или `https://hh.ru/account/login`, остановиться и попросить владельца войти самостоятельно, затем продолжить в той же вкладке.
+3. **Хостинг сайта:** сайт работает 24/7 на серверах GitHub Pages с бесплатным HTTPS; ПК владельца не является сервером и нужен только для правок.
 
 ## 3. Структура репозитория
 

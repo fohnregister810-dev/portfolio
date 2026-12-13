@@ -5,14 +5,19 @@
 
 ## 1. Что это за проект
 
-Статический сайт-портфолио на GitHub Pages. Без сборки, без npm, без фреймворков.
-Три кейса производственных систем. Код систем **не публикуется** — только интерфейс,
+Статический сайт-портфолио на GitHub Pages (RU + EN). Без сборки, без npm, без фреймворков.
+Четыре кейса производственных систем (`Takt`, `Заявки в производство`, `ST Учёт`, `ЭВМ`),
+5 видео-демо и 6-страничный PDF. Код систем **не публикуется** — только интерфейс,
 функции, архитектура верхнего уровня и демо-цифры.
 
-## 2. Доступ к GitHub
+## 2. Доступ к GitHub и hh.ru
 
-Репозиторий: `https://github.com/fohnregister810-dev/portfolio`
-Сайт: `https://fohnregister810-dev.github.io/portfolio/`
+- Репозиторий портфолио: `https://github.com/fohnregister810-dev/portfolio`
+- Профильный README-репозиторий: `https://github.com/fohnregister810-dev/fohnregister810-dev`
+- Боевой сайт: `https://fohnregister810-dev.github.io/portfolio/` (хостинг GitHub Pages 24/7)
+- Резюме hh.ru: `https://nizhny-tagil.hh.ru/resume/8ba3e28bff0ae1a2eb0039ed1f7937696b4939`
+
+### GitHub CLI (`gh`)
 
 Проверить авторизацию:
 
@@ -20,9 +25,16 @@
 gh auth status
 ```
 
-На рабочей машине `gh` уже авторизован как `fohnregister810-dev`.
+На рабочей машине `gh` уже авторизован в системном `keyring` как `fohnregister810-dev`.
 Если авторизации нет — **не проси пароль или токен у пользователя**. Попроси его
 выполнить `gh auth login` самостоятельно, затем повтори проверку.
+
+### GitHub Web и hh.ru (браузер)
+
+Сессии входа сохраняются в cookies профиля встроенного браузера.
+1. Открывай целевой URL из таблицы точек входа в `PASSPORT.md`.
+2. Если сайт просит вход — открой `https://github.com/login` и/или `https://hh.ru/account/login` и попроси владельца войти вручную, затем продолжи в той же вкладке.
+3. **Никогда** не записывай пароли, токены, телефон и email в файлы репозитория.
 
 Клонировать:
 
@@ -143,17 +155,20 @@ curl.exe -s -o NUL -w "%{http_code} %{content_type}\n" https://fohnregister810-d
 
 | Файл | Назначение |
 |---|---|
-| `index.html` | главная страница |
-| `cases/*.html` | три кейса |
+| `index.html`, `en/index.html` | главная страница (RU / EN) |
+| `cases/*.html`, `en/cases/*.html` | четыре кейса (Takt, Заявки, ST Учёт, ЭВМ) |
 | `assets/styles.css` | все стили |
 | `assets/app.js` | меню и лайтбокс |
-| `assets/screens/**` | скриншоты WebP |
+| `assets/screens/**` | 20 скриншотов WebP + thumb с водяными знаками |
+| `assets/video/**` | промо + 4 видео-демо 1080p H.264 и постеры WebP |
+| `assets/portfolio-dmitry.pdf` | 6-страничная PDF-версия портфолио |
+| `assets/og-cover.png`, `robots.txt`, `sitemap.xml` | SEO и Open Graph |
 | `docs/GITHUB.md` | доступ, push, Pages |
 | `docs/DEPLOY.md` | деплой и проверка |
 | `docs/HH.md` | связка с hh.ru |
 | `docs/VIDEO.md` | видео и промпты |
 | `docs/CASES.md` | контент кейсов |
-| `docs/ASSETS.md` | скриншоты |
+| `docs/ASSETS.md` | скриншоты и медиа |
 | `docs/STYLE.md` | дизайн-система |
 
 ## 11. Частые задачи
