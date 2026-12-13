@@ -16,6 +16,7 @@
 - Профильный README-репозиторий: `https://github.com/fohnregister810-dev/fohnregister810-dev`
 - Боевой сайт: `https://fohnregister810-dev.github.io/portfolio/` (хостинг GitHub Pages 24/7)
 - Резюме hh.ru: `https://nizhny-tagil.hh.ru/resume/8ba3e28bff0ae1a2eb0039ed1f7937696b4939`
+- Профиль Хабр Карьера: `https://career.habr.com/shubinsdv`
 
 ### GitHub CLI (`gh`)
 

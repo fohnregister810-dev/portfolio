@@ -33,6 +33,7 @@
 | Резюме hh.ru (Нижний Тагил) | https://nizhny-tagil.hh.ru/resume/8ba3e28bff0ae1a2eb0039ed1f7937696b4939 | основное резюме (трек B, 100%) |
 | hh.ru — Должность и условия | https://nizhny-tagil.hh.ru/resume/edit/8ba3e28bff0ae1a2eb0039ed1f7937696b4939/position | заголовок, удалёнка, зарплата |
 | hh.ru — О себе | https://nizhny-tagil.hh.ru/resume/edit/8ba3e28bff0ae1a2eb0039ed1f7937696b4939/about | позиционирование и ссылка на портфолио |
+| Профиль Хабр Карьера | https://career.habr.com/shubinsdv | профиль специалиста (Бизнес-аналитик / Системный аналитик, Senior, 180 000 ₽, удалённо) |
 | Приватные репозитории систем | `takt`, `zayavki`, `buhgalteriya`, `evm` (private) | исходный код не публикуется |
 
 ### 2.2. Как любой агент получает доступ (без хранения паролей в публичном репо)
