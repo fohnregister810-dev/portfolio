@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Дмитрий — Портфолио систем производственного учёта</title>
+<link rel="stylesheet" href="base.css">
+<style>
+  * { box-sizing: border-box; }
+  body { font-family: var(--sans); color: var(--ink); -webkit-font-smoothing: antialiased; }
+  h1, h2, h3, .p-h1 { font-family: var(--serif); font-weight: 500; color: var(--ink); letter-spacing: -0.01em; }
+  h4 { font-family: var(--sans); font-weight: 600; color: var(--ink); }
+  a { color: var(--accent); text-decoration: none; }
+  .brand { display: flex; align-items: center; color: var(--ink); }
+  .brand-mark { display: grid; place-items: center; background: var(--accent); color: #fff; border-radius: 3px; font-family: var(--serif); font-weight: 600; }
+  .brand-text { font-weight: 600; line-height: 1.2; } .brand small { display: block; font-weight: 400; color: var(--muted); }
+  .status { display: inline-flex; align-items: center; gap: 2.5mm; font-size: 9.5pt; font-weight: 500; color: var(--ink-2); margin: 0 0 5mm; }
+  .status-dot { width: 7px; height: 7px; border-radius: 50%; background: #2f8a5b; box-shadow: 0 0 0 3px rgba(47,138,91,.16); }
+  .eyebrow { color: var(--accent); font-weight: 500; }
+  .datasheet { background: #fff; border: 1px solid var(--rule); border-top: 2.5px solid var(--accent); border-radius: 0 0 3px 3px; }
+  .datasheet-title { font-family: var(--serif); margin: 0 0 1mm; color: var(--ink); }
+  .datasheet dl { margin: 0; } .datasheet dl > div { display: grid; gap: 3mm; border-top: 1px solid var(--rule); }
+  .datasheet dl > div:first-child { border-top: 0; }
+  .datasheet dt { color: var(--muted); } .datasheet dd { margin: 0; color: var(--ink-2); line-height: 1.4; }
+  .datasheet dd b { font-family: var(--serif); font-weight: 600; color: var(--ink); }
+  .split { display: grid; grid-template-columns: 1fr 1fr; }
+  .panel { border-top: 1.5px solid var(--ink); } .panel ul { list-style: none; margin: 0; padding: 0; }
+  .panel li { border-bottom: 1px solid var(--rule); color: var(--ink-2); }
+  .panel.ok { border-top-color: var(--accent); } .panel.ok h4 { color: var(--accent); }
+  .panel.hide { border-top-color: var(--warn); } .panel.hide h4 { color: var(--warn); }
+  .note { background: #fff; border: 1px solid var(--rule); border-radius: 3px; color: var(--ink-2); }
+  .note b { color: var(--ink); }
+
+  @page { size: A4; margin: 0; }
+  html, body { background: #fff; font-size: 10.5pt; line-height: 1.5; }
+  body { margin: 0; }
+  .page {
+    width: 210mm; height: 297mm; padding: 16mm 17mm 14mm; position: relative;
+    background: var(--paper); page-break-after: always; overflow: hidden;
+    display: flex; flex-direction: column;
+  }
+  .page:last-child { page-break-after: auto; }
+  .top { display: flex; justify-content: space-between; align-items: center; padding-bottom: 5mm; border-bottom: 1px solid var(--rule); margin-bottom: 9mm; }
+  .top .brand { gap: 9px; } .top .brand-mark { width: 28px; height: 28px; font-size: 16px; }
+  .top .brand-text { font-size: 11pt; } .top .brand small { font-size: 8.5pt; }
+  .top .r { font-size: 9pt; color: var(--muted); text-align: right; }
+  .foot { margin-top: auto; padding-top: 4mm; border-top: 1px solid var(--rule); display: flex; justify-content: space-between; font-size: 8.5pt; color: var(--muted); }
+  h1 { font-size: 34pt; max-width: none; margin: 0 0 6mm; line-height: 1.04; }
+  .p-h1 { font-size: 24pt; line-height: 1.1; margin: 0 0 3mm; }
+  h2 { font-size: 15pt; margin: 0 0 3mm; }
+  .eyebrow { font-size: 10pt; margin: 0 0 2mm; }
+  .lead { font-size: 12pt; margin: 0 0 7mm; max-width: 155mm; }
+  p { margin: 0 0 3mm; color: var(--ink-2); }
+  .datasheet { padding: 4mm 6mm 2mm; }
+  .datasheet dl > div { padding: 2.6mm 0; grid-template-columns: 26mm 1fr; }
+  .datasheet dd { font-size: 10.5pt; } .datasheet dd b { font-size: 14pt; }
+  .datasheet dt { font-size: 9pt; }
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 8mm; }
+  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6mm; margin: 2mm 0 8mm; }
+  .steps div { border-top: 1.5px solid var(--ink); padding-top: 3mm; }
+  .steps b { display: block; font-family: var(--serif); font-size: 16pt; font-weight: 500; color: var(--accent); }
+  .steps h4 { margin: 1mm 0 1.5mm; font-size: 10.5pt; } .steps p { font-size: 9.5pt; margin: 0; }
+  table { width: 100%; border-collapse: collapse; font-size: 9.5pt; }
+  th { text-align: left; font-weight: 500; color: var(--muted); font-size: 8.5pt; padding: 0 3mm 2mm 0; border-bottom: 1px solid var(--ink); }
+  td { padding: 2.6mm 3mm 2.6mm 0; border-bottom: 1px solid var(--rule); vertical-align: top; color: var(--ink-2); }
+  td:first-child b { font-family: var(--serif); font-size: 12pt; font-weight: 500; color: var(--ink); display: block; }
+  td:first-child span { font-size: 8.5pt; color: var(--accent); }
+  .note { margin: 6mm 0 0; font-size: 9pt; padding: 3mm 4mm; }
+  .problem { font-size: 10.5pt; margin-bottom: 5mm; }
+  .problem b { color: var(--ink); font-weight: 600; }
+  .list h4 { margin: 0 0 2mm; font-size: 10pt; padding-top: 2.5mm; border-top: 1px solid var(--ink); }
+  .list ul { margin: 0; padding: 0; list-style: none; }
+  .list li { font-size: 9.3pt; color: var(--ink-2); padding: 1mm 0; line-height: 1.4; }
+  .shot { margin: 5mm 0 0; }
+  .shot img { width: 100%; display: block; background: #fff; border: 1px solid var(--rule); border-radius: 3px; padding: 1.5mm; }
+  .shot figcaption { font-size: 8.5pt; color: var(--muted); margin-top: 1.5mm; }
+  .shots2 { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; }
+  .stackline { font-size: 8.8pt; color: var(--ink-2); margin: 5mm 0 0; }
+  .stackline span { font-weight: 600; color: var(--ink); margin-right: 3mm; }
+  .nums { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); margin-top: 4mm; }
+  .nums div { padding: 3mm 3mm 3mm 0; } .nums div + div { padding-left: 3mm; border-left: 1px solid var(--rule); }
+  .nums b { display: block; font-family: var(--serif); font-weight: 500; font-size: 17pt; line-height: 1.1; white-space: nowrap; }
+  .nums span { font-size: 8.3pt; color: var(--muted); }
+  .numslabel { font-size: 8.5pt; color: var(--muted); margin: 5mm 0 0; }
+  .quote { border-left: 2.5px solid var(--accent); padding-left: 6mm; margin: 6mm 0; }
+  .quote small { display: block; font-size: 9pt; font-weight: 600; color: var(--accent); margin-bottom: 2mm; }
+  .quote p { font-family: var(--serif); font-size: 12pt; line-height: 1.45; color: var(--ink); margin: 0 0 2.5mm; }
+  .contact { background: var(--deep); color: var(--deep-ink); padding: 7mm 8mm; border-radius: 3px; margin-top: 6mm; }
+  .contact h2 { color: #fff; font-size: 17pt; }
+  .contact p { color: var(--deep-muted); font-size: 9.8pt; }
+  .contact dl { margin: 3mm 0 0; display: grid; grid-template-columns: 34mm 1fr; gap: 1.6mm 4mm; font-size: 9.5pt; }
+  .contact dt { color: var(--deep-muted); } .contact dd { margin: 0; }
+  .contact a { color: #fff; }
+  .panel { padding-top: 3mm; } .panel h4 { font-size: 10.5pt; margin-bottom: 1mm; }
+  .panel li { font-size: 9.3pt; padding: 1.6mm 0; }
+  .std li { font-size: 9.3pt; color: var(--ink-2); padding: 1.3mm 0; }
+  .std ul { padding-left: 4mm; margin: 0; }
+  *, *::before, *::after { animation: none !important; }
+
+  h1 { font-size: 29pt !important; margin-bottom: 4mm !important; }
+  .lead { font-size: 11pt !important; margin-bottom: 6mm !important; }
+  .facts { display: grid; grid-template-columns: repeat(5, 1fr); background: #fff; border: 1px solid var(--rule); border-top: 2.5px solid var(--accent); }
+  .facts div { padding: 3mm 3.5mm; } .facts div + div { border-left: 1px solid var(--rule); }
+  .facts span { display: block; font-size: 8pt; color: var(--muted); }
+  .facts b { display: block; font-family: var(--serif); font-weight: 600; font-size: 15pt; line-height: 1.2; margin: 1mm 0 .5mm; }
+  .facts em { font-style: normal; font-size: 8.3pt; color: var(--ink-2); line-height: 1.3; display: block; }
+  .steps { margin: 0 0 4mm !important; }
+  td { padding: 1.5mm 3mm 1.5mm 0 !important; }
+  .shotgrid { display: grid; grid-template-columns: 1.7fr 1fr; grid-template-rows: auto auto; gap: 0 5mm; }
+  .shotgrid .main { grid-row: 1 / span 2; }
+  .shotgrid .shot { margin-top: 4mm; }
+  .shot figcaption { font-size: 7.8pt !important; line-height: 1.3; }
+  .problem { margin-bottom: 4mm !important; }
+  .list li { padding: .6mm 0 !important; font-size: 9pt !important; }
+  .nums b { font-size: 15pt !important; }
+  .numslabel { margin-top: 4mm !important; }
+
+  .page { padding: 12mm 16mm 10mm !important; }
+  .top { margin-bottom: 7mm !important; padding-bottom: 4mm !important; }
+  h1 { font-size: 26pt !important; }
+  .steps div { padding-top: 2mm !important; } .steps b { font-size: 13pt !important; } .steps p { font-size: 9pt !important; line-height: 1.4; }
+  table { font-size: 9pt !important; } td:first-child b { font-size: 11pt !important; }
+  h2 { font-size: 14pt !important; margin-bottom: 2.5mm !important; }
+  .note { margin-top: 4mm !important; }
+  .quote p { font-size: 11pt !important; }
+  .quote { margin: 5mm 0 !important; }
+  .panel li { padding: 1.2mm 0 !important; }
+  .contact { padding: 6mm 7mm !important; margin-top: 5mm !important; }
+  .p-h1 { font-size: 21pt !important; line-height: 1.12 !important; margin-bottom: 3mm !important; }
+</style>
+</head>
+<body>
+
+<!-- 1 -->
+<section class="page">
+  <div class="top"><span class="brand"><span class="brand-mark">Д</span><span class="brand-text">Дмитрий<small>производство и автоматизация учёта</small></span></span><span class="r">Портфолио систем производственного учёта<br>Декабрь 2026</span></div>
+  <p class="status" style="margin-bottom:3mm"><span class="status-dot"></span>Открыт к удалённым ролям</p>
+  <h1>Руководитель производства, который сам автоматизирует учёт</h1>
+  <p class="lead">15 лет в цехах и на складах. Знаю, где теряются заявки, остатки и сроки, и проектирую системы, которые это закрывают: от логики учёта до рабочего приложения на Python.</p>
+  <div class="facts">
+    <div><span>Опыт</span><b>15 лет</b><em>в производстве и на складе</em></div>
+    <div><span>Масштаб</span><b>5 цехов</b><em>и склад в управлении</em></div>
+    <div><span>Команда</span><b>до 45</b><em>человек в подчинении</em></div>
+    <div><span>Системы</span><b>4</b><em>рабочие системы учёта</em></div>
+    <div><span>Формат</span><b>Удалённо</b><em>Нижний Тагил</em></div>
+  </div>
+  <h2 style="margin-top:5mm">Как я работаю</h2>
+  <div class="steps">
+    <div><b>1</b><h4>Понять процесс</h4><p>Смотрю, как на самом деле идут заявки, остатки, выработка и деньги. Нахожу, где рвётся и дублируется.</p></div>
+    <div><b>2</b><h4>Спроектировать</h4><p>Один справочник, один контур, понятные роли. Сначала схема данных и правила, потом экраны.</p></div>
+    <div><b>3</b><h4>Запустить и обучить</h4><p>Перенос данных, инструкции, обучение людей. Система работает каждый день.</p></div>
+  </div>
+  <h2 style="margin-top:2mm">Четыре кейса</h2>
+  <table>
+    <tr><th style="width:44mm">Система</th><th>Что закрывает</th><th style="width:52mm">Стек</th></tr>
+    <tr><td><b>Takt</b><span>Управление производством</span></td><td>Заказы, отгрузки, склад, импорт из 1С, задания цехам, выработка, зарплата, аналитика и 6 ролей доступа в одном окне.</td><td>Python 3.12, PyQt6, FastAPI, SQLAlchemy 2.0, PostgreSQL / SQLite</td></tr>
+    <tr><td><b>Заявки в производство</b><span>Производственный контур</span></td><td>Журнал заявок, отгрузки по дням, контроль просрочек, расчёт «К производству», сервер склада по HTTPS.</td><td>Python 3.12, CustomTkinter, SQLite, HTTPS, Ed25519</td></tr>
+    <tr><td><b>ST Учёт</b><span>Выработка и зарплата</span></td><td>Сделка, табель, доплаты, авансы, удержания, расчётная ведомость, KPI по цехам, выгрузка в Excel.</td><td>Python 3.12, PyQt6, SQLAlchemy, SQLite, FastAPI</td></tr>
+    <tr><td><b>ЭВМ</b><span>Цеховая аналитика</span></td><td>Сводка 2025 к 2026, сезонность, баланс склада с резервами под заявки, контроль брака, автоматические выводы.</td><td>Python 3.12, PyQt6, SQLite, импорт 1С / Excel</td></tr>
+  </table>
+  <p class="note"><b>Все скриншоты и цифры — тестовый демо-набор.</b> Код и реальные данные не публикуются; системы покажу вживую на созвоне.</p>
+  <div class="foot"><span>fohnregister810-dev.github.io/portfolio</span><span>1 / 6</span></div>
+</section>
+
+<!-- 2 Takt -->
+<section class="page">
+  <div class="top"><span class="brand"><span class="brand-mark">Д</span><span class="brand-text">Дмитрий<small>производство и автоматизация учёта</small></span></span><span class="r">Кейс 1 из 4<br>Desktop + сервер, 2026</span></div>
+  <p class="eyebrow">Платформа управления производством</p>
+  <h2 class="p-h1">Takt — единая платформа управления производством</h2>
+  <p class="problem"><b>Проблема.</b> Заказы велись в Excel, остатки расходились с выгрузками 1С, задания цехам выдавались на бумаге, зарплата считалась в отдельных файлах. Собственник видел картину только после ручного сведения таблиц.</p>
+  <div class="cols list">
+    <div><h4>Контуры системы</h4><ul><li>Заказы и отгрузки: статусы, сроки, просрочки, отмена с возвратом</li><li>Склад и цеха: остатки, импорт 1С / Excel, расчёт «К производству»</li><li>Выработка и зарплата: смена, сделка, табель, авансы, ведомость</li><li>Аналитика и права: ABC, советник по запасу, ФОТ, 6 ролей</li></ul></div>
+    <div><h4>Архитектура и надёжность</h4><ul><li>Клиент PyQt6, единый интерфейс для локального (SQLite) и сетевого режима</li><li>Сервер FastAPI, SQLAlchemy 2.0, Alembic, PostgreSQL 16 / SQLite</li><li>Изоляция данных по компаниям, аудит действий, лицензии Ed25519</li><li>Автотесты pytest (API и интерфейс), резервные копии SQLite</li></ul></div>
+  </div>
+  <div class="shotgrid"><figure class="shot main"><img src="../../assets/screens/takt/dashboard.webp" alt=""><figcaption>Обзор: KPI дня, просрочки, дефицит, порядок работы смены</figcaption></figure><figure class="shot"><img src="../../assets/screens/takt/shipments.webp" alt=""><figcaption>Отгрузки по дням: просрочено, сегодня, неделя</figcaption></figure><figure class="shot"><img src="../../assets/screens/takt/payroll.webp" alt=""><figcaption>Ведомость: сделка, часы, доплаты, к выплате</figcaption></figure></div>
+  <p class="numslabel">Показатели демо-набора</p>
+  <div class="nums"><div><b>40</b><span>открытых заказов</span></div><div><b>13</b><span>позиций дефицита</span></div><div><b>12 мес.</b><span>истории продаж</span></div><div><b>6</b><span>ролей доступа</span></div></div>
+  <div class="foot"><span>Кейс и видео: fohnregister810-dev.github.io/portfolio/cases/takt.html</span><span>2 / 6</span></div>
+</section>
+
+<!-- 3 Zayavki -->
+<section class="page">
+  <div class="top"><span class="brand"><span class="brand-mark">Д</span><span class="brand-text">Дмитрий<small>производство и автоматизация учёта</small></span></span><span class="r">Кейс 2 из 4<br>Windows desktop + сервер склада, 2026</span></div>
+  <p class="eyebrow">Производственный контур</p>
+  <h2 class="p-h1">Заявки в производство — журнал, отгрузки, потребность</h2>
+  <p class="problem"><b>Проблема.</b> Заявки терялись и дублировались между бумажным журналом и Excel, просрочки выяснялись постфактум, склад и производство видели разные остатки, а расчёт «что производить» делался вручную.</p>
+  <div class="cols list">
+    <div><h4>Что сделано</h4><ul><li>Журнал заявок: клиенты, изделия, цеха, цикл в днях</li><li>Отгрузки: просрочено, сегодня, завтра, неделя</li><li>«К производству»: потребность минус фактический остаток</li><li>Режимы «под заказы» и «заказы + запас», рекомендуемый остаток</li></ul></div>
+    <div><h4>Сервер склада и надёжность</h4><ul><li>Сервер склада по HTTPS (TLS 1.2+), аудит отгрузок</li><li>Снимки SQLite через Backup API и проверка целостности</li><li>Подписанные обновления: Ed25519 и SHA-256</li><li>Выгрузка заданий и сводок в Excel для печати</li></ul></div>
+  </div>
+  <div class="shots2"><figure class="shot"><img src="../../assets/screens/zayavki/journal.webp" alt=""><figcaption>Журнал заявок: статусы, сроки, цеха, количество, цикл выполнения</figcaption></figure><figure class="shot"><img src="../../assets/screens/zayavki/summary.webp" alt=""><figcaption>Отгрузки по датам: просрочено, сегодня, завтра; отметки и сводка</figcaption></figure></div>
+  <p class="numslabel">Показатели демо-набора</p>
+  <div class="nums"><div><b>36</b><span>заявок в журнале</span></div><div><b>26</b><span>не отгружено</span></div><div><b>12</b><span>просрочено, на контроле</span></div><div><b>10</b><span>отгружено</span></div></div>
+  <div class="foot"><span>Кейс и видео: fohnregister810-dev.github.io/portfolio/cases/zayavki.html</span><span>3 / 6</span></div>
+</section>
+
+<!-- 4 ST -->
+<section class="page">
+  <div class="top"><span class="brand"><span class="brand-mark">Д</span><span class="brand-text">Дмитрий<small>производство и автоматизация учёта</small></span></span><span class="r">Кейс 3 из 4<br>Desktop + data-host, 2026</span></div>
+  <p class="eyebrow">Выработка и зарплата</p>
+  <h2 class="p-h1">ST Учёт — сделка, табель, расчётная ведомость и KPI</h2>
+  <p class="problem"><b>Проблема.</b> Сдельная и почасовая оплата велись в разных таблицах, доплаты, авансы и удержания терялись, табель сходился с ведомостью только после ручной сверки, прозрачного KPI по цехам не было.</p>
+  <div class="cols list">
+    <div><h4>Функции учёта</h4><ul><li>Сдельные начисления по сотруднику, изделию и расценкам</li><li>Табель по дням: часы, выходные, почасовые ставки</li><li>Доплаты, премии, авансы и удержания в одной ведомости</li><li>KPI по цехам и сотрудникам, выгрузка ведомости в Excel</li></ul></div>
+    <div><h4>Техническая база</h4><ul><li>Клиент Python 3.12, PyQt6, локальная SQLite</li><li>Data-host на FastAPI для работы с нескольких ПК</li><li>Роли (администратор, директор, просмотр), пароли bcrypt</li><li>Аудит финансовых операций, резервные копии базы</li></ul></div>
+  </div>
+  <div class="shotgrid"><figure class="shot main"><img src="../../assets/screens/buh/payroll.webp" alt=""><figcaption>Расчётная ведомость: сделка, часы, доплаты, авансы, удержания, к выплате</figcaption></figure><figure class="shot"><img src="../../assets/screens/buh/timesheet.webp" alt=""><figcaption>Табель: часы по дням и итоги периода</figcaption></figure><figure class="shot"><img src="../../assets/screens/buh/kpi.webp" alt=""><figcaption>KPI: выработка по цехам и суммы сделок</figcaption></figure></div>
+  <p class="numslabel">Показатели демо-набора</p>
+  <div class="nums"><div><b>10</b><span>сотрудников</span></div><div><b>62</b><span>сделки за период</span></div><div><b>201 ч</b><span>по табелю</span></div><div><b>396 тыс. ₽</b><span>начислено</span></div></div>
+  <div class="foot"><span>Кейс и видео: fohnregister810-dev.github.io/portfolio/cases/uchet.html</span><span>4 / 6</span></div>
+</section>
+
+<!-- 5 EVM -->
+<section class="page">
+  <div class="top"><span class="brand"><span class="brand-mark">Д</span><span class="brand-text">Дмитрий<small>производство и автоматизация учёта</small></span></span><span class="r">Кейс 4 из 4<br>Windows desktop, SQLite, 2026</span></div>
+  <p class="eyebrow">Цеховая аналитика</p>
+  <h2 class="p-h1">ЭВМ — управленческая аналитика цеха №4</h2>
+  <p class="problem"><b>Проблема.</b> Продажи, остатки 1С, данные литейного и производственного цехов лежали в пяти разных файлах Excel; горящие отгрузки, затоваривание и процент брака приходилось сводить вручную.</p>
+  <div class="cols list">
+    <div><h4>Экраны</h4><ul><li>Сводка: 2025 к 2026, горящие отгрузки, автоматические выводы</li><li>Каркасы: тренд год к году, запас в месяцах, советник</li><li>Гирлянды: литейный цех (кг, ABC) и контроль брака (м)</li><li>Склад и клиенты: остаток 1С минус резерв открытых заявок</li></ul></div>
+    <div><h4>Данные и безопасность</h4><ul><li>Импорт 5 выгрузок Excel / 1С, чтение базы «Заявок» только на чтение</li><li>Версионные снимки в локальной SQLite, работа офлайн</li><li>Графики на PyQt6 без тяжёлых внешних библиотек</li><li>Фильтры по группам спроса, выгрузка таблиц в Excel</li></ul></div>
+  </div>
+  <div class="shotgrid"><figure class="shot main"><img src="../../assets/screens/evm/summary.webp" alt=""><figcaption>Управленческая сводка: 2025 к 2026, сигналы риска, баланс склада, выводы</figcaption></figure><figure class="shot"><img src="../../assets/screens/evm/frames.webp" alt=""><figcaption>Каркасы: советник и график за 24 месяца</figcaption></figure><figure class="shot"><img src="../../assets/screens/evm/stock.webp" alt=""><figcaption>Склад: остатки 1С, резерв в заявках, норма</figcaption></figure></div>
+  <p class="numslabel">Показатели демо-набора</p>
+  <div class="nums"><div><b>9 447</b><span>продаж каркасов за 12 мес.</span></div><div><b>2 159</b><span>шт. на складе (2,7 мес.)</span></div><div><b>19 671 кг</b><span>объём литейного цеха</span></div><div><b>2,07%</b><span>брака (53 300 м)</span></div></div>
+  <div class="foot"><span>Кейс и видео: fohnregister810-dev.github.io/portfolio/cases/evm.html</span><span>5 / 6</span></div>
+</section>
+
+<!-- 6 -->
+<section class="page">
+  <div class="top"><span class="brand"><span class="brand-mark">Д</span><span class="brand-text">Дмитрий<small>производство и автоматизация учёта</small></span></span><span class="r">Принципы и контакты</span></div>
+  <h2 class="p-h1">Что открыто, что закрыто и как связаться</h2>
+  <p>Исходный код систем — коммерческая ценность. В портфолио показаны интерфейсы, архитектура верхнего уровня и результаты на тестовых данных; живой показ систем — на созвоне.</p>
+  <div class="split" style="gap:8mm; margin-top:4mm">
+    <div class="panel ok"><h4>Показываю</h4><ul><li>Скриншоты интерфейса и рабочие сценарии</li><li>Видео-обзоры на тестовых данных</li><li>Функции, роли и контуры учёта</li><li>Архитектуру верхнего уровня и стек</li></ul></div>
+    <div class="panel hide"><h4>Не публикую</h4><ul><li>Исходный код рабочих систем</li><li>Схемы баз данных и алгоритмы</li><li>Внутренние регламенты и ключи доступа</li><li>Реальные заказы, ФИО, суммы, выгрузки 1С</li></ul></div>
+  </div>
+  <div class="quote">
+    <small>Честно о моей роли</small>
+    <p>Я не классический программист: код пишу с помощью ИИ-агентов. Моя сильная сторона — знание производства изнутри. Я сам проектирую контуры учёта, логику и роли, проверяю расчёты на данных и довожу инструмент до работы.</p>
+    <p>Если у вас есть команда разработчиков, я для неё бизнес-аналитик и руководитель проекта, который приносит проверенную логику и готовый прототип. Если разработчиков нет, закрываю внутренние задачи учёта сам.</p>
+  </div>
+  <div class="std list"><h4>Общие инженерные правила во всех четырёх системах</h4>
+    <ul><li>Разделение прав и аудит: роли доступа, журнал критичных и финансовых операций</li><li>Сохранность данных: снимки SQLite через Backup API, миграции Alembic, проверка целостности</li><li>Защита: подписи релизов и лицензий Ed25519, TLS 1.2+, bcrypt, ограничение попыток входа</li><li>Проверяемость: автотесты pytest перед выпуском обновлений</li></ul></div>
+  <div class="contact">
+    <h2>Открыт к удалённым ролям</h2>
+    <p>Аналитик производственного учёта, руководитель проектов автоматизации, операционный руководитель. Покажу все четыре системы вживую на созвоне.</p>
+    <dl>
+      <dt>Портфолио и видео</dt><dd><a href="https://fohnregister810-dev.github.io/portfolio/">fohnregister810-dev.github.io/portfolio</a></dd>
+      <dt>Резюме на hh.ru</dt><dd><a href="https://nizhny-tagil.hh.ru/resume/8ba3e28bff0ae1a2eb0039ed1f7937696b4939">nizhny-tagil.hh.ru/resume/8ba3e28b…</a></dd>
+      <dt>Хабр Карьера</dt><dd><a href="https://career.habr.com/shubinsdv">career.habr.com/shubinsdv</a></dd>
+      <dt>GitHub</dt><dd><a href="https://github.com/fohnregister810-dev">github.com/fohnregister810-dev</a></dd>
+    </dl>
+  </div>
+  <div class="foot"><span>Все данные на скриншотах и в цифрах — вымышленный демо-набор</span><span>6 / 6</span></div>
+</section>
+</body>
+</html>

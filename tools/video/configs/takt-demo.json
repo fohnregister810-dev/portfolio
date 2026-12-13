@@ -1,0 +1,166 @@
+{
+ "output": "assets/video/takt-demo.mp4",
+ "product": "Takt",
+ "product_sub": "Платформа управления производством",
+ "card": [
+  560,
+  135,
+  1296,
+  810
+ ],
+ "duration": 127.3,
+ "end_start": 115.1,
+ "end_title": "Покажу Takt вживую на созвоне",
+ "segments": [
+  {
+   "start": 0,
+   "end": 14.9,
+   "image": "assets/screens/takt/dashboard.webp",
+   "title": "Takt",
+   "sub": "Единая платформа управления производством",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "z": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "start": 14.9,
+   "end": 26.4,
+   "image": "assets/screens/takt/dashboard.webp",
+   "title": "KPI дня",
+   "sub": "Просрочки, дефицит и порядок работы смены",
+   "focus": [
+    0.585,
+    0.12
+   ],
+   "z": [
+    1.0,
+    1.17
+   ]
+  },
+  {
+   "start": 26.4,
+   "end": 38.2,
+   "image": "assets/screens/takt/orders.webp",
+   "title": "Журнал заказов",
+   "sub": "Статусы, сроки и приоритеты",
+   "focus": [
+    0.59,
+    0.28
+   ],
+   "z": [
+    1.0,
+    1.2
+   ]
+  },
+  {
+   "start": 38.2,
+   "end": 49.6,
+   "image": "assets/screens/takt/shipments.webp",
+   "title": "Отгрузки по дням",
+   "sub": "Просроченное всегда сверху",
+   "focus": [
+    0.59,
+    0.28
+   ],
+   "z": [
+    1.0,
+    1.2
+   ]
+  },
+  {
+   "start": 49.6,
+   "end": 61.4,
+   "image": "assets/screens/takt/stock.webp",
+   "title": "Склад",
+   "sub": "Остатки, нормы запаса, импорт из 1С",
+   "focus": [
+    0.59,
+    0.28
+   ],
+   "z": [
+    1.0,
+    1.2
+   ]
+  },
+  {
+   "start": 61.4,
+   "end": 71.6,
+   "image": "assets/screens/takt/planning.webp",
+   "title": "К производству",
+   "sub": "Расчёт дефицита и задания цехам",
+   "focus": [
+    0.59,
+    0.28
+   ],
+   "z": [
+    1.0,
+    1.2
+   ]
+  },
+  {
+   "start": 71.6,
+   "end": 84.6,
+   "image": "assets/screens/takt/payroll.webp",
+   "title": "Ведомость",
+   "sub": "Сделка, табель, доплаты, авансы и удержания",
+   "focus": [
+    0.59,
+    0.28
+   ],
+   "z": [
+    1.0,
+    1.2
+   ]
+  },
+  {
+   "start": 84.6,
+   "end": 95.7,
+   "image": "assets/screens/takt/analytics.webp",
+   "title": "Аналитика",
+   "sub": "Продажи, дефицит, ФОТ и брак",
+   "focus": [
+    0.59,
+    0.28
+   ],
+   "z": [
+    1.0,
+    1.2
+   ]
+  },
+  {
+   "start": 95.7,
+   "end": 106.1,
+   "image": "assets/screens/takt/advisor.webp",
+   "title": "Советник",
+   "sub": "12 месяцев истории и рекомендуемая норма запаса",
+   "focus": [
+    0.59,
+    0.28
+   ],
+   "z": [
+    1.0,
+    1.2
+   ]
+  },
+  {
+   "start": 106.1,
+   "end": 115.1,
+   "image": "assets/screens/takt/catalog.webp",
+   "title": "Номенклатура",
+   "sub": "Единый справочник изделий, сырья и расценок",
+   "focus": [
+    0.59,
+    0.28
+   ],
+   "z": [
+    1.0,
+    1.2
+   ]
+  }
+ ]
+}

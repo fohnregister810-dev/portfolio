@@ -1,0 +1,76 @@
+{
+ "output": "assets/video/uchet-demo.mp4",
+ "product": "ST Учёт",
+ "product_sub": "Выработка, табель и зарплата",
+ "card": [
+  560,
+  135,
+  1296,
+  810
+ ],
+ "duration": 53.28,
+ "end_start": 43.1,
+ "end_title": "Покажу ST Учёт вживую на созвоне",
+ "segments": [
+  {
+   "start": 0,
+   "end": 10.35,
+   "image": "assets/screens/buh/payroll.webp",
+   "title": "ST Учёт",
+   "sub": "Сделка, табель, доплаты и расчётная ведомость",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "z": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "start": 10.35,
+   "end": 22.1,
+   "image": "assets/screens/buh/deals.webp",
+   "title": "Сделки за день",
+   "sub": "Сотрудник, изделие, расценка и автоматический пересчёт",
+   "focus": [
+    0.4166666666666667,
+    0.3
+   ],
+   "z": [
+    1.0,
+    1.2
+   ]
+  },
+  {
+   "start": 22.1,
+   "end": 31.1,
+   "image": "assets/screens/buh/timesheet.webp",
+   "title": "Табель",
+   "sub": "Часы по дням, выходные и связь с ведомостью",
+   "focus": [
+    0.4166666666666667,
+    0.3
+   ],
+   "z": [
+    1.0,
+    1.2
+   ]
+  },
+  {
+   "start": 31.1,
+   "end": 43.1,
+   "image": "assets/screens/buh/kpi.webp",
+   "title": "KPI и выгрузка",
+   "sub": "KPI по цехам, общий сервер на FastAPI и выгрузка в Excel",
+   "focus": [
+    0.4166666666666667,
+    0.3
+   ],
+   "z": [
+    1.0,
+    1.2
+   ]
+  }
+ ]
+}
