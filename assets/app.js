@@ -128,6 +128,7 @@
       '.cases > .case-card',
       '.video-grid > .video-card',
       '.approach > .step',
+      '.positioning-quote',
       '.split > .panel',
       '.arch > .arch-card',
       '.gallery > .figure',
