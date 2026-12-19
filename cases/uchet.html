@@ -3,19 +3,25 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ST Учёт — выработка и зарплата · Портфолио Дмитрия</title>
-  <meta name="description" content="Кейс ST Учёт: сделка, табель, доплаты, авансы, удержания, расчётная ведомость и KPI. Python, PyQt6, SQLite, FastAPI.">
+  <title>Учёт — выработка, зарплата и ведомость · Портфолио Дмитрия</title>
+  <meta name="description" content="Кейс «Учёт»: сделка и табель, доплаты, авансы, удержания, расчётная ведомость, KPI по цехам, сырьё и касса, HTML-дашборд. Модуль «Такта 2.1».">
+  <meta name="theme-color" content="#151412">
   <link rel="canonical" href="https://fohnregister810-dev.github.io/portfolio/cases/uchet.html">
   <link rel="alternate" hreflang="ru" href="https://fohnregister810-dev.github.io/portfolio/cases/uchet.html">
   <link rel="alternate" hreflang="en" href="https://fohnregister810-dev.github.io/portfolio/en/cases/uchet.html">
-  <meta property="og:type" content="article">
+  <meta property="og:type" content="website">
   <meta property="og:locale" content="ru_RU">
-  <meta property="og:title" content="ST Учёт — сделка, табель и расчётная ведомость">
-  <meta property="og:description" content="Сдельные и почасовые начисления, табель, авансы, удержания, ведомость и KPI по цехам. Python, PyQt6, SQLite, FastAPI.">
+  <meta property="og:site_name" content="Портфолио Дмитрия">
+  <meta property="og:title" content="Учёт — выработка, зарплата и ведомость · Портфолио Дмитрия">
+  <meta property="og:description" content="Кейс «Учёт»: сделка и табель, доплаты, авансы, удержания, расчётная ведомость, KPI по цехам, сырьё и касса, HTML-дашборд. Модуль «Такта 2.1».">
   <meta property="og:url" content="https://fohnregister810-dev.github.io/portfolio/cases/uchet.html">
   <meta property="og:image" content="https://fohnregister810-dev.github.io/portfolio/assets/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="theme-color" content="#f3f4f1">
+  <meta name="twitter:title" content="Учёт — выработка, зарплата и ведомость · Портфолио Дмитрия">
+  <meta name="twitter:description" content="Кейс «Учёт»: сделка и табель, доплаты, авансы, удержания, расчётная ведомость, KPI по цехам, сырьё и касса, HTML-дашборд. Модуль «Такта 2.1».">
+  <meta name="twitter:image" content="https://fohnregister810-dev.github.io/portfolio/assets/og-cover.png">
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../assets/styles.css">
 </head>
@@ -23,9 +29,9 @@
   <a class="skip" href="#main">Перейти к содержанию</a>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="../index.html">
+      <a class="brand" href="../index.html" aria-label="Дмитрий — на главную">
         <span class="brand-mark" aria-hidden="true">Д</span>
-        <span class="brand-text">Дмитрий<small>производство и автоматизация учёта</small></span>
+        <span class="brand-text">Дмитрий<small>AI-инженер · автоматизация производства</small></span>
       </a>
       <button class="nav-toggle" type="button" aria-label="Открыть меню" aria-controls="site-nav" aria-expanded="false">Меню</button>
       <nav class="nav" id="site-nav" aria-label="Основная навигация">
@@ -36,7 +42,7 @@
         <a href="../index.html#contacts">Контакты</a>
         <div class="lang-switch" aria-label="Выбор языка">
           <span class="active" aria-current="true">RU</span>
-          <a href="../en/cases/uchet.html" hreflang="en">EN</a>
+          <a href="../en/cases/uchet.html" hreflang="en" lang="en">EN</a>
         </div>
       </nav>
     </div>
@@ -46,161 +52,72 @@
     <section class="case-hero">
       <div class="container">
         <a class="back" href="../index.html#cases">← Все кейсы</a>
-        <p class="eyebrow">Выработка и зарплата</p>
-        <h1>ST Учёт&nbsp;— сделка, табель и расчётная ведомость</h1>
-        <p class="lead">
-          Учёт сотрудников, сдельной и почасовой работы, доплат, авансов и удержаний.
-          Расчётная ведомость, табель и KPI по цехам&nbsp;— без ручных пересчётов в Excel.
-        </p>
-        <div class="meta">
-          <div class="item"><b>Роль</b>Архитектура, разработка, внедрение</div>
-          <div class="item"><b>Период</b>2026</div>
-          <div class="item"><b>Формат</b>Windows desktop + data-host</div>
-          <div class="item"><b>Статус</b>Работающий продукт</div>
-        </div>
+        <p class="eyebrow">Модуль «Такта 2.1»</p>
+        <h1>Учёт — выработка, зарплата и ведомость</h1>
+        <p class="lead">Сделка и табель, доплаты, авансы, удержания, расчётная ведомость, KPI по цехам, сырьё и касса — в одном контуре. Плюс автономный HTML-дашборд ведомости.</p>
+        <div class="meta"><div class="item"><b>Роль</b>Архитектура, разработка, внедрение</div><div class="item"><b>Период</b>2026</div><div class="item"><b>Формат</b>Desktop · Windows</div><div class="item"><b>Статус</b>Работает в «Такте 2.1»</div></div>
       </div>
     </section>
 
     <div class="container">
       <section class="block">
         <h2>Проблема</h2>
-        <ul>
-          <li>Сделка и почасовая оплата считались в разных таблицах.</li>
-          <li>Доплаты, авансы и удержания терялись или дублировались.</li>
-          <li>Табель и ведомость сходились только после ручной сверки.</li>
-          <li>Не было прозрачного KPI по цехам и сотрудникам.</li>
-        </ul>
+        <p>Сделка и почасовая оплата в разных таблицах, доплаты и удержания теряются, табель и ведомость не сходятся, нет KPI.</p><ul><li>выработка — в бумажных листах и Excel;</li><li>зарплата пересчитывается вручную и с ошибками;</li><li>потери стали и кассы не видны;</li><li>руководитель не видит производительность цехов.</li></ul>
       </section>
 
       <section class="block">
         <h2>Что сделано</h2>
         <div class="arch">
-          <div class="arch-card">
-            <h4>Выработка</h4>
-            <ul>
-              <li>сделки по сотруднику и изделию</li>
-              <li>расценки и суммы</li>
-              <li>редактирование с пересчётом</li>
-              <li>журнал по периодам</li>
-            </ul>
-          </div>
-          <div class="arch-card">
-            <h4>Табель и начисления</h4>
-            <ul>
-              <li>часы и ставки</li>
-              <li>доплаты и премии</li>
-              <li>авансы и удержания</li>
-              <li>расчётная ведомость</li>
-            </ul>
-          </div>
-          <div class="arch-card">
-            <h4>Справочники</h4>
-            <ul>
-              <li>сотрудники и табельные номера</li>
-              <li>продукция и расценки</li>
-              <li>цеха и должности</li>
-              <li>банки и типы удержаний</li>
-            </ul>
-          </div>
-          <div class="arch-card">
-            <h4>Аналитика и экспорт</h4>
-            <ul>
-              <li>KPI по цехам и сотрудникам</li>
-              <li>экспорт ведомости в Excel</li>
-              <li>история и аудит</li>
-              <li>резервное копирование</li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <section class="block" id="video">
-        <h2>Видео-демо</h2>
-        <p>Минутный обзор системы ST Учёт на тестовом демо-наборе (1080p, русская озвучка).</p>
-        <div class="video-card video-single">
-          <div class="video-wrap">
-            <span class="video-badge">Демо, 1 мин</span>
-            <video controls preload="metadata" poster="../assets/video/uchet-demo-poster.webp">
-              <source src="../assets/video/uchet-demo.mp4" type="video/mp4">
-            </video>
-          </div>
-          <div class="video-body">
-            <h3>ST Учёт&nbsp;— ведомость и KPI за 1 минуту</h3>
-            <p>Сделки за день → Табель по дням → Расчётная ведомость → KPI по цехам и экспорт в Excel.</p>
-          </div>
+<div class="arch-card"><h4>Пульт управления</h4><ul><li>сводка дня: сделки, приёмки сырья, контроль заполнения банков и расценок</li><li>карточки всех цехов с собственными тарифными сетками</li></ul></div>
+<div class="arch-card"><h4>Сделки и табель</h4><ul><li>выработка сдельщиков по изделиям, штукам, пачкам и килограммам</li><li>электронный табель для почасовиков</li></ul></div>
+<div class="arch-card"><h4>Ведомость и KPI</h4><ul><li>автоматический расчёт сделок, смен, доплат, авансов, удержаний</li><li>сводка KPI по цехам и детализация по сотрудникам</li></ul></div>
+<div class="arch-card"><h4>Сотрудники и справочники</h4><ul><li>карточки сотрудников, цеха, должности, ставки</li><li>справочник продукции, расценки, нормы</li></ul></div>
+<div class="arch-card"><h4>Сырьё и касса</h4><ul><li>приёмка стали: вес по документам и факту, расхождения</li><li>приходы, расходы и остаток кассы</li></ul></div>
+<div class="arch-card"><h4>HTML-дашборд ведомости</h4><ul><li>общая картина: ФОТ, банки, цеха, сотрудники</li><li>карточка сотрудника: откуда взялась каждая сумма</li><li>работает без интернета, SVG-графики, печать</li></ul></div>
         </div>
       </section>
 
       <section class="block">
         <h2>Экраны</h2>
-        <p>Скриншоты с тестовыми данными. Реальные сотрудники и суммы не публикуются.</p>
-        <div class="gallery">
-          <figure class="figure wide" data-lightbox="../assets/screens/buh/payroll.webp">
-            <img src="../assets/screens/buh/payroll.webp" alt="ST Учёт&nbsp;— расчётная ведомость" loading="lazy">
-            <figcaption>Ведомость: сделка, часы, доплаты, авансы, удержания, к выплате</figcaption>
-          </figure>
-          <figure class="figure" data-lightbox="../assets/screens/buh/deals.webp">
-            <img src="../assets/screens/buh/deals.webp" alt="ST Учёт&nbsp;— сделки за сегодня" loading="lazy">
-            <figcaption>Сделки за день: сотрудник, изделие, количество, сумма</figcaption>
-          </figure>
-          <figure class="figure" data-lightbox="../assets/screens/buh/timesheet.webp">
-            <img src="../assets/screens/buh/timesheet.webp" alt="ST Учёт&nbsp;— табель" loading="lazy">
-            <figcaption>Табель: часы по дням, выходные и итоги</figcaption>
-          </figure>
-          <figure class="figure wide" data-lightbox="../assets/screens/buh/kpi.webp">
-            <img src="../assets/screens/buh/kpi.webp" alt="ST Учёт&nbsp;— KPI" loading="lazy">
-            <figcaption>KPI: выработка по цехам, дни с работой, суммы сделок</figcaption>
-          </figure>
+        <div>
+          <p>Девять экранов модуля на демо-базе производства подшипников. Только вымышленные данные.</p>
+          <div class="gallery">
+<figure class="figure" data-lightbox="../assets/screens/uchet/01-pult-upravleniya.webp"><img src="../assets/screens/uchet/01-pult-upravleniya.webp" alt="Пульт управления: сводка дня, приёмки сырья, контроль заполнения банков и расценок." loading="lazy"><figcaption>Пульт управления: сводка дня, приёмки сырья, контроль заполнения банков и расценок.</figcaption></figure>
+<figure class="figure" data-lightbox="../assets/screens/uchet/02-zarplatnaya-vedomost.webp"><img src="../assets/screens/uchet/02-zarplatnaya-vedomost.webp" alt="Зарплатная ведомость: сделки, смены, доплаты, авансы, удержания, к выплате." loading="lazy"><figcaption>Зарплатная ведомость: сделки, смены, доплаты, авансы, удержания, к выплате.</figcaption></figure>
+<figure class="figure" data-lightbox="../assets/screens/uchet/03-tabel-pochasovikov.webp"><img src="../assets/screens/uchet/03-tabel-pochasovikov.webp" alt="Табель почасовиков: часы и ставки по дням." loading="lazy"><figcaption>Табель почасовиков: часы и ставки по дням.</figcaption></figure>
+<figure class="figure" data-lightbox="../assets/screens/uchet/04-sdelki-za-smenu.webp"><img src="../assets/screens/uchet/04-sdelki-za-smenu.webp" alt="Сделки за смену: выработка по сотрудникам, изделиям, количеству и весу." loading="lazy"><figcaption>Сделки за смену: выработка по сотрудникам, изделиям, количеству и весу.</figcaption></figure>
+<figure class="figure" data-lightbox="../assets/screens/uchet/05-sotrudniki.webp"><img src="../assets/screens/uchet/05-sotrudniki.webp" alt="Сотрудники: карточки, цеха, должности, ставки." loading="lazy"><figcaption>Сотрудники: карточки, цеха, должности, ставки.</figcaption></figure>
+<figure class="figure" data-lightbox="../assets/screens/uchet/06-syryo-i-stal.webp"><img src="../assets/screens/uchet/06-syryo-i-stal.webp" alt="Сырьё и сталь: приёмка, вес по документам и факту, расхождения." loading="lazy"><figcaption>Сырьё и сталь: приёмка, вес по документам и факту, расхождения.</figcaption></figure>
+<figure class="figure" data-lightbox="../assets/screens/uchet/07-spravochnik-produkcii.webp"><img src="../assets/screens/uchet/07-spravochnik-produkcii.webp" alt="Справочник продукции: изделия, единицы, расценки, нормы." loading="lazy"><figcaption>Справочник продукции: изделия, единицы, расценки, нормы.</figcaption></figure>
+<figure class="figure" data-lightbox="../assets/screens/uchet/08-kpi-vyrabotka.webp"><img src="../assets/screens/uchet/08-kpi-vyrabotka.webp" alt="KPI и выработка: сводка по цехам и сотрудникам." loading="lazy"><figcaption>KPI и выработка: сводка по цехам и сотрудникам.</figcaption></figure>
+<figure class="figure" data-lightbox="../assets/screens/uchet/09-kassa-i-dengi.webp"><img src="../assets/screens/uchet/09-kassa-i-dengi.webp" alt="Касса и деньги: приходы, расходы, остаток кассы." loading="lazy"><figcaption>Касса и деньги: приходы, расходы, остаток кассы.</figcaption></figure>
+          </div>
         </div>
       </section>
 
       <section class="block">
-        <h2>Архитектура</h2>
-        <div class="arch">
-          <div class="arch-card">
-            <h4>Клиент</h4>
-            <ul>
-              <li>Python 3.11–3.12 + PyQt6</li>
-              <li>локальная SQLite</li>
-              <li>роли: администратор, директор, просмотр</li>
-              <li>экспорт в Excel</li>
-            </ul>
+        <h2>Как устроено</h2>
+        <div>
+          <div class="arch">
+<div class="arch-card"><h4>Стек</h4><ul><li>Python 3.12, PyQt6</li><li>SQLAlchemy, SQLite, openpyxl</li><li>в «Такте» — отдельный процесс и окружение</li></ul></div>
+<div class="arch-card"><h4>Связи</h4><ul><li>«Заявки» → «Учёт»: ведомость и справочник изделий</li><li>«Учёт» → «Аналитика»: факт выработки и сделки</li><li>журнал обмена, чтение чужих баз — read-only</li></ul></div>
           </div>
-          <div class="arch-card">
-            <h4>Data-host</h4>
-            <ul>
-              <li>FastAPI + Uvicorn</li>
-              <li>общая база для нескольких рабочих мест</li>
-              <li>сессии и права</li>
-              <li>аудит финансовых операций</li>
-            </ul>
+          <div class="stack"><span>Python 3.12</span><span>PyQt6</span><span>SQLAlchemy</span><span>SQLite</span><span>openpyxl</span><span>HTML / CSS / SVG</span><span>pytest</span></div>
+          <div class="content-callout">
+            <h3>Такт 2.1 — единый пульт производства</h3>
+            <p>«Заявки», «Учёт» и «Аналитика» в одном окне: общий вход, связи и дашборд ведомости.</p>
+            <div class="cta-row"><a class="callout-link" href="../assets/takt/demo-vedomost.html" target="_blank" rel="noopener">Открыть демо-дашборд ведомости →</a></div>
           </div>
-        </div>
-        <div class="stack">
-          <span>Python 3.12</span><span>PyQt6</span><span>SQLAlchemy</span><span>SQLite</span>
-          <span>FastAPI</span><span>Uvicorn</span><span>openpyxl</span><span>bcrypt</span><span>pytest</span>
-        </div>
-      </section>
-
-      <section class="block">
-        <h2>Результат на демо-данных</h2>
-        <p>Цифры тестового набора&nbsp;— показывают, что ведомость сходится на живом объёме.</p>
-        <div class="results">
-          <div class="result"><b>10</b><span>сотрудников в ведомости</span></div>
-          <div class="result"><b>62</b><span>сделки за период</span></div>
-          <div class="result"><b>201</b><span>час по табелю</span></div>
-          <div class="result"><b>396 тыс.</b><span>начислено за период</span></div>
         </div>
       </section>
 
       <section class="block">
         <h2>Что скрыто</h2>
-        <div class="privacy">
-          <h3>Код и архитектура приватны</h3>
-          <p>
-            Исходники, схема базы и формулы расчётов не публикуются. Покажу систему вживую:
-            ведомость, табель, сделки, KPI и экспорт.
-          </p>
+        <div>
+          <div class="privacy">
+            <h3>Код и реальные данные приватны</h3>
+            <p>Исходный код и реальные выгрузки не публикуются. Готов показать модуль вживую на созвоне и разобрать расчёты без передачи файлов.</p>
+          </div>
         </div>
       </section>
     </div>
@@ -208,16 +125,16 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div>© 2026 Дмитрий. Все данные на скриншотах&nbsp;— тестовые.</div>
+      <div>© 2026 Дмитрий. Все данные на скриншотах и в видео — тестовые.</div>
       <div class="footer-links">
         <a href="../index.html#cases">Кейсы</a>
+        <a href="../index.html#video">Видео</a>
         <a href="../index.html#privacy">Приватность</a>
-        <a href="../en/cases/uchet.html">English</a>
+        <a href="../en/index.html" lang="en">English</a>
         <a href="https://github.com/fohnregister810-dev" target="_blank" rel="noopener">GitHub</a>
       </div>
     </div>
   </footer>
-
   <div class="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Просмотр скриншота">
     <button class="close" type="button" aria-label="Закрыть">×</button>
     <img src="" alt="">

@@ -3,19 +3,25 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Takt — Manufacturing Management Platform · Dmitry's Portfolio</title>
-  <meta name="description" content="Takt case study: orders, warehouse, workshop tasks, shift output, payroll, and analytics in one platform. Python, PyQt6, FastAPI, SQLAlchemy.">
+  <title>Takt 2.1 — unified production console · Dmitry’s portfolio</title>
+  <meta name="description" content="Takt 2.1 case study: Zayavki, Uchet and Analitika in one window. Single sign-in, &quot;needed vs done&quot; data exchange and an HTML payroll dashboard. Demo data only.">
+  <meta name="theme-color" content="#151412">
   <link rel="canonical" href="https://fohnregister810-dev.github.io/portfolio/en/cases/takt.html">
   <link rel="alternate" hreflang="ru" href="https://fohnregister810-dev.github.io/portfolio/cases/takt.html">
   <link rel="alternate" hreflang="en" href="https://fohnregister810-dev.github.io/portfolio/en/cases/takt.html">
-  <meta property="og:type" content="article">
+  <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
-  <meta property="og:title" content="Takt — Manufacturing Management Platform">
-  <meta property="og:description" content="Orders, inventory, workshop tasks, payroll, and analytics in one window. Python, PyQt6, FastAPI, SQLAlchemy.">
+  <meta property="og:site_name" content="Dmitry — portfolio">
+  <meta property="og:title" content="Takt 2.1 — unified production console · Dmitry’s portfolio">
+  <meta property="og:description" content="Takt 2.1 case study: Zayavki, Uchet and Analitika in one window. Single sign-in, &quot;needed vs done&quot; data exchange and an HTML payroll dashboard. Demo data only.">
   <meta property="og:url" content="https://fohnregister810-dev.github.io/portfolio/en/cases/takt.html">
   <meta property="og:image" content="https://fohnregister810-dev.github.io/portfolio/assets/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="theme-color" content="#f3f4f1">
+  <meta name="twitter:title" content="Takt 2.1 — unified production console · Dmitry’s portfolio">
+  <meta name="twitter:description" content="Takt 2.1 case study: Zayavki, Uchet and Analitika in one window. Single sign-in, &quot;needed vs done&quot; data exchange and an HTML payroll dashboard. Demo data only.">
+  <meta name="twitter:image" content="https://fohnregister810-dev.github.io/portfolio/assets/og-cover.png">
   <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../../assets/styles.css">
 </head>
@@ -23,19 +29,19 @@
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="../index.html">
-        <span class="brand-mark" aria-hidden="true">D</span>
-        <span class="brand-text">Dmitry<small>manufacturing &amp; accounting automation</small></span>
+      <a class="brand" href="../../index.html" aria-label="Dmitry — home">
+        <span class="brand-mark" aria-hidden="true">Д</span>
+        <span class="brand-text">Дмитрий<small>AI engineer · production automation</small></span>
       </a>
       <button class="nav-toggle" type="button" aria-label="Open menu" aria-controls="site-nav" aria-expanded="false">Menu</button>
       <nav class="nav" id="site-nav" aria-label="Main navigation">
-        <a href="../index.html#cases">Cases</a>
-        <a href="../index.html#video">Video</a>
-        <a href="../index.html#approach">Approach</a>
-        <a href="../index.html#privacy">Privacy</a>
-        <a href="../index.html#contacts">Contacts</a>
-        <div class="lang-switch" aria-label="Language switcher">
-          <a href="../../cases/takt.html" hreflang="ru">RU</a>
+        <a href="../../index.html#cases">Cases</a>
+        <a href="../../index.html#video">Video</a>
+        <a href="../../index.html#approach">Approach</a>
+        <a href="../../index.html#privacy">Privacy</a>
+        <a href="../../index.html#contacts">Contacts</a>
+        <div class="lang-switch" aria-label="Language">
+          <a href="../../cases/takt.html" hreflang="ru" lang="ru">RU</a>
           <span class="active" aria-current="true">EN</span>
         </div>
       </nav>
@@ -45,203 +51,141 @@
   <main id="main">
     <section class="case-hero">
       <div class="container">
-        <a class="back" href="../index.html#cases">← All cases</a>
-        <p class="eyebrow">Manufacturing management platform</p>
-        <h1>Takt — Unified Manufacturing Management Platform</h1>
-        <p class="lead">
-          Orders and shipments, warehouse and 1C import, workshop tasks, shift output, payroll,
-          owner analytics, and role permissions in one application. Replaces scattered Excel sheets and paper logs.
-        </p>
-        <div class="meta">
-          <div class="item"><b>Role</b>Architecture, development, rollout</div>
-          <div class="item"><b>Year</b>2026</div>
-          <div class="item"><b>Deployment</b>Desktop + Server</div>
-          <div class="item"><b>Status</b>Working product</div>
-        </div>
+        <a class="back" href="../../index.html#cases">← All cases</a>
+        <p class="eyebrow">Unified production console</p>
+        <h1>Takt 2.1 — unified production console</h1>
+        <p class="lead">Zayavki, Uchet and Analitika in one window. Single sign-in, &quot;needed vs done&quot; data exchange and an HTML payroll dashboard. Replaces a pile of spreadsheets, paper logs and separate applications.</p>
+        <div class="meta"><div class="item"><b>Role</b>Architecture, development, deployment</div><div class="item"><b>Period</b>2026</div><div class="item"><b>Format</b>Desktop · Windows</div><div class="item"><b>Status</b>Working product</div></div>
       </div>
     </section>
 
     <div class="container">
       <section class="block">
-        <h2>The Problem</h2>
-        <p>A 5-workshop facility and warehouse operated in disconnected silos:</p>
-        <ul>
-          <li>orders lived in spreadsheets and chats — shipment deadlines were missed;</li>
-          <li>stock levels drifted apart between manual logs and 1C exports;</li>
-          <li>workshop tasks stayed on paper or in the foreman's head;</li>
-          <li>piecework and payroll lived in separate files with error-prone manual math;</li>
-          <li>management only saw the real picture after reconciling multiple spreadsheets.</li>
-        </ul>
+        <h2>The problem</h2>
+        <p>A production site with five workshops and a warehouse lived in several parallel realities:</p><ul><li>orders were kept in Excel and chat messages — shipment dates got lost;</li><li>stock lived in paper logs and 1C exports that did not agree;</li><li>output and payroll lived in separate spreadsheets with manual recalculation;</li><li>a foreman could not see what was already done for urgent orders;</li><li>the owner saw the picture only after merging all files.</li></ul><p>We needed one system where orders, stock, production, output, payroll and analytics are linked in a single chain — not five files.</p>
       </section>
 
       <section class="block">
-        <h2>What Was Built</h2>
+        <h2>What was built</h2>
         <div class="arch">
-          <div class="arch-card">
-            <h4>Orders &amp; Shipments</h4>
-            <ul>
-              <li>order and line-item journal</li>
-              <li>overdue and readiness tracking</li>
-              <li>daily and weekly shipment schedule</li>
-              <li>shipment reversal with stock return</li>
-            </ul>
-          </div>
-          <div class="arch-card">
-            <h4>Warehouse &amp; Production</h4>
-            <ul>
-              <li>real-time stock and movement ledger</li>
-              <li>Excel / 1C inventory import</li>
-              <li>net requirement ("To Produce") &amp; deficit math</li>
-              <li>workshop task sheets and Excel export</li>
-            </ul>
-          </div>
-          <div class="arch-card">
-            <h4>Output &amp; payroll</h4>
-            <ul>
-              <li>shift logs and piece-rate output</li>
-              <li>timesheets and hourly wages</li>
-              <li>bonuses, advances, and deductions</li>
-              <li>unified payroll settlement sheet</li>
-            </ul>
-          </div>
-          <div class="arch-card">
-            <h4>Analytics &amp; Access</h4>
-            <ul>
-              <li>warehouse health and ABC classification</li>
-              <li>seasonality-aware stock norm advisor</li>
-              <li>unit economics: payroll, scrap, margin</li>
-              <li>6 RBAC roles, audit log, Ed25519 licensing</li>
-            </ul>
-          </div>
+<div class="arch-card"><h4>Single sign-in and roles</h4><ul><li>one entry point for the director, production manager, foreman, accountant and storekeeper</li><li>access roles and sign-in log</li><li>calm dark graphite-and-brass palette for an 8-hour shift</li></ul></div>
+<div class="arch-card"><h4>Zayavki (orders)</h4><ul><li>customer order register by workshop, quantity, cycle and status</li><li>shipment control: overdue and upcoming, filter by workshop</li><li>target stock and make-to-order calculation</li><li>1C and Excel import, approval queue</li></ul></div>
+<div class="arch-card"><h4>Uchet (accounting)</h4><ul><li>control panel: daily summary, raw-material receipts, rate checks</li><li>shift piecework and hourly timesheet</li><li>payroll sheet, bonuses, advances, deductions, workshop KPIs</li><li>steel and raw materials, cash desk, product catalogue</li></ul></div>
+<div class="arch-card"><h4>Links (the key feature)</h4><ul><li>&quot;Needed vs done&quot;: orders plan against actual output from Uchet</li><li>1C item matching against the payroll sheet</li><li>Analitika refresh when orders change</li><li>exchange log: what, when, by whom and with what result</li></ul></div>
+<div class="arch-card"><h4>Analitika (analytics)</h4><ul><li>management summary: year-over-year dynamics, stock balance, risks</li><li>demand and trends: ABC classes, seasonality, scrap</li><li>stock balance: months of cover and free stock</li><li>customers and orders, built-in guide</li></ul></div>
+<div class="arch-card"><h4>HTML payroll dashboard</h4><ul><li>overall picture: payroll fund, banks, workshops, employees</li><li>employee card: where every amount comes from</li><li>standalone offline file, SVG charts, print</li></ul></div>
         </div>
       </section>
 
-      <section class="block">
-        <h2>Video Demo</h2>
-        <p>2-minute guided walkthrough on the synthetic demo dataset (Russian voiceover, 1080p).</p>
-        <div class="video-card video-single">
-          <div class="video-wrap">
-            <span class="video-badge">Demo, 2 min</span>
-            <video controls preload="metadata" poster="../../assets/video/takt-demo-poster.webp">
-              <source src="../../assets/video/takt-demo.mp4" type="video/mp4">
-            </video>
-          </div>
-          <div class="video-body">
-            <h3>Takt — End-to-End Walkthrough</h3>
-            <p>Dashboard → Orders → Shipments → Warehouse → To Produce → Payroll → Analytics → Stock Advisor.</p>
+      <section class="block" id="video">
+        <h2>Video tour</h2>
+        <div>
+          <p>A three-minute tour of Takt 2.1 — Production Console on a demo bearing production dataset. 1080p, Russian voiceover, fictional data only.</p>
+          <div class="video-card video-single">
+            <div class="video-wrap">
+              <span class="video-badge">3:07</span>
+              <video controls preload="metadata" poster="../../assets/video/takt-obzor-poster.webp">
+                <source src="../../assets/video/takt-obzor.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="video-body">
+              <h3>Takt 2.1 — end-to-end tour</h3>
+              <p>Single sign-in → Zayavki → Uchet → Links → Analitika → HTML payroll dashboard.</p>
+              <p class="video-meta">3:07 · 1080p · H.264 + AAC</p>
+            </div>
           </div>
         </div>
       </section>
 
       <section class="block">
         <h2>Screens</h2>
-        <p>All data shown in screenshots is synthetic demo data. No real enterprise data is published.</p>
-        <div class="gallery">
-          <figure class="figure wide" data-lightbox="../../assets/screens/takt/dashboard.webp">
-            <img src="../../assets/screens/takt/dashboard.webp" alt="Takt — dashboard" loading="lazy">
-            <figcaption>Dashboard: daily KPIs, overdue shipments, stock deficits, workflow checklist</figcaption>
-          </figure>
-          <figure class="figure" data-lightbox="../../assets/screens/takt/orders.webp">
-            <img src="../../assets/screens/takt/orders.webp" alt="Takt — order journal" loading="lazy">
-            <figcaption>Order journal: statuses, deadlines, priorities</figcaption>
-          </figure>
-          <figure class="figure" data-lightbox="../../assets/screens/takt/shipments.webp">
-            <img src="../../assets/screens/takt/shipments.webp" alt="Takt — daily shipments" loading="lazy">
-            <figcaption>Daily shipments: overdue, today, this week</figcaption>
-          </figure>
-          <figure class="figure" data-lightbox="../../assets/screens/takt/stock.webp">
-            <img src="../../assets/screens/takt/stock.webp" alt="Takt — warehouse stock" loading="lazy">
-            <figcaption>Warehouse: stock on hand, target norms, movements</figcaption>
-          </figure>
-          <figure class="figure" data-lightbox="../../assets/screens/takt/planning.webp">
-            <img src="../../assets/screens/takt/planning.webp" alt="Takt — production planning" loading="lazy">
-            <figcaption>"To Produce": gross demand minus available stock</figcaption>
-          </figure>
-          <figure class="figure" data-lightbox="../../assets/screens/takt/payroll.webp">
-            <img src="../../assets/screens/takt/payroll.webp" alt="Takt — payroll sheet" loading="lazy">
-            <figcaption>Payroll: piecework, hourly pay, bonuses, advances, net payout</figcaption>
-          </figure>
-          <figure class="figure" data-lightbox="../../assets/screens/takt/analytics.webp">
-            <img src="../../assets/screens/takt/analytics.webp" alt="Takt — analytics" loading="lazy">
-            <figcaption>Analytics: sales, stock deficits, payroll share, scrap</figcaption>
-          </figure>
-          <figure class="figure" data-lightbox="../../assets/screens/takt/advisor.webp">
-            <img src="../../assets/screens/takt/advisor.webp" alt="Takt — stock advisor" loading="lazy">
-            <figcaption>Advisor: seasonality and recommended target stock</figcaption>
-          </figure>
-          <figure class="figure" data-lightbox="../../assets/screens/takt/catalog.webp">
-            <img src="../../assets/screens/takt/catalog.webp" alt="Takt — catalog" loading="lazy">
-            <figcaption>Catalog: finished goods, raw materials, piece rates, norms</figcaption>
-          </figure>
+        <div>
+          <p>24 screens on a demo bearing production dataset: fictional employees, orders and amounts. No real enterprise data is published.</p>
+          <h3 class="gallery-title">Single sign-in</h3>
+<div class="gallery">
+<figure class="figure wide" data-lightbox="../../assets/screens/takt/01-edinyy-vhod.webp"><img src="../../assets/screens/takt/01-edinyy-vhod.webp" alt="Single sign-in to Takt: accounts and roles from Uchet." loading="lazy"><figcaption>Single sign-in to Takt: accounts and roles from Uchet.</figcaption></figure>
+</div>
+<h3 class="gallery-title">Zayavki — orders</h3>
+<div class="gallery">
+<figure class="figure" data-lightbox="../../assets/screens/zayavki/01-reestr-zakazov.webp"><img src="../../assets/screens/zayavki/01-reestr-zakazov.webp" alt="Order register: customer, item, workshop, quantity, shipment date, status." loading="lazy"><figcaption>Order register: customer, item, workshop, quantity, shipment date, status.</figcaption></figure>
+<figure class="figure" data-lightbox="../../assets/screens/zayavki/02-kontrol-otgruzok.webp"><img src="../../assets/screens/zayavki/02-kontrol-otgruzok.webp" alt="Shipment control: overdue, today and upcoming; filter by workshop." loading="lazy"><figcaption>Shipment control: overdue, today and upcoming; filter by workshop.</figcaption></figure>
+<figure class="figure" data-lightbox="../../assets/screens/zayavki/03-rekomenduemyy-ostatok.webp"><img src="../../assets/screens/zayavki/03-rekomenduemyy-ostatok.webp" alt="Target stock: safety levels are included in the make-to-order plan." loading="lazy"><figcaption>Target stock: safety levels are included in the make-to-order plan.</figcaption></figure>
+</div>
+<h3 class="gallery-title">Uchet — accounting</h3>
+<div class="gallery">
+<figure class="figure" data-lightbox="../../assets/screens/uchet/01-pult-upravleniya.webp"><img src="../../assets/screens/uchet/01-pult-upravleniya.webp" alt="Control panel: daily summary, raw-material receipts, rate and bank checks." loading="lazy"><figcaption>Control panel: daily summary, raw-material receipts, rate and bank checks.</figcaption></figure>
+<figure class="figure" data-lightbox="../../assets/screens/uchet/02-zarplatnaya-vedomost.webp"><img src="../../assets/screens/uchet/02-zarplatnaya-vedomost.webp" alt="Payroll sheet: piecework, shifts, bonuses, advances, deductions, net pay." loading="lazy"><figcaption>Payroll sheet: piecework, shifts, bonuses, advances, deductions, net pay.</figcaption></figure>
+<figure class="figure" data-lightbox="../../assets/screens/uchet/03-tabel-pochasovikov.webp"><img src="../../assets/screens/uchet/03-tabel-pochasovikov.webp" alt="Hourly timesheet: hours and rates by day." loading="lazy"><figcaption>Hourly timesheet: hours and rates by day.</figcaption></figure>
+<figure class="figure" data-lightbox="../../assets/screens/uchet/04-sdelki-za-smenu.webp"><img src="../../assets/screens/uchet/04-sdelki-za-smenu.webp" alt="Shift output: piecework by employee, item, quantity and weight." loading="lazy"><figcaption>Shift output: piecework by employee, item, quantity and weight.</figcaption></figure>
+<figure class="figure" data-lightbox="../../assets/screens/uchet/05-sotrudniki.webp"><img src="../../assets/screens/uchet/05-sotrudniki.webp" alt="Employees: profiles, workshops, positions, rates." loading="lazy"><figcaption>Employees: profiles, workshops, positions, rates.</figcaption></figure>
+<figure class="figure" data-lightbox="../../assets/screens/uchet/06-syryo-i-stal.webp"><img src="../../assets/screens/uchet/06-syryo-i-stal.webp" alt="Raw materials and steel: receipts, document vs actual weight, variances." loading="lazy"><figcaption>Raw materials and steel: receipts, document vs actual weight, variances.</figcaption></figure>
+<figure class="figure" data-lightbox="../../assets/screens/uchet/07-spravochnik-produkcii.webp"><img src="../../assets/screens/uchet/07-spravochnik-produkcii.webp" alt="Product catalogue: items, units, rates, norms." loading="lazy"><figcaption>Product catalogue: items, units, rates, norms.</figcaption></figure>
+<figure class="figure" data-lightbox="../../assets/screens/uchet/08-kpi-vyrabotka.webp"><img src="../../assets/screens/uchet/08-kpi-vyrabotka.webp" alt="KPIs and output: summary by workshop and employee." loading="lazy"><figcaption>KPIs and output: summary by workshop and employee.</figcaption></figure>
+<figure class="figure" data-lightbox="../../assets/screens/uchet/09-kassa-i-dengi.webp"><img src="../../assets/screens/uchet/09-kassa-i-dengi.webp" alt="Cash desk: receipts, expenses, cash balance." loading="lazy"><figcaption>Cash desk: receipts, expenses, cash balance.</figcaption></figure>
+</div>
+<h3 class="gallery-title">Analitika — analytics</h3>
+<div class="gallery">
+<figure class="figure" data-lightbox="../../assets/screens/analitika/01-upravlencheskaya-svodka.webp"><img src="../../assets/screens/analitika/01-upravlencheskaya-svodka.webp" alt="Management summary: year-over-year dynamics, stock balance, risks and findings." loading="lazy"><figcaption>Management summary: year-over-year dynamics, stock balance, risks and findings.</figcaption></figure>
+<figure class="figure" data-lightbox="../../assets/screens/analitika/02-spros-i-trendy.webp"><img src="../../assets/screens/analitika/02-spros-i-trendy.webp" alt="Demand and trends: ABC classes, seasonality, scrap, item card." loading="lazy"><figcaption>Demand and trends: ABC classes, seasonality, scrap, item card.</figcaption></figure>
+<figure class="figure" data-lightbox="../../assets/screens/analitika/03-komplektuyushchie-i-kolca.webp"><img src="../../assets/screens/analitika/03-komplektuyushchie-i-kolca.webp" alt="Components and rings: assortment, output, scrap." loading="lazy"><figcaption>Components and rings: assortment, output, scrap.</figcaption></figure>
+<figure class="figure" data-lightbox="../../assets/screens/analitika/04-balans-sklada.webp"><img src="../../assets/screens/analitika/04-balans-sklada.webp" alt="Stock balance: months of cover, orders reserve, free stock." loading="lazy"><figcaption>Stock balance: months of cover, orders reserve, free stock.</figcaption></figure>
+<figure class="figure" data-lightbox="../../assets/screens/analitika/05-klienty-i-zakazy.webp"><img src="../../assets/screens/analitika/05-klienty-i-zakazy.webp" alt="Customers and orders: shares, open orders, overdue." loading="lazy"><figcaption>Customers and orders: shares, open orders, overdue.</figcaption></figure>
+<figure class="figure" data-lightbox="../../assets/screens/analitika/06-instrukciya.webp"><img src="../../assets/screens/analitika/06-instrukciya.webp" alt="Built-in guide: hints and rules right inside the system." loading="lazy"><figcaption>Built-in guide: hints and rules right inside the system.</figcaption></figure>
+</div>
+<h3 class="gallery-title">Links</h3>
+<div class="gallery">
+<figure class="figure" data-lightbox="../../assets/screens/takt/02-svyazi-plan-i-fakt.webp"><img src="../../assets/screens/takt/02-svyazi-plan-i-fakt.webp" alt="Links: &quot;Needed vs done&quot; — orders plan vs actual output from Uchet." loading="lazy"><figcaption>Links: "Needed vs done" — orders plan vs actual output from Uchet.</figcaption></figure>
+<figure class="figure" data-lightbox="../../assets/screens/takt/03-svyazi-sostoyanie-integraciy.webp"><img src="../../assets/screens/takt/03-svyazi-sostoyanie-integraciy.webp" alt="Links: integration status and 1C item matching against the payroll sheet." loading="lazy"><figcaption>Links: integration status and 1C item matching against the payroll sheet.</figcaption></figure>
+<figure class="figure" data-lightbox="../../assets/screens/takt/04-svyazi-zhurnal-obmena.webp"><img src="../../assets/screens/takt/04-svyazi-zhurnal-obmena.webp" alt="Links: exchange log — what, when, by whom and with what result." loading="lazy"><figcaption>Links: exchange log — what, when, by whom and with what result.</figcaption></figure>
+</div>
+<h3 class="gallery-title">Payroll dashboard</h3>
+<div class="gallery">
+<figure class="figure" data-lightbox="../../assets/screens/takt/05-dashboard-obshchaya-kartina.webp"><img src="../../assets/screens/takt/05-dashboard-obshchaya-kartina.webp" alt="Payroll dashboard: overall picture — payroll fund, banks, workshops, employees." loading="lazy"><figcaption>Payroll dashboard: overall picture — payroll fund, banks, workshops, employees.</figcaption></figure>
+<figure class="figure" data-lightbox="../../assets/screens/takt/06-dashboard-kartochka-sotrudnika.webp"><img src="../../assets/screens/takt/06-dashboard-kartochka-sotrudnika.webp" alt="Payroll dashboard: employee card — where every amount comes from." loading="lazy"><figcaption>Payroll dashboard: employee card — where every amount comes from.</figcaption></figure>
+</div>
+
+        </div>
+      </section>
+
+      <section class="block">
+        <h2>Payroll demo dashboard</h2>
+        <div>
+          <div class="content-callout">
+            <h3>Payroll demo dashboard</h3>
+            <p>A standalone HTML file: overall picture, all employees and an employee card. Opens in a browser offline.</p>
+            <div class="cta-row"><a class="callout-link" href="../../assets/takt/demo-vedomost.html" target="_blank" rel="noopener">Open the demo dashboard →</a></div>
+          </div>
         </div>
       </section>
 
       <section class="block">
         <h2>Architecture</h2>
-        <div class="arch">
-          <div class="arch-card">
-            <h4>Desktop Client</h4>
-            <ul>
-              <li>Python 3.12 + PyQt6</li>
-              <li>local standalone SQLite mode</li>
-              <li>networked client via FastAPI</li>
-              <li>identical UI across Local and Remote modes</li>
-            </ul>
+        <div>
+          <div class="arch">
+<div class="arch-card"><h4>One console — three programs</h4><ul><li>Python 3.12; PyQt6 for Uchet and Analitika, CustomTkinter for Zayavki</li><li>each module runs in its own process and environment</li><li>windows embedded into the shell; local 127.0.0.1 channel</li><li>single graphite-and-brass theme</li></ul></div>
+<div class="arch-card"><h4>Data</h4><ul><li>SQLite: salary.db, claims.db, ehm.db</li><li>foreign databases are read-only</li><li>writes only through the owning program’s functions</li><li>SQLite backups, data outside OneDrive</li></ul></div>
+<div class="arch-card"><h4>Links and exchange</h4><ul><li>make-to-order from Zayavki minus Uchet output</li><li>1C item matching against the payroll sheet with preview</li><li>orders and norms passed to Analitika, auto-refresh</li><li>JSONL exchange log; exchange-layer pytest</li></ul></div>
+<div class="arch-card"><h4>Reports</h4><ul><li>payroll sheet export to a standalone HTML dashboard</li><li>SVG charts, print, offline operation</li><li>data comes from Uchet methods; no duplicated calculations</li><li>single sign-in on Uchet accounts</li></ul></div>
           </div>
-          <div class="arch-card">
-            <h4>Server &amp; Data</h4>
-            <ul>
-              <li>FastAPI + Uvicorn with modular routers</li>
-              <li>SQLAlchemy 2.0 + Alembic migrations</li>
-              <li>PostgreSQL 16+ or SQLite</li>
-              <li>multi-tenant isolation via company_id</li>
-            </ul>
-          </div>
-          <div class="arch-card">
-            <h4>Security</h4>
-            <ul>
-              <li>6 RBAC roles and full audit trail</li>
-              <li>Ed25519 signed licenses</li>
-              <li>cold SQLite backup snapshots</li>
-              <li>session security and login rate limiting</li>
-            </ul>
-          </div>
-          <div class="arch-card">
-            <h4>Quality</h4>
-            <ul>
-              <li>pytest test suite covering API and UI</li>
-              <li>versioned schema migrations</li>
-              <li>project passport and release checks</li>
-              <li>reproducible demo seed pipelines</li>
-            </ul>
-          </div>
-        </div>
-        <div class="stack">
-          <span>Python 3.12</span><span>PyQt6</span><span>FastAPI</span><span>Uvicorn</span>
-          <span>SQLAlchemy 2.0</span><span>Alembic</span><span>PostgreSQL</span><span>SQLite</span>
-          <span>Pydantic</span><span>bcrypt</span><span>cryptography</span><span>openpyxl</span><span>pytest</span>
+          <div class="stack"><span>Python 3.12</span><span>PyQt6</span><span>CustomTkinter</span><span>SQLite</span><span>Win32 API</span><span>local sockets</span><span>JSONL</span><span>HTML / CSS / SVG</span><span>pytest</span></div>
         </div>
       </section>
 
       <section class="block">
-        <h2>Demo Dataset Metrics</h2>
-        <p>Figures below come from the synthetic demo dataset — not any real plant — demonstrating realistic operational volume.</p>
-        <div class="results">
-          <div class="result"><b>40</b><span>open orders in journal</span></div>
-          <div class="result"><b>13</b><span>stock deficit items</span></div>
-          <div class="result"><b>12</b><span>months of sales history</span></div>
-          <div class="result"><b>6</b><span>RBAC access roles</span></div>
+        <h2>Results on demo data</h2>
+        <div>
+          <p>These are demo dataset figures, not the performance of a specific enterprise. They show the system works on a realistic volume of data.</p>
+          <div class="results"><div class="result"><b>33</b><span>employees in the demo database</span></div><div class="result"><b>6</b><span>workshops</span></div><div class="result"><b>161</b><span>counterparties</span></div><div class="result"><b>997,166 ₽</b><span>net payable for December</span></div></div>
         </div>
       </section>
 
       <section class="block">
-        <h2>What Is Kept Private</h2>
-        <div class="privacy">
-          <h3>Source code and database schema are private</h3>
-          <p>
-            Source code, schema definitions, and internal algorithms are proprietary. I am happy to demonstrate
-            the live application on a video call and discuss architectural decisions without sharing source files.
-          </p>
+        <h2>What stays private</h2>
+        <div>
+          <div class="privacy">
+            <h3>Code and architecture are private</h3>
+            <p>Source code, database schema and algorithms are not published: they are commercial value. I am ready to show the system live on a call, walk through the scenarios and answer architecture questions without sharing files.</p>
+          </div>
         </div>
       </section>
     </div>
@@ -249,18 +193,18 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div>© 2026 Dmitry. All screenshot data is synthetic demo data.</div>
+      <div>© 2026 Dmitry. All data on screenshots and in the video is demo data.</div>
       <div class="footer-links">
-        <a href="../index.html#cases">Cases</a>
-        <a href="../index.html#privacy">Privacy</a>
-        <a href="../../cases/takt.html">Русский</a>
+        <a href="../../index.html#cases">Cases</a>
+        <a href="../../index.html#video">Video</a>
+        <a href="../../index.html#privacy">Privacy</a>
+        <a href="../../index.html" lang="ru">Русский</a>
         <a href="https://github.com/fohnregister810-dev" target="_blank" rel="noopener">GitHub</a>
       </div>
     </div>
   </footer>
-
-  <div class="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Screenshot viewer">
-    <button class="close" type="button" aria-label="Close">×</button>
+  <div class="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Просмотр скриншота">
+    <button class="close" type="button" aria-label="Закрыть">×</button>
     <img src="" alt="">
   </div>
   <script src="../../assets/app.js"></script>

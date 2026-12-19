@@ -3,19 +3,25 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ST Uchet — Output &amp; Payroll · Dmitry's Portfolio</title>
-  <meta name="description" content="ST Uchet case study: piecework, timesheets, bonuses, advances, deductions, payroll settlement, and workshop KPIs. Python, PyQt6, SQLite, FastAPI.">
+  <title>Uchet — output, payroll and sheet · Dmitry’s portfolio</title>
+  <meta name="description" content="Uchet case study: piecework and timesheets, bonuses, advances, deductions, payroll sheet, workshop KPIs, steel and cash, HTML dashboard. A module of Takt 2.1.">
+  <meta name="theme-color" content="#151412">
   <link rel="canonical" href="https://fohnregister810-dev.github.io/portfolio/en/cases/uchet.html">
   <link rel="alternate" hreflang="ru" href="https://fohnregister810-dev.github.io/portfolio/cases/uchet.html">
   <link rel="alternate" hreflang="en" href="https://fohnregister810-dev.github.io/portfolio/en/cases/uchet.html">
-  <meta property="og:type" content="article">
+  <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
-  <meta property="og:title" content="ST Uchet — Piecework, Timesheets &amp; Payroll">
-  <meta property="og:description" content="Piece-rate and hourly payroll, timesheets, advances, deductions, and workshop KPIs. Python, PyQt6, SQLite, FastAPI.">
+  <meta property="og:site_name" content="Dmitry — portfolio">
+  <meta property="og:title" content="Uchet — output, payroll and sheet · Dmitry’s portfolio">
+  <meta property="og:description" content="Uchet case study: piecework and timesheets, bonuses, advances, deductions, payroll sheet, workshop KPIs, steel and cash, HTML dashboard. A module of Takt 2.1.">
   <meta property="og:url" content="https://fohnregister810-dev.github.io/portfolio/en/cases/uchet.html">
   <meta property="og:image" content="https://fohnregister810-dev.github.io/portfolio/assets/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="theme-color" content="#f3f4f1">
+  <meta name="twitter:title" content="Uchet — output, payroll and sheet · Dmitry’s portfolio">
+  <meta name="twitter:description" content="Uchet case study: piecework and timesheets, bonuses, advances, deductions, payroll sheet, workshop KPIs, steel and cash, HTML dashboard. A module of Takt 2.1.">
+  <meta name="twitter:image" content="https://fohnregister810-dev.github.io/portfolio/assets/og-cover.png">
   <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../../assets/styles.css">
 </head>
@@ -23,19 +29,19 @@
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="../index.html">
-        <span class="brand-mark" aria-hidden="true">D</span>
-        <span class="brand-text">Dmitry<small>manufacturing &amp; accounting automation</small></span>
+      <a class="brand" href="../../index.html" aria-label="Dmitry — home">
+        <span class="brand-mark" aria-hidden="true">Д</span>
+        <span class="brand-text">Дмитрий<small>AI engineer · production automation</small></span>
       </a>
       <button class="nav-toggle" type="button" aria-label="Open menu" aria-controls="site-nav" aria-expanded="false">Menu</button>
       <nav class="nav" id="site-nav" aria-label="Main navigation">
-        <a href="../index.html#cases">Cases</a>
-        <a href="../index.html#video">Video</a>
-        <a href="../index.html#approach">Approach</a>
-        <a href="../index.html#privacy">Privacy</a>
-        <a href="../index.html#contacts">Contacts</a>
-        <div class="lang-switch" aria-label="Language switcher">
-          <a href="../../cases/uchet.html" hreflang="ru">RU</a>
+        <a href="../../index.html#cases">Cases</a>
+        <a href="../../index.html#video">Video</a>
+        <a href="../../index.html#approach">Approach</a>
+        <a href="../../index.html#privacy">Privacy</a>
+        <a href="../../index.html#contacts">Contacts</a>
+        <div class="lang-switch" aria-label="Language">
+          <a href="../../cases/uchet.html" hreflang="ru" lang="ru">RU</a>
           <span class="active" aria-current="true">EN</span>
         </div>
       </nav>
@@ -45,162 +51,73 @@
   <main id="main">
     <section class="case-hero">
       <div class="container">
-        <a class="back" href="../index.html#cases">← All cases</a>
-        <p class="eyebrow">Output &amp; payroll</p>
-        <h1>ST Uchet — Piecework, Timesheets &amp; Payroll</h1>
-        <p class="lead">
-          Unified tracking of employees, piecework and hourly wages, bonuses, advances, and deductions.
-          Payroll settlement sheets, daily timesheets, and workshop KPIs — without manual Excel recalculations.
-        </p>
-        <div class="meta">
-          <div class="item"><b>Role</b>Architecture, development, rollout</div>
-          <div class="item"><b>Year</b>2026</div>
-          <div class="item"><b>Deployment</b>Windows desktop + data-host</div>
-          <div class="item"><b>Status</b>Working product</div>
-        </div>
+        <a class="back" href="../../index.html#cases">← All cases</a>
+        <p class="eyebrow">Module of Takt 2.1</p>
+        <h1>Uchet — output, payroll and sheet</h1>
+        <p class="lead">Piecework and timesheets, bonuses, advances, deductions, payroll sheet, workshop KPIs, steel and cash — in one loop. Plus a standalone HTML payroll dashboard.</p>
+        <div class="meta"><div class="item"><b>Role</b>Architecture, development, deployment</div><div class="item"><b>Period</b>2026</div><div class="item"><b>Format</b>Desktop · Windows</div><div class="item"><b>Status</b>Works in Takt 2.1</div></div>
       </div>
     </section>
 
     <div class="container">
       <section class="block">
-        <h2>The Problem</h2>
-        <ul>
-          <li>Piecework and hourly pay were calculated in separate spreadsheets.</li>
-          <li>Bonuses, advances, and deductions were routinely missed or double-counted.</li>
-          <li>Timesheets and payroll sheets only reconciled after lengthy manual cross-checks.</li>
-          <li>Management lacked transparent KPIs per workshop and employee.</li>
-        </ul>
+        <h2>The problem</h2>
+        <p>Piecework and hourly pay lived in different spreadsheets; bonuses and deductions got lost; the timesheet did not match the payroll sheet; there were no KPIs.</p><ul><li>output was kept on paper and in Excel;</li><li>payroll was recalculated manually and with errors;</li><li>steel and cash losses were invisible;</li><li>management could not see workshop performance.</li></ul>
       </section>
 
       <section class="block">
-        <h2>What Was Built</h2>
+        <h2>What was built</h2>
         <div class="arch">
-          <div class="arch-card">
-            <h4>Piecework Output</h4>
-            <ul>
-              <li>entries by employee and product</li>
-              <li>unit piece rates and line totals</li>
-              <li>inline edits with automatic recalculation</li>
-              <li>period-based production log</li>
-            </ul>
-          </div>
-          <div class="arch-card">
-            <h4>Timesheets &amp; Payroll</h4>
-            <ul>
-              <li>daily hours and hourly rates</li>
-              <li>bonuses and allowances</li>
-              <li>advances and deductions</li>
-              <li>final payroll settlement sheet</li>
-            </ul>
-          </div>
-          <div class="arch-card">
-            <h4>Reference Catalogs</h4>
-            <ul>
-              <li>employees and staff IDs</li>
-              <li>products and piece-rate schedules</li>
-              <li>workshops and job titles</li>
-              <li>banks and deduction categories</li>
-            </ul>
-          </div>
-          <div class="arch-card">
-            <h4>Analytics &amp; Export</h4>
-            <ul>
-              <li>KPIs by workshop and employee</li>
-              <li>one-click payroll export to Excel</li>
-              <li>change history and financial audit log</li>
-              <li>automated database backups</li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <section class="block" id="video">
-        <h2>Video Demo</h2>
-        <p>1-minute walkthrough of ST Uchet on the synthetic demo dataset (1080p, Russian voiceover).</p>
-        <div class="video-card video-single">
-          <div class="video-wrap">
-            <span class="video-badge">Demo, 1 min</span>
-            <video controls preload="metadata" poster="../../assets/video/uchet-demo-poster.webp">
-              <source src="../../assets/video/uchet-demo.mp4" type="video/mp4">
-            </video>
-          </div>
-          <div class="video-body">
-            <h3>ST Uchet — Payroll &amp; KPIs in 1 Minute</h3>
-            <p>Daily piecework → Timesheet → Payroll settlement sheet → Workshop KPIs &amp; Excel export.</p>
-          </div>
+<div class="arch-card"><h4>Control panel</h4><ul><li>daily summary: piecework, raw-material receipts, bank and rate checks</li><li>all workshops with their own rate grids</li></ul></div>
+<div class="arch-card"><h4>Piecework and timesheet</h4><ul><li>output by item, pieces, packs and kilograms</li><li>electronic timesheet for hourly staff</li></ul></div>
+<div class="arch-card"><h4>Payroll sheet and KPIs</h4><ul><li>automatic calculation of piecework, shifts, bonuses, advances, deductions</li><li>workshop KPI summary and per-employee detail</li></ul></div>
+<div class="arch-card"><h4>Employees and catalogues</h4><ul><li>employee profiles, workshops, positions, rates</li><li>product catalogue, rates, norms</li></ul></div>
+<div class="arch-card"><h4>Steel and cash</h4><ul><li>steel receipts: document vs actual weight, variances</li><li>cash receipts, expenses and balance</li></ul></div>
+<div class="arch-card"><h4>HTML payroll dashboard</h4><ul><li>overall picture: payroll fund, banks, workshops, employees</li><li>employee card: where every amount comes from</li><li>offline, SVG charts, print</li></ul></div>
         </div>
       </section>
 
       <section class="block">
         <h2>Screens</h2>
-        <p>All data shown in screenshots is synthetic demo data. Real employees and salaries are never published.</p>
-        <div class="gallery">
-          <figure class="figure wide" data-lightbox="../../assets/screens/buh/payroll.webp">
-            <img src="../../assets/screens/buh/payroll.webp" alt="ST Uchet — payroll sheet" loading="lazy">
-            <figcaption>Payroll sheet: piecework, hours, bonuses, advances, deductions, net payout</figcaption>
-          </figure>
-          <figure class="figure" data-lightbox="../../assets/screens/buh/deals.webp">
-            <img src="../../assets/screens/buh/deals.webp" alt="ST Uchet — daily piecework" loading="lazy">
-            <figcaption>Daily piecework: employee, item, quantity, amount</figcaption>
-          </figure>
-          <figure class="figure" data-lightbox="../../assets/screens/buh/timesheet.webp">
-            <img src="../../assets/screens/buh/timesheet.webp" alt="ST Uchet — timesheet" loading="lazy">
-            <figcaption>Timesheet: daily hours, weekends, and period totals</figcaption>
-          </figure>
-          <figure class="figure wide" data-lightbox="../../assets/screens/buh/kpi.webp">
-            <img src="../../assets/screens/buh/kpi.webp" alt="ST Uchet — workshop KPIs" loading="lazy">
-            <figcaption>KPIs: workshop output, active workdays, piecework totals</figcaption>
-          </figure>
-        </div>
-      </section>
-
-      <section class="block">
-        <h2>Architecture</h2>
-        <div class="arch">
-          <div class="arch-card">
-            <h4>Desktop Client</h4>
-            <ul>
-              <li>Python 3.11–3.12 + PyQt6</li>
-              <li>local SQLite storage</li>
-              <li>roles: admin, director, read-only</li>
-              <li>formatted Excel export</li>
-            </ul>
-          </div>
-          <div class="arch-card">
-            <h4>Data-Host</h4>
-            <ul>
-              <li>FastAPI + Uvicorn backend</li>
-              <li>shared database across multiple workstations</li>
-              <li>authenticated sessions and permissions</li>
-              <li>audit trail for financial entries</li>
-            </ul>
+        <div>
+          <p>Nine module screens on a demo bearing production dataset. Fictional data only.</p>
+          <div class="gallery">
+<figure class="figure" data-lightbox="../../assets/screens/uchet/01-pult-upravleniya.webp"><img src="../../assets/screens/uchet/01-pult-upravleniya.webp" alt="Control panel: daily summary, raw-material receipts, rate and bank checks." loading="lazy"><figcaption>Control panel: daily summary, raw-material receipts, rate and bank checks.</figcaption></figure>
+<figure class="figure" data-lightbox="../../assets/screens/uchet/02-zarplatnaya-vedomost.webp"><img src="../../assets/screens/uchet/02-zarplatnaya-vedomost.webp" alt="Payroll sheet: piecework, shifts, bonuses, advances, deductions, net pay." loading="lazy"><figcaption>Payroll sheet: piecework, shifts, bonuses, advances, deductions, net pay.</figcaption></figure>
+<figure class="figure" data-lightbox="../../assets/screens/uchet/03-tabel-pochasovikov.webp"><img src="../../assets/screens/uchet/03-tabel-pochasovikov.webp" alt="Hourly timesheet: hours and rates by day." loading="lazy"><figcaption>Hourly timesheet: hours and rates by day.</figcaption></figure>
+<figure class="figure" data-lightbox="../../assets/screens/uchet/04-sdelki-za-smenu.webp"><img src="../../assets/screens/uchet/04-sdelki-za-smenu.webp" alt="Shift output: piecework by employee, item, quantity and weight." loading="lazy"><figcaption>Shift output: piecework by employee, item, quantity and weight.</figcaption></figure>
+<figure class="figure" data-lightbox="../../assets/screens/uchet/05-sotrudniki.webp"><img src="../../assets/screens/uchet/05-sotrudniki.webp" alt="Employees: profiles, workshops, positions, rates." loading="lazy"><figcaption>Employees: profiles, workshops, positions, rates.</figcaption></figure>
+<figure class="figure" data-lightbox="../../assets/screens/uchet/06-syryo-i-stal.webp"><img src="../../assets/screens/uchet/06-syryo-i-stal.webp" alt="Raw materials and steel: receipts, document vs actual weight, variances." loading="lazy"><figcaption>Raw materials and steel: receipts, document vs actual weight, variances.</figcaption></figure>
+<figure class="figure" data-lightbox="../../assets/screens/uchet/07-spravochnik-produkcii.webp"><img src="../../assets/screens/uchet/07-spravochnik-produkcii.webp" alt="Product catalogue: items, units, rates, norms." loading="lazy"><figcaption>Product catalogue: items, units, rates, norms.</figcaption></figure>
+<figure class="figure" data-lightbox="../../assets/screens/uchet/08-kpi-vyrabotka.webp"><img src="../../assets/screens/uchet/08-kpi-vyrabotka.webp" alt="KPIs and output: summary by workshop and employee." loading="lazy"><figcaption>KPIs and output: summary by workshop and employee.</figcaption></figure>
+<figure class="figure" data-lightbox="../../assets/screens/uchet/09-kassa-i-dengi.webp"><img src="../../assets/screens/uchet/09-kassa-i-dengi.webp" alt="Cash desk: receipts, expenses, cash balance." loading="lazy"><figcaption>Cash desk: receipts, expenses, cash balance.</figcaption></figure>
           </div>
         </div>
-        <div class="stack">
-          <span>Python 3.12</span><span>PyQt6</span><span>SQLAlchemy</span><span>SQLite</span>
-          <span>FastAPI</span><span>Uvicorn</span><span>openpyxl</span><span>bcrypt</span><span>pytest</span>
+      </section>
+
+      <section class="block">
+        <h2>How it works</h2>
+        <div>
+          <div class="arch">
+<div class="arch-card"><h4>Stack</h4><ul><li>Python 3.12, PyQt6</li><li>SQLAlchemy, SQLite, openpyxl</li><li>inside Takt — its own process and environment</li></ul></div>
+<div class="arch-card"><h4>Links</h4><ul><li>Zayavki → Uchet: payroll sheet and product catalogue</li><li>Uchet → Analitika: actual output and piecework</li><li>exchange log, foreign databases read-only</li></ul></div>
+          </div>
+          <div class="stack"><span>Python 3.12</span><span>PyQt6</span><span>SQLAlchemy</span><span>SQLite</span><span>openpyxl</span><span>HTML / CSS / SVG</span><span>pytest</span></div>
+          <div class="content-callout">
+            <h3>Takt 2.1 — unified production console</h3>
+            <p>Zayavki, Uchet and Analitika in one window: single sign-in, links and the payroll dashboard.</p>
+            <div class="cta-row"><a class="callout-link" href="../../assets/takt/demo-vedomost.html" target="_blank" rel="noopener">Open the payroll demo dashboard →</a></div>
+          </div>
         </div>
       </section>
 
       <section class="block">
-        <h2>Demo Dataset Metrics</h2>
-        <p>Figures come from the synthetic demo dataset, showing end-to-end payroll reconciliation.</p>
-        <div class="results">
-          <div class="result"><b>10</b><span>employees on payroll</span></div>
-          <div class="result"><b>62</b><span>piecework entries</span></div>
-          <div class="result"><b>201</b><span>logged timesheet hours</span></div>
-          <div class="result"><b>396k ₽</b><span>total demo payout</span></div>
-        </div>
-      </section>
-
-      <section class="block">
-        <h2>What Is Kept Private</h2>
-        <div class="privacy">
-          <h3>Source code and payroll formulas are private</h3>
-          <p>
-            Source code, schema, and calculation formulas are proprietary. Happy to demonstrate the live
-            application on a call: payroll sheet, timesheet, piecework log, KPIs, and Excel export.
-          </p>
+        <h2>What stays private</h2>
+        <div>
+          <div class="privacy">
+            <h3>Code and real data are private</h3>
+            <p>Source code and real exports are not published. I can show the module live on a call and walk through the calculations without sharing files.</p>
+          </div>
         </div>
       </section>
     </div>
@@ -208,18 +125,18 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div>© 2026 Dmitry. All screenshot data is synthetic demo data.</div>
+      <div>© 2026 Dmitry. All data on screenshots and in the video is demo data.</div>
       <div class="footer-links">
-        <a href="../index.html#cases">Cases</a>
-        <a href="../index.html#privacy">Privacy</a>
-        <a href="../../cases/uchet.html">Русский</a>
+        <a href="../../index.html#cases">Cases</a>
+        <a href="../../index.html#video">Video</a>
+        <a href="../../index.html#privacy">Privacy</a>
+        <a href="../../index.html" lang="ru">Русский</a>
         <a href="https://github.com/fohnregister810-dev" target="_blank" rel="noopener">GitHub</a>
       </div>
     </div>
   </footer>
-
-  <div class="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Screenshot viewer">
-    <button class="close" type="button" aria-label="Close">×</button>
+  <div class="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Просмотр скриншота">
+    <button class="close" type="button" aria-label="Закрыть">×</button>
     <img src="" alt="">
   </div>
   <script src="../../assets/app.js"></script>

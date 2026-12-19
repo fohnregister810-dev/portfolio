@@ -40,20 +40,23 @@ curl.exe -s -o NUL -w "%{http_code}\n" https://fohnregister810-dev.github.io/por
 curl.exe -s -o NUL -w "%{http_code}\n" https://fohnregister810-dev.github.io/portfolio/cases/takt.html
 curl.exe -s -o NUL -w "%{http_code}\n" https://fohnregister810-dev.github.io/portfolio/cases/zayavki.html
 curl.exe -s -o NUL -w "%{http_code}\n" https://fohnregister810-dev.github.io/portfolio/cases/uchet.html
+curl.exe -s -o NUL -w "%{http_code}\n" https://fohnregister810-dev.github.io/portfolio/cases/analitika.html
 curl.exe -s -o NUL -w "%{http_code}\n" https://fohnregister810-dev.github.io/portfolio/cases/evm.html
 curl.exe -s -o NUL -w "%{http_code}\n" https://fohnregister810-dev.github.io/portfolio/en/
+curl.exe -s -o NUL -w "%{http_code}\n" https://fohnregister810-dev.github.io/portfolio/en/cases/analitika.html
 curl.exe -s -o NUL -w "%{http_code}\n" https://fohnregister810-dev.github.io/portfolio/en/cases/evm.html
 ```
 
 ### Картинки, видео, PDF и SEO
 
 ```bash
-curl.exe -s -I -o NUL -w "%{http_code} %{content_type}\n" https://fohnregister810-dev.github.io/portfolio/assets/screens/takt/dashboard.webp
-curl.exe -s -I -o NUL -w "%{http_code} %{content_type}\n" https://fohnregister810-dev.github.io/portfolio/assets/screens/evm/summary.webp
-curl.exe -s -I -o NUL -w "%{http_code} %{content_type}\n" https://fohnregister810-dev.github.io/portfolio/assets/video/promo.mp4
-curl.exe -s -I -o NUL -w "%{http_code} %{content_type}\n" https://fohnregister810-dev.github.io/portfolio/assets/video/takt-demo.mp4
-curl.exe -s -I -o NUL -w "%{http_code} %{content_type}\n" https://fohnregister810-dev.github.io/portfolio/assets/video/evm-demo.mp4
+curl.exe -s -I -o NUL -w "%{http_code} %{content_type}\n" https://fohnregister810-dev.github.io/portfolio/assets/screens/takt/05-dashboard-obshchaya-kartina.webp
+curl.exe -s -I -o NUL -w "%{http_code} %{content_type}\n" https://fohnregister810-dev.github.io/portfolio/assets/screens/analitika/01-upravlencheskaya-svodka.webp
+curl.exe -s -I -o NUL -w "%{http_code} %{content_type}\n" https://fohnregister810-dev.github.io/portfolio/assets/video/takt-obzor.mp4
+curl.exe -s -I -o NUL -w "%{http_code} %{content_type}\n" https://fohnregister810-dev.github.io/portfolio/assets/video/takt-obzor-poster.webp
+curl.exe -s -I -o NUL -w "%{http_code} %{content_type}\n" https://fohnregister810-dev.github.io/portfolio/assets/takt/demo-vedomost.html
 curl.exe -s -I -o NUL -w "%{http_code} %{content_type}\n" https://fohnregister810-dev.github.io/portfolio/assets/portfolio-dmitry.pdf
+curl.exe -s -I -o NUL -w "%{http_code} %{content_type}\n" https://fohnregister810-dev.github.io/portfolio/assets/og-cover.png
 curl.exe -s -I -o NUL -w "%{http_code} %{content_type}\n" https://fohnregister810-dev.github.io/portfolio/sitemap.xml
 ```
 
