@@ -83,8 +83,8 @@ python -m http.server 8765 --directory .
 
 ```bash
 git status --short
-git add index.html cases/takt.html assets/screens/takt/dashboard.webp
-git commit -m "Takt: обновил скриншот обзора"
+git add index.html cases/takt.html assets/screens/takt/05-dashboard-obshchaya-kartina.webp
+git commit -m "Такт 2.1: обновил скриншот дашборда"
 git push origin main
 ```
 

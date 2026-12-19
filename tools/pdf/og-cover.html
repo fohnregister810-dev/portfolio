@@ -1,24 +1,31 @@
 <!doctype html><html lang="ru"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
 <style>
 *{box-sizing:border-box;margin:0}
-body{width:1200px;height:630px;background:var(--paper);font-family:var(--sans);color:var(--ink);overflow:hidden;position:relative;-webkit-font-smoothing:antialiased}
-.l{position:absolute;left:72px;top:64px;width:560px}
-.brand{display:flex;align-items:center;gap:16px}
-.m{width:56px;height:56px;background:var(--accent);color:#fff;border-radius:6px;display:grid;place-items:center;font:600 32px var(--serif)}
-.n{font-weight:600;font-size:26px;line-height:1.15}.n small{display:block;font-weight:400;font-size:18px;color:var(--muted)}
-h1{font:500 58px/1.04 var(--serif);letter-spacing:-.015em;margin-top:58px}
-p{margin-top:24px;font-size:22px;color:var(--ink-2);line-height:1.45}
-.u{position:absolute;left:72px;bottom:56px;font-size:18px;color:var(--muted)}
-.shot{position:absolute;left:690px;top:96px;width:620px;background:#fff;border:1px solid var(--rule);border-radius:8px;padding:10px;box-shadow:0 30px 60px -30px rgba(20,24,26,.45)}
+html,body{width:1200px;height:630px;overflow:hidden}
+body{background:#151412;font-family:var(--sans);color:var(--ink);-webkit-font-smoothing:antialiased;position:relative}
+body::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(201,168,111,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(201,168,111,.05) 1px,transparent 1px);background-size:54px 54px;mask-image:radial-gradient(ellipse 70% 90% at 25% 40%,#000 20%,transparent 82%);-webkit-mask-image:radial-gradient(ellipse 70% 90% at 25% 40%,#000 20%,transparent 82%)}
+body::after{content:"";position:absolute;right:-120px;top:-260px;width:700px;height:700px;background:radial-gradient(circle,rgba(201,168,111,.18) 0%,transparent 65%);pointer-events:none}
+.l{position:absolute;left:64px;top:56px;width:540px;z-index:2}
+.brand{display:flex;align-items:center;gap:14px}
+.m{width:48px;height:48px;background:var(--accent);color:#17130e;border-radius:7px;display:grid;place-items:center;font:600 28px var(--serif)}
+.n{font-weight:600;font-size:23px;line-height:1.15}.n small{display:block;font-weight:400;font-size:15px;color:var(--muted);margin-top:2px}
+h1{font:500 46px/1.06 var(--serif);letter-spacing:-.018em;margin-top:44px;max-width:11em}
+p{margin-top:20px;font-size:18px;line-height:1.48;color:var(--ink-2);max-width:31em}
+.u{position:absolute;left:64px;bottom:40px;font-size:15px;color:var(--muted);z-index:2}
+.u b{color:var(--accent);font-weight:600}
+.shot{position:absolute;right:48px;top:128px;width:548px;background:#0e0d0c;border:1px solid var(--rule-strong);border-radius:8px;padding:8px;box-shadow:0 30px 60px -20px rgba(0,0,0,.9);z-index:2}
 .shot img{width:100%;display:block;border-radius:4px}
-.bar{position:absolute;left:0;right:0;bottom:0;height:10px;background:var(--accent)}
+.shot .cap{font-size:11.5px;color:var(--muted);padding:8px 2px 2px}
+.bar{position:absolute;left:0;right:0;bottom:0;height:6px;background:var(--accent);z-index:3}
+.tag{position:absolute;right:54px;top:88px;z-index:3;background:rgba(21,20,18,.9);border:1px solid rgba(201,168,111,.45);color:var(--accent);border-radius:4px;padding:4px 10px;font-size:12px;font-weight:600}
 </style></head><body>
 <div class="l">
-<div class="brand"><span class="m">Д</span><span class="n">Дмитрий<small>производство и автоматизация учёта</small></span></div>
-<h1>Руководитель производства, который сам автоматизирует учёт</h1>
-<p>15 лет в цехах и на складах. Четыре системы учёта: Takt, Заявки, ST Учёт, ЭВМ.</p>
+<div class="brand"><span class="m">Д</span><span class="n">Дмитрий<small>AI-инженер · автоматизация производства</small></span></div>
+<h1>AI-инженер, который автоматизирует учёт</h1>
+<p>15 лет в цехах и на складах. «Такт 2.1»: «Заявки», «Учёт» и «Аналитика» в одном окне. Python, LLM, RAG, MCP, n8n.</p>
 </div>
-<div class="shot"><img src="../../assets/screens/takt/dashboard.webp"></div>
-<div class="u">fohnregister810-dev.github.io/portfolio · только тестовые данные</div>
+<div class="tag">Такт 2.1 · демо</div>
+<div class="shot"><img src="../../assets/screens/takt/05-dashboard-obshchaya-kartina.webp" alt=""><div class="cap">Дашборд зарплатной ведомости · только тестовые данные</div></div>
+<div class="u"><b>fohnregister810-dev.github.io/portfolio</b> · только тестовые данные</div>
 <div class="bar"></div>
 </body></html>

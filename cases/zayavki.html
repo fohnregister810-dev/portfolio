@@ -3,19 +3,25 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Заявки в производство — кейс · Портфолио Дмитрия</title>
-  <meta name="description" content="Кейс «Заявки в производство»: журнал заявок, отгрузки по дням, расчёт к производству и рекомендуемый остаток. Python, CustomTkinter, SQLite.">
+  <title>Заявки — журнал, отгрузки и потребность · Портфолио Дмитрия</title>
+  <meta name="description" content="Кейс «Заявки»: реестр заказов, контроль отгрузок, рекомендуемый остаток, расчёт «К производству», импорт 1С и Excel. Модуль «Такта 2.1».">
+  <meta name="theme-color" content="#151412">
   <link rel="canonical" href="https://fohnregister810-dev.github.io/portfolio/cases/zayavki.html">
   <link rel="alternate" hreflang="ru" href="https://fohnregister810-dev.github.io/portfolio/cases/zayavki.html">
   <link rel="alternate" hreflang="en" href="https://fohnregister810-dev.github.io/portfolio/en/cases/zayavki.html">
-  <meta property="og:type" content="article">
+  <meta property="og:type" content="website">
   <meta property="og:locale" content="ru_RU">
-  <meta property="og:title" content="Заявки в производство — журнал и отгрузки">
-  <meta property="og:description" content="Журнал заявок, отгрузки по дням, контроль просрочек и расчёт «К производству». Python, CustomTkinter, SQLite, HTTPS.">
+  <meta property="og:site_name" content="Портфолио Дмитрия">
+  <meta property="og:title" content="Заявки — журнал, отгрузки и потребность · Портфолио Дмитрия">
+  <meta property="og:description" content="Кейс «Заявки»: реестр заказов, контроль отгрузок, рекомендуемый остаток, расчёт «К производству», импорт 1С и Excel. Модуль «Такта 2.1».">
   <meta property="og:url" content="https://fohnregister810-dev.github.io/portfolio/cases/zayavki.html">
   <meta property="og:image" content="https://fohnregister810-dev.github.io/portfolio/assets/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="theme-color" content="#f3f4f1">
+  <meta name="twitter:title" content="Заявки — журнал, отгрузки и потребность · Портфолио Дмитрия">
+  <meta name="twitter:description" content="Кейс «Заявки»: реестр заказов, контроль отгрузок, рекомендуемый остаток, расчёт «К производству», импорт 1С и Excel. Модуль «Такта 2.1».">
+  <meta name="twitter:image" content="https://fohnregister810-dev.github.io/portfolio/assets/og-cover.png">
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../assets/styles.css">
 </head>
@@ -23,9 +29,9 @@
   <a class="skip" href="#main">Перейти к содержанию</a>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="../index.html">
+      <a class="brand" href="../index.html" aria-label="Дмитрий — на главную">
         <span class="brand-mark" aria-hidden="true">Д</span>
-        <span class="brand-text">Дмитрий<small>производство и автоматизация учёта</small></span>
+        <span class="brand-text">Дмитрий<small>AI-инженер · автоматизация производства</small></span>
       </a>
       <button class="nav-toggle" type="button" aria-label="Открыть меню" aria-controls="site-nav" aria-expanded="false">Меню</button>
       <nav class="nav" id="site-nav" aria-label="Основная навигация">
@@ -36,7 +42,7 @@
         <a href="../index.html#contacts">Контакты</a>
         <div class="lang-switch" aria-label="Выбор языка">
           <span class="active" aria-current="true">RU</span>
-          <a href="../en/cases/zayavki.html" hreflang="en">EN</a>
+          <a href="../en/cases/zayavki.html" hreflang="en" lang="en">EN</a>
         </div>
       </nav>
     </div>
@@ -46,154 +52,64 @@
     <section class="case-hero">
       <div class="container">
         <a class="back" href="../index.html#cases">← Все кейсы</a>
-        <p class="eyebrow">Производственный контур</p>
-        <h1>Заявки в производство</h1>
-        <p class="lead">
-          Настольная система для цеха и склада: журнал заявок, контроль сроков отгрузки,
-          сводка по дням и неделям, расчёт «К производству» и рекомендуемый остаток.
-          Заменяет ручные журналы и разрозненные Excel-файлы.
-        </p>
-        <div class="meta">
-          <div class="item"><b>Роль</b>Архитектура, разработка, внедрение</div>
-          <div class="item"><b>Период</b>2026</div>
-          <div class="item"><b>Формат</b>Windows desktop + сервер склада</div>
-          <div class="item"><b>Статус</b>Работающий продукт</div>
-        </div>
+        <p class="eyebrow">Модуль «Такта 2.1»</p>
+        <h1>Заявки — журнал, отгрузки и потребность</h1>
+        <p class="lead">Реестр заказов клиентов по цехам, контроль отгрузок, рекомендуемый остаток и расчёт «К производству». Импорт из 1С и Excel и очередь согласования изменений.</p>
+        <div class="meta"><div class="item"><b>Роль</b>Архитектура, разработка, внедрение</div><div class="item"><b>Период</b>2026</div><div class="item"><b>Формат</b>Desktop · Windows</div><div class="item"><b>Статус</b>Работает в «Такте 2.1»</div></div>
       </div>
     </section>
 
     <div class="container">
       <section class="block">
         <h2>Проблема</h2>
-        <ul>
-          <li>Заявки ведутся в журнале и Excel&nbsp;— часть теряется, часть дублируется.</li>
-          <li>Сроки отгрузки не контролируются: просрочка выясняется постфактум.</li>
-          <li>Склад и производство видят разные остатки.</li>
-          <li>Расчёт потребности «что производить» делается вручную и с ошибками.</li>
-        </ul>
+        <p>Ручные журналы, потерянные сроки и разные остатки у склада и производства.</p><ul><li>заказы — в бумаге и Excel, часть теряется, часть дублируется;</li><li>просрочки замечаются, когда отгрузка уже горит;</li><li>потребность «К производству» считается вручную;</li><li>нет норм запаса для ходовых позиций.</li></ul>
       </section>
 
       <section class="block">
         <h2>Что сделано</h2>
         <div class="arch">
-          <div class="arch-card">
-            <h4>Журнал заявок</h4>
-            <ul>
-              <li>заявки, клиенты, изделия, цеха</li>
-              <li>статусы: в работе, готово, отгружено</li>
-              <li>контроль просрочек и «цикл, дн.»</li>
-              <li>поиск и фильтры</li>
-            </ul>
-          </div>
-          <div class="arch-card">
-            <h4>Отгрузки</h4>
-            <ul>
-              <li>группировка: просрочено, сегодня, завтра, неделя</li>
-              <li>быстрая отметка отгрузки</li>
-              <li>сводка по датам и цехам</li>
-              <li>печать заданий</li>
-            </ul>
-          </div>
-          <div class="arch-card">
-            <h4>К производству</h4>
-            <ul>
-              <li>потребность минус фактический остаток</li>
-              <li>режимы «под заказы» и «заказы + запас»</li>
-              <li>рекомендуемый остаток</li>
-              <li>экспорт в Excel</li>
-            </ul>
-          </div>
-          <div class="arch-card">
-            <h4>Надёжность</h4>
-            <ul>
-              <li>HTTPS-сервер склада</li>
-              <li>снимки базы и проверка целостности</li>
-              <li>подписанные обновления Ed25519</li>
-              <li>резервные копии</li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <section class="block" id="video">
-        <h2>Видео-демо</h2>
-        <p>Минутный обзор системы «Заявки в производство» на тестовом демо-наборе (1080p, русская озвучка).</p>
-        <div class="video-card video-single">
-          <div class="video-wrap">
-            <span class="video-badge">Демо, 1 мин</span>
-            <video controls preload="metadata" poster="../assets/video/zayavki-demo-poster.webp">
-              <source src="../assets/video/zayavki-demo.mp4" type="video/mp4">
-            </video>
-          </div>
-          <div class="video-body">
-            <h3>Заявки в производство&nbsp;— обзор за 1 минуту</h3>
-            <p>Журнал заявок → Отгрузки по датам и просрочки → Расчёт «К производству» → HTTPS-сервер склада.</p>
-          </div>
+<div class="arch-card"><h4>Реестр заявок</h4><ul><li>заказы клиентов по цехам, количеству, циклу производства и статусу</li><li>статусы «В работе» / «Готово» / «Отгружено»</li><li>фильтры, сортировки, поиск по реестру</li></ul></div>
+<div class="arch-card"><h4>Контроль отгрузок</h4><ul><li>просрочки и ближайшие отгрузки подсвечиваются</li><li>фильтр по каждому цеху</li><li>массовая отметка к отгрузке</li></ul></div>
+<div class="arch-card"><h4>Рекомендуемый остаток</h4><ul><li>нормы запаса для ходовых позиций</li><li>учитываются в расчёте плана «К производству»</li><li>меньше дефицита и затоваривания</li></ul></div>
+<div class="arch-card"><h4>Импорт и согласование</h4><ul><li>импорт заказов и остатков из 1С / Excel</li><li>очередь согласования изменений</li><li>без ручного переписывания таблиц</li></ul></div>
         </div>
       </section>
 
       <section class="block">
         <h2>Экраны</h2>
-        <p>Скриншоты с тестовыми данными. Реальные заявки предприятий не публикуются.</p>
-        <div class="gallery">
-          <figure class="figure wide" data-lightbox="../assets/screens/zayavki/journal.webp">
-            <img src="../assets/screens/zayavki/journal.webp" alt="Заявки&nbsp;— журнал" loading="lazy">
-            <figcaption>Журнал заявок: статусы, сроки, цеха, количество</figcaption>
-          </figure>
-          <figure class="figure wide" data-lightbox="../assets/screens/zayavki/summary.webp">
-            <img src="../assets/screens/zayavki/summary.webp" alt="Заявки&nbsp;— отгрузки по датам" loading="lazy">
-            <figcaption>Отгрузки: просрочено, сегодня, завтра; сводка и отметки</figcaption>
-          </figure>
+        <div>
+          <p>Три экрана модуля на демо-базе производства подшипников. Только вымышленные данные.</p>
+          <div class="gallery">
+<figure class="figure" data-lightbox="../assets/screens/zayavki/01-reestr-zakazov.webp"><img src="../assets/screens/zayavki/01-reestr-zakazov.webp" alt="Реестр заказов: клиент, изделие, цех, количество, срок отгрузки, статус." loading="lazy"><figcaption>Реестр заказов: клиент, изделие, цех, количество, срок отгрузки, статус.</figcaption></figure>
+<figure class="figure" data-lightbox="../assets/screens/zayavki/02-kontrol-otgruzok.webp"><img src="../assets/screens/zayavki/02-kontrol-otgruzok.webp" alt="Контроль отгрузок: просрочено, сегодня и ближайшие дни; фильтр по цехам." loading="lazy"><figcaption>Контроль отгрузок: просрочено, сегодня и ближайшие дни; фильтр по цехам.</figcaption></figure>
+<figure class="figure" data-lightbox="../assets/screens/zayavki/03-rekomenduemyy-ostatok.webp"><img src="../assets/screens/zayavki/03-rekomenduemyy-ostatok.webp" alt="Рекомендуемый остаток: нормы запаса учитываются в плане «К производству»." loading="lazy"><figcaption>Рекомендуемый остаток: нормы запаса учитываются в плане «К производству».</figcaption></figure>
+          </div>
         </div>
       </section>
 
       <section class="block">
-        <h2>Архитектура</h2>
-        <div class="arch">
-          <div class="arch-card">
-            <h4>Клиент</h4>
-            <ul>
-              <li>Python 3.12 + CustomTkinter</li>
-              <li>локальная SQLite-база</li>
-              <li>рабочая станция и режим просмотра</li>
-              <li>обновление через подписанный манифест</li>
-            </ul>
+        <h2>Как устроено</h2>
+        <div>
+          <div class="arch">
+<div class="arch-card"><h4>Стек</h4><ul><li>Python 3.12, CustomTkinter</li><li>SQLAlchemy, SQLite, openpyxl</li><li>в «Такте» — отдельный процесс и окружение</li></ul></div>
+<div class="arch-card"><h4>Связи</h4><ul><li>«Учёт» читает справочник изделий ведомости</li><li>заявки и нормы передаются в «Аналитику»</li><li>обмен — через слой «Связи» с журналом</li></ul></div>
           </div>
-          <div class="arch-card">
-            <h4>Сервер склада</h4>
-            <ul>
-              <li>HTTPS 8775, TLS 1.2+</li>
-              <li>снимки SQLite по Backup API</li>
-              <li>POST /claims/ship с аудитом</li>
-              <li>подпись Ed25519 и проверка SHA-256</li>
-            </ul>
+          <div class="stack"><span>Python 3.12</span><span>CustomTkinter</span><span>SQLAlchemy</span><span>SQLite</span><span>openpyxl</span><span>1С / Excel</span><span>JSONL</span></div>
+          <div class="content-callout">
+            <h3>Такт 2.1 — единый пульт производства</h3>
+            <p>«Заявки», «Учёт» и «Аналитика» в одном окне: общий вход, связи и дашборд ведомости.</p>
+            <div class="cta-row"><a class="callout-link" href="../cases/takt.html#video" target="_blank" rel="noopener">Посмотреть общий обзор «Такт 2.1» →</a></div>
           </div>
-        </div>
-        <div class="stack">
-          <span>Python 3.12</span><span>CustomTkinter</span><span>SQLite</span><span>SQLAlchemy</span>
-          <span>openpyxl</span><span>cryptography</span><span>HTTPS</span><span>pytest</span>
-        </div>
-      </section>
-
-      <section class="block">
-        <h2>Результат на демо-данных</h2>
-        <p>Цифры тестового набора&nbsp;— показывают, что система держит живой объём заявок.</p>
-        <div class="results">
-          <div class="result"><b>36</b><span>заявок в журнале</span></div>
-          <div class="result"><b>26</b><span>не отгружено, видны сроки</span></div>
-          <div class="result"><b>12</b><span>просроченных&nbsp;— под контролем</span></div>
-          <div class="result"><b>10</b><span>отгружено</span></div>
         </div>
       </section>
 
       <section class="block">
         <h2>Что скрыто</h2>
-        <div class="privacy">
-          <h3>Код и архитектура приватны</h3>
-          <p>
-            Исходники, схема базы и логика расчётов не публикуются. Покажу систему вживую:
-            журнал, отгрузки, расчёт к производству, сервер склада и обновления.
-          </p>
+        <div>
+          <div class="privacy">
+            <h3>Код и реальные данные приватны</h3>
+            <p>Исходный код и реальные выгрузки не публикуются. Готов показать модуль вживую на созвоне и разобрать логику без передачи файлов.</p>
+          </div>
         </div>
       </section>
     </div>
@@ -201,16 +117,16 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div>© 2026 Дмитрий. Все данные на скриншотах&nbsp;— тестовые.</div>
+      <div>© 2026 Дмитрий. Все данные на скриншотах и в видео — тестовые.</div>
       <div class="footer-links">
         <a href="../index.html#cases">Кейсы</a>
+        <a href="../index.html#video">Видео</a>
         <a href="../index.html#privacy">Приватность</a>
-        <a href="../en/cases/zayavki.html">English</a>
+        <a href="../en/index.html" lang="en">English</a>
         <a href="https://github.com/fohnregister810-dev" target="_blank" rel="noopener">GitHub</a>
       </div>
     </div>
   </footer>
-
   <div class="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Просмотр скриншота">
     <button class="close" type="button" aria-label="Закрыть">×</button>
     <img src="" alt="">
